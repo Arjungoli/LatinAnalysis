@@ -5,7 +5,8 @@ from pathlib import Path
 import torch
 from transformers import AutoTokenizer
 
-from latin_tagger import EMPTY, FEATURES, LatinMultiTask, apply_rule, norm_lemma, tokenize_words
+from latin_tagger import (DATA_DIR, EMPTY, FEATURES, LatinMultiTask, apply_rule, build_gloss_dictionary,
+                          load_wiktionary, norm_lemma, tokenize_words)
 
 
 def load(model_dir, device):
@@ -15,6 +16,9 @@ def load(model_dir, device):
     model.load_state_dict(torch.load(model_dir / "heads.pt", map_location=device), strict=False)
     tokenizer = AutoTokenizer.from_pretrained(model_dir / "encoder")
     gloss_bank = torch.load(model_dir / "gloss_bank.pt", map_location=device)
+    if (DATA_DIR / "wiki_latin_data_v3.csv").exists():
+        # The dictionary isn't learned, so rebuild it to pick up gloss-cleaning fixes without retraining.
+        meta["gloss_dictionary"] = build_gloss_dictionary(load_wiktionary())
     return model.to(device).eval(), tokenizer, meta, gloss_bank
 
 

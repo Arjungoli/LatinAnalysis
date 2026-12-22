@@ -47,6 +47,8 @@ GLOSS_STOP = re.compile(
     r"|\s\d{1,4}\s*[-–]\s*\d{1,4}\b|\s\d{3,4}\b|\s―\s"
     r"|\s\.(?=\s|$)"  # a free-standing " . " ends the gloss; what follows is a usage example
 )
+# "Gaius Julius Caesar, de Bello Gallico VII, 28: ..." -- matched from the author's last name on.
+CITATION = re.compile(r"\s[A-Z][a-z]+\s?,\s(?:[a-z]+\s)?[A-Z][a-z]+\s(?:[A-Z][a-z]+\s)+(?:[IVXLC]+|\d+)\b")
 
 
 def norm_lemma(text):
@@ -57,16 +59,23 @@ def norm_lemma(text):
 
 
 def clean_meaning(text):
+    """First English gloss of a Wiktionary entry, without citations or Latin examples."""
     text = (text or "").strip()
     if text in ("", "nan") or text.startswith("No Latin section"):
         return None
     text = GLOSS_STOP.split(text, maxsplit=1)[0]
-    tokens = text.split()
+    cited = CITATION.search(text)
+    tokens = (text[: cited.start()] if cited else text).split()
+    if cited:
+        # Drop the rest of the author's name ("... copper rust Seneca the").
+        while (len(tokens) > 1 and re.fullmatch(r"[A-Z][a-z]+|the", tokens[-1])
+               and tokens[-2] not in ("by", "or", "and", "of", "to", "English")):
+            tokens.pop()
     for i, tok in enumerate(tokens):
         if MACRON.search(tok):
             # Latin example sentence starts here; also drop its capitalized first word.
             tokens = tokens[:i]
-            while tokens and re.fullmatch(r"[A-Z][a-z]+", tokens[-1]) and len(tokens) > 1:
+            while len(tokens) > 1 and re.fullmatch(r"[A-Z][a-z]+", tokens[-1]):
                 tokens.pop()
             break
     text = " ".join(tokens)
