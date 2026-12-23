@@ -3,6 +3,7 @@ transformers
 sentence-transformers
 tqdm
 numpy
+matplotlib
 requests
 fastapi
 uvicorn

@@ -1,0 +1,1981 @@
+feature,chunk_words,mfw,test,text,chunk,refs,author,predicted,delta_true,delta_predicted
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,0,1.1-1.9,Caesar,Caesar,0.8254,0.8254
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,1,1.9-1.16,Caesar,Caesar,0.8241,0.8241
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,2,1.16-1.24,Caesar,Caesar,0.8414,0.8414
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,3,1.24-1.31,Caesar,Caesar,0.7334,0.7334
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,4,1.31-1.39,Caesar,Caesar,0.8866,0.8866
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,5,1.39-1.43,Caesar,Caesar,0.8686,0.8686
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,6,1.43-1.50,Caesar,Caesar,0.9643,0.9643
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,7,1.50-2.5,Caesar,Caesar,0.8821,0.8821
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,8,2.5-2.13,Caesar,Caesar,0.6511,0.6511
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,9,2.13-2.23,Caesar,Caesar,0.7345,0.7345
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,10,2.23-2.31,Caesar,Caesar,0.8579,0.8579
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,11,2.31-3.6,Caesar,Caesar,0.5938,0.5938
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,12,3.6-3.14,Caesar,Caesar,0.7526,0.7526
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,13,3.14-3.22,Caesar,Caesar,0.6551,0.6551
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,14,3.22-4.2,Caesar,Caesar,0.6184,0.6184
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,15,4.2-4.12,Caesar,Caesar,0.8052,0.8052
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,16,4.12-4.20,Caesar,Caesar,0.7729,0.7729
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,17,4.20-4.27,Caesar,Caesar,0.7313,0.7313
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,18,4.27-4.38,Caesar,Caesar,0.802,0.802
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,19,4.38-5.8,Caesar,Caesar,0.7548,0.7548
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,20,5.8-5.16,Caesar,Caesar,0.7397,0.7397
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,21,5.16-5.26,Caesar,Caesar,0.7181,0.7181
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,22,5.26-5.34,Caesar,Caesar,0.7709,0.7709
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,23,5.34-5.43,Caesar,Caesar,0.6739,0.6739
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,24,5.43-5.51,Caesar,Caesar,0.7604,0.7604
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,25,5.51-6.1,Caesar,Caesar,0.6788,0.6788
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,26,6.1-6.10,Caesar,Caesar,0.6797,0.6797
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,27,6.10-6.17,Caesar,Caesar,0.815,0.815
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,28,6.17-6.27,Caesar,Caesar,0.7575,0.7575
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,29,6.27-6.35,Caesar,Caesar,0.6568,0.6568
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,30,6.35-6.44,Caesar,Caesar,0.7478,0.7478
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,31,6.44-7.9,Caesar,Caesar,0.7936,0.7936
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,32,7.9-7.18,Caesar,Caesar,0.6448,0.6448
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,33,7.18-7.25,Caesar,Caesar,0.6692,0.6692
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,34,7.25-7.34,Caesar,Caesar,0.616,0.616
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,35,7.34-7.41,Caesar,Caesar,0.6575,0.6575
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,36,7.41-7.50,Caesar,Caesar,0.6472,0.6472
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,37,7.50-7.59,Caesar,Caesar,0.6694,0.6694
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,38,7.59-7.67,Caesar,Caesar,0.6941,0.6941
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,39,7.67-7.76,Caesar,Caesar,0.7592,0.7592
+form,1000,100,leave-one-chunk-out,caesar_bg_1-7,40,7.76-7.82,Caesar,Caesar,0.792,0.792
+form,1000,100,leave-one-chunk-out,caesar_bc,0,1.1-1.8,Caesar,Caesar,0.683,0.683
+form,1000,100,leave-one-chunk-out,caesar_bc,1,1.8-1.18,Caesar,Caesar,0.7584,0.7584
+form,1000,100,leave-one-chunk-out,caesar_bc,2,1.18-1.25,Caesar,Caesar,0.6609,0.6609
+form,1000,100,leave-one-chunk-out,caesar_bc,3,1.25-1.34,Caesar,Caesar,0.7438,0.7438
+form,1000,100,leave-one-chunk-out,caesar_bc,4,1.34-1.43,Caesar,Caesar,0.7021,0.7021
+form,1000,100,leave-one-chunk-out,caesar_bc,5,1.43-1.52,Caesar,Caesar,0.8505,0.8505
+form,1000,100,leave-one-chunk-out,caesar_bc,6,1.52-1.63,Caesar,Caesar,0.6974,0.6974
+form,1000,100,leave-one-chunk-out,caesar_bc,7,1.63-1.72,Caesar,Caesar,0.6728,0.6728
+form,1000,100,leave-one-chunk-out,caesar_bc,8,1.72-1.81,Caesar,Caesar,0.7282,0.7282
+form,1000,100,leave-one-chunk-out,caesar_bc,9,1.81-1.87,Caesar,Caesar,0.7504,0.7504
+form,1000,100,leave-one-chunk-out,caesar_bc,10,1.87-2.9,Caesar,Caesar,0.7594,0.7594
+form,1000,100,leave-one-chunk-out,caesar_bc,11,2.9-2.16,Caesar,Caesar,0.8724,0.8724
+form,1000,100,leave-one-chunk-out,caesar_bc,12,2.16-2.22,Caesar,Caesar,0.7359,0.7359
+form,1000,100,leave-one-chunk-out,caesar_bc,13,2.22-2.31,Caesar,Caesar,0.6693,0.6693
+form,1000,100,leave-one-chunk-out,caesar_bc,14,2.31-2.36,Caesar,Caesar,0.7245,0.7245
+form,1000,100,leave-one-chunk-out,caesar_bc,15,2.36-2.44,Caesar,Caesar,0.6414,0.6414
+form,1000,100,leave-one-chunk-out,caesar_bc,16,2.44-3.10,Caesar,Caesar,0.6375,0.6375
+form,1000,100,leave-one-chunk-out,caesar_bc,17,3.10-3.17,Caesar,Caesar,0.8167,0.8167
+form,1000,100,leave-one-chunk-out,caesar_bc,18,3.17-3.25,Caesar,Caesar,0.695,0.695
+form,1000,100,leave-one-chunk-out,caesar_bc,19,3.25-3.34,Caesar,Caesar,0.6359,0.6359
+form,1000,100,leave-one-chunk-out,caesar_bc,20,3.34-3.42,Caesar,Caesar,0.6034,0.6034
+form,1000,100,leave-one-chunk-out,caesar_bc,21,3.42-3.49,Caesar,Caesar,0.7768,0.7768
+form,1000,100,leave-one-chunk-out,caesar_bc,22,3.50-3.60,Caesar,Caesar,0.7362,0.7362
+form,1000,100,leave-one-chunk-out,caesar_bc,23,3.60-3.68,Caesar,Caesar,0.7157,0.7157
+form,1000,100,leave-one-chunk-out,caesar_bc,24,3.68-3.76,Caesar,Caesar,0.8115,0.8115
+form,1000,100,leave-one-chunk-out,caesar_bc,25,3.76-3.84,Caesar,Caesar,0.6699,0.6699
+form,1000,100,leave-one-chunk-out,caesar_bc,26,3.84-3.92,Caesar,Caesar,0.728,0.728
+form,1000,100,leave-one-chunk-out,caesar_bc,27,3.92-3.101,Caesar,Caesar,0.707,0.707
+form,1000,100,leave-one-chunk-out,caesar_bc,28,3.101-3.108,Caesar,Caesar,0.725,0.725
+form,1000,100,leave-one-chunk-out,hirtius_bg_8,0,8.0-8.7,Hirtius,Hirtius,0.679,0.679
+form,1000,100,leave-one-chunk-out,hirtius_bg_8,1,8.7-8.16,Hirtius,Hirtius,0.8059,0.8059
+form,1000,100,leave-one-chunk-out,hirtius_bg_8,2,8.16-8.25,Hirtius,Hirtius,0.5632,0.5632
+form,1000,100,leave-one-chunk-out,hirtius_bg_8,3,8.25-8.36,Hirtius,Hirtius,0.6384,0.6384
+form,1000,100,leave-one-chunk-out,hirtius_bg_8,4,8.36-8.46,Hirtius,Hirtius,0.6707,0.6707
+form,1000,100,leave-one-chunk-out,hirtius_bg_8,5,8.46-8.55,Hirtius,Hirtius,0.6978,0.6978
+form,1000,100,leave-one-chunk-out,sallust_catilina,0,1-7,Sallust,Sallust,0.8056,0.8056
+form,1000,100,leave-one-chunk-out,sallust_catilina,1,7-15,Sallust,Sallust,0.6616,0.6616
+form,1000,100,leave-one-chunk-out,sallust_catilina,2,15-21,Sallust,Sallust,0.6359,0.6359
+form,1000,100,leave-one-chunk-out,sallust_catilina,3,21-30,Sallust,Sallust,0.6245,0.6245
+form,1000,100,leave-one-chunk-out,sallust_catilina,4,30-37,Sallust,Sallust,0.6877,0.6877
+form,1000,100,leave-one-chunk-out,sallust_catilina,5,37-45,Sallust,Sallust,0.6963,0.6963
+form,1000,100,leave-one-chunk-out,sallust_catilina,6,45-51,Sallust,Sallust,0.7546,0.7546
+form,1000,100,leave-one-chunk-out,sallust_catilina,7,51-52,Sallust,Sallust,0.8305,0.8305
+form,1000,100,leave-one-chunk-out,sallust_catilina,8,52-55,Sallust,Sallust,0.6974,0.6974
+form,1000,100,leave-one-chunk-out,sallust_catilina,9,55-61,Sallust,Sallust,0.7453,0.7453
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,0,1-7,Sallust,Sallust,0.6572,0.6572
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,1,7-13,Sallust,Sallust,0.6317,0.6317
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,2,13-15,Sallust,Sallust,0.7162,0.7162
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,3,15-21,Sallust,Sallust,0.5262,0.5262
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,4,21-29,Sallust,Sallust,0.655,0.655
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,5,29-31,Sallust,Sallust,0.6461,0.6461
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,6,31-38,Sallust,Sallust,0.5473,0.5473
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,7,38-44,Sallust,Sallust,0.5628,0.5628
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,8,44-50,Sallust,Sallust,0.7071,0.7071
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,9,50-56,Sallust,Sallust,0.7447,0.7447
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,10,56-62,Sallust,Sallust,0.695,0.695
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,11,62-68,Sallust,Sallust,0.6438,0.6438
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,12,68-75,Sallust,Sallust,0.662,0.662
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,13,75-83,Sallust,Sallust,0.6586,0.6586
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,14,83-85,Sallust,Sallust,0.7578,0.7578
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,15,85-90,Sallust,Sallust,0.6861,0.6861
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,16,90-95,Sallust,Sallust,0.7073,0.7073
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,17,95-101,Sallust,Sallust,0.7499,0.7499
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,18,101-106,Sallust,Sallust,0.6924,0.6924
+form,1000,100,leave-one-chunk-out,sallust_iugurtha,19,106-114,Sallust,Sallust,0.6268,0.6268
+form,1000,100,leave-one-chunk-out,nepos_vitae,0,Miltiades 1-Miltiades 7,Nepos,Nepos,0.6978,0.6978
+form,1000,100,leave-one-chunk-out,nepos_vitae,1,Miltiades 7-Themistocles 6,Nepos,Nepos,0.6665,0.6665
+form,1000,100,leave-one-chunk-out,nepos_vitae,2,Themistocles 6-Aristides 2,Nepos,Nepos,0.6457,0.6457
+form,1000,100,leave-one-chunk-out,nepos_vitae,3,Aristides 2-Cimon 1,Nepos,Nepos,0.6587,0.6587
+form,1000,100,leave-one-chunk-out,nepos_vitae,4,Cimon 1-Alcibiades 1,Nepos,Nepos,0.6187,0.6187
+form,1000,100,leave-one-chunk-out,nepos_vitae,5,Alcibiades 1-Alcibiades 7,Nepos,Nepos,0.6347,0.6347
+form,1000,100,leave-one-chunk-out,nepos_vitae,6,Alcibiades 7-Thrasybulus 2,Nepos,Nepos,0.7158,0.7158
+form,1000,100,leave-one-chunk-out,nepos_vitae,7,Thrasybulus 2-Conon 5,Nepos,Nepos,0.7243,0.7243
+form,1000,100,leave-one-chunk-out,nepos_vitae,8,Conon 5-Dion 7,Nepos,Nepos,0.5925,0.5925
+form,1000,100,leave-one-chunk-out,nepos_vitae,9,Dion 7-Chabrias 2,Nepos,Nepos,0.6107,0.6107
+form,1000,100,leave-one-chunk-out,nepos_vitae,10,Chabrias 2-Datames 2,Nepos,Nepos,0.6148,0.6148
+form,1000,100,leave-one-chunk-out,nepos_vitae,11,Datames 2-Datames 8,Nepos,Nepos,0.7924,0.7924
+form,1000,100,leave-one-chunk-out,nepos_vitae,12,Datames 8-Epaminondas 3,Nepos,Nepos,0.6667,0.6667
+form,1000,100,leave-one-chunk-out,nepos_vitae,13,Epaminondas 3-Epaminondas 10,Nepos,Nepos,0.6226,0.6226
+form,1000,100,leave-one-chunk-out,nepos_vitae,14,Epaminondas 10-Agesilaus 2,Nepos,Nepos,0.6843,0.6843
+form,1000,100,leave-one-chunk-out,nepos_vitae,15,Agesilaus 2-Agesilaus 8,Nepos,Nepos,0.6921,0.6921
+form,1000,100,leave-one-chunk-out,nepos_vitae,16,Agesilaus 8-Eumenes 6,Nepos,Nepos,0.7482,0.7482
+form,1000,100,leave-one-chunk-out,nepos_vitae,17,Eumenes 6-Eumenes 12,Nepos,Nepos,0.7848,0.7848
+form,1000,100,leave-one-chunk-out,nepos_vitae,18,Eumenes 12-Timoleon 2,Nepos,Nepos,0.5899,0.5899
+form,1000,100,leave-one-chunk-out,nepos_vitae,19,Timoleon 2-Hamilcar 1,Nepos,Nepos,0.5903,0.5903
+form,1000,100,leave-one-chunk-out,nepos_vitae,20,Hamilcar 1-Hannibal 5,Nepos,Nepos,0.7226,0.7226
+form,1000,100,leave-one-chunk-out,nepos_vitae,21,Hannibal 5-Hannibal 12,Nepos,Nepos,0.6649,0.6649
+form,1000,100,leave-one-chunk-out,nepos_vitae,22,Hannibal 12-Atticus 4,Nepos,Nepos,0.6543,0.6543
+form,1000,100,leave-one-chunk-out,nepos_vitae,23,Atticus 4-Atticus 10,Nepos,Nepos,0.7361,0.7361
+form,1000,100,leave-one-chunk-out,nepos_vitae,24,Atticus 10-Atticus 16,Nepos,Nepos,0.7387,0.7387
+form,1000,100,leave-one-work-out,caesar_bc,0,1.1-1.8,Caesar,Caesar,0.6892,0.6892
+form,1000,100,leave-one-work-out,caesar_bc,1,1.8-1.18,Caesar,Caesar,0.7623,0.7623
+form,1000,100,leave-one-work-out,caesar_bc,2,1.18-1.25,Caesar,Caesar,0.6451,0.6451
+form,1000,100,leave-one-work-out,caesar_bc,3,1.25-1.34,Caesar,Caesar,0.751,0.751
+form,1000,100,leave-one-work-out,caesar_bc,4,1.34-1.43,Caesar,Caesar,0.6844,0.6844
+form,1000,100,leave-one-work-out,caesar_bc,5,1.43-1.52,Caesar,Caesar,0.8666,0.8666
+form,1000,100,leave-one-work-out,caesar_bc,6,1.52-1.63,Caesar,Caesar,0.7101,0.7101
+form,1000,100,leave-one-work-out,caesar_bc,7,1.63-1.72,Caesar,Caesar,0.6985,0.6985
+form,1000,100,leave-one-work-out,caesar_bc,8,1.72-1.81,Caesar,Caesar,0.7784,0.7784
+form,1000,100,leave-one-work-out,caesar_bc,9,1.81-1.87,Caesar,Caesar,0.7771,0.7771
+form,1000,100,leave-one-work-out,caesar_bc,10,1.87-2.9,Caesar,Caesar,0.7822,0.7822
+form,1000,100,leave-one-work-out,caesar_bc,11,2.9-2.16,Caesar,Hirtius,0.8707,0.8465
+form,1000,100,leave-one-work-out,caesar_bc,12,2.16-2.22,Caesar,Caesar,0.7401,0.7401
+form,1000,100,leave-one-work-out,caesar_bc,13,2.22-2.31,Caesar,Caesar,0.6922,0.6922
+form,1000,100,leave-one-work-out,caesar_bc,14,2.31-2.36,Caesar,Caesar,0.7326,0.7326
+form,1000,100,leave-one-work-out,caesar_bc,15,2.36-2.44,Caesar,Caesar,0.6545,0.6545
+form,1000,100,leave-one-work-out,caesar_bc,16,2.44-3.10,Caesar,Caesar,0.6735,0.6735
+form,1000,100,leave-one-work-out,caesar_bc,17,3.10-3.17,Caesar,Caesar,0.8464,0.8464
+form,1000,100,leave-one-work-out,caesar_bc,18,3.17-3.25,Caesar,Caesar,0.7082,0.7082
+form,1000,100,leave-one-work-out,caesar_bc,19,3.25-3.34,Caesar,Caesar,0.6281,0.6281
+form,1000,100,leave-one-work-out,caesar_bc,20,3.34-3.42,Caesar,Caesar,0.6356,0.6356
+form,1000,100,leave-one-work-out,caesar_bc,21,3.42-3.49,Caesar,Caesar,0.8246,0.8246
+form,1000,100,leave-one-work-out,caesar_bc,22,3.50-3.60,Caesar,Caesar,0.7633,0.7633
+form,1000,100,leave-one-work-out,caesar_bc,23,3.60-3.68,Caesar,Caesar,0.7792,0.7792
+form,1000,100,leave-one-work-out,caesar_bc,24,3.68-3.76,Caesar,Caesar,0.771,0.771
+form,1000,100,leave-one-work-out,caesar_bc,25,3.76-3.84,Caesar,Caesar,0.6973,0.6973
+form,1000,100,leave-one-work-out,caesar_bc,26,3.84-3.92,Caesar,Caesar,0.7546,0.7546
+form,1000,100,leave-one-work-out,caesar_bc,27,3.92-3.101,Caesar,Caesar,0.6995,0.6995
+form,1000,100,leave-one-work-out,caesar_bc,28,3.101-3.108,Caesar,Caesar,0.7347,0.7347
+form,1000,100,leave-one-work-out,caesar_bg_1-7,0,1.1-1.9,Caesar,Caesar,0.8705,0.8705
+form,1000,100,leave-one-work-out,caesar_bg_1-7,1,1.9-1.16,Caesar,Caesar,0.8725,0.8725
+form,1000,100,leave-one-work-out,caesar_bg_1-7,2,1.16-1.24,Caesar,Caesar,0.854,0.854
+form,1000,100,leave-one-work-out,caesar_bg_1-7,3,1.24-1.31,Caesar,Caesar,0.8053,0.8053
+form,1000,100,leave-one-work-out,caesar_bg_1-7,4,1.31-1.39,Caesar,Caesar,0.9255,0.9255
+form,1000,100,leave-one-work-out,caesar_bg_1-7,5,1.39-1.43,Caesar,Caesar,0.8998,0.8998
+form,1000,100,leave-one-work-out,caesar_bg_1-7,6,1.43-1.50,Caesar,Caesar,1.0055,1.0055
+form,1000,100,leave-one-work-out,caesar_bg_1-7,7,1.50-2.5,Caesar,Hirtius,0.961,0.9244
+form,1000,100,leave-one-work-out,caesar_bg_1-7,8,2.5-2.13,Caesar,Caesar,0.7119,0.7119
+form,1000,100,leave-one-work-out,caesar_bg_1-7,9,2.13-2.23,Caesar,Caesar,0.7739,0.7739
+form,1000,100,leave-one-work-out,caesar_bg_1-7,10,2.23-2.31,Caesar,Caesar,0.8239,0.8239
+form,1000,100,leave-one-work-out,caesar_bg_1-7,11,2.31-3.6,Caesar,Caesar,0.6338,0.6338
+form,1000,100,leave-one-work-out,caesar_bg_1-7,12,3.6-3.14,Caesar,Caesar,0.7523,0.7523
+form,1000,100,leave-one-work-out,caesar_bg_1-7,13,3.14-3.22,Caesar,Caesar,0.6844,0.6844
+form,1000,100,leave-one-work-out,caesar_bg_1-7,14,3.22-4.2,Caesar,Caesar,0.6093,0.6093
+form,1000,100,leave-one-work-out,caesar_bg_1-7,15,4.2-4.12,Caesar,Caesar,0.8805,0.8805
+form,1000,100,leave-one-work-out,caesar_bg_1-7,16,4.12-4.20,Caesar,Caesar,0.816,0.816
+form,1000,100,leave-one-work-out,caesar_bg_1-7,17,4.20-4.27,Caesar,Caesar,0.7281,0.7281
+form,1000,100,leave-one-work-out,caesar_bg_1-7,18,4.27-4.38,Caesar,Caesar,0.8,0.8
+form,1000,100,leave-one-work-out,caesar_bg_1-7,19,4.38-5.8,Caesar,Caesar,0.8274,0.8274
+form,1000,100,leave-one-work-out,caesar_bg_1-7,20,5.8-5.16,Caesar,Caesar,0.7713,0.7713
+form,1000,100,leave-one-work-out,caesar_bg_1-7,21,5.16-5.26,Caesar,Caesar,0.7255,0.7255
+form,1000,100,leave-one-work-out,caesar_bg_1-7,22,5.26-5.34,Caesar,Caesar,0.8393,0.8393
+form,1000,100,leave-one-work-out,caesar_bg_1-7,23,5.34-5.43,Caesar,Caesar,0.6868,0.6868
+form,1000,100,leave-one-work-out,caesar_bg_1-7,24,5.43-5.51,Caesar,Caesar,0.7499,0.7499
+form,1000,100,leave-one-work-out,caesar_bg_1-7,25,5.51-6.1,Caesar,Caesar,0.712,0.712
+form,1000,100,leave-one-work-out,caesar_bg_1-7,26,6.1-6.10,Caesar,Caesar,0.7372,0.7372
+form,1000,100,leave-one-work-out,caesar_bg_1-7,27,6.10-6.17,Caesar,Caesar,0.8494,0.8494
+form,1000,100,leave-one-work-out,caesar_bg_1-7,28,6.17-6.27,Caesar,Caesar,0.809,0.809
+form,1000,100,leave-one-work-out,caesar_bg_1-7,29,6.27-6.35,Caesar,Caesar,0.7237,0.7237
+form,1000,100,leave-one-work-out,caesar_bg_1-7,30,6.35-6.44,Caesar,Caesar,0.7429,0.7429
+form,1000,100,leave-one-work-out,caesar_bg_1-7,31,6.44-7.9,Caesar,Caesar,0.8801,0.8801
+form,1000,100,leave-one-work-out,caesar_bg_1-7,32,7.9-7.18,Caesar,Caesar,0.6958,0.6958
+form,1000,100,leave-one-work-out,caesar_bg_1-7,33,7.18-7.25,Caesar,Caesar,0.6968,0.6968
+form,1000,100,leave-one-work-out,caesar_bg_1-7,34,7.25-7.34,Caesar,Caesar,0.6603,0.6603
+form,1000,100,leave-one-work-out,caesar_bg_1-7,35,7.34-7.41,Caesar,Caesar,0.6616,0.6616
+form,1000,100,leave-one-work-out,caesar_bg_1-7,36,7.41-7.50,Caesar,Caesar,0.6666,0.6666
+form,1000,100,leave-one-work-out,caesar_bg_1-7,37,7.50-7.59,Caesar,Caesar,0.6972,0.6972
+form,1000,100,leave-one-work-out,caesar_bg_1-7,38,7.59-7.67,Caesar,Caesar,0.765,0.765
+form,1000,100,leave-one-work-out,caesar_bg_1-7,39,7.67-7.76,Caesar,Caesar,0.8041,0.8041
+form,1000,100,leave-one-work-out,caesar_bg_1-7,40,7.76-7.82,Caesar,Caesar,0.8317,0.8317
+form,1000,100,leave-one-work-out,sallust_catilina,0,1-7,Sallust,Sallust,0.8367,0.8367
+form,1000,100,leave-one-work-out,sallust_catilina,1,7-15,Sallust,Sallust,0.7126,0.7126
+form,1000,100,leave-one-work-out,sallust_catilina,2,15-21,Sallust,Sallust,0.6816,0.6816
+form,1000,100,leave-one-work-out,sallust_catilina,3,21-30,Sallust,Sallust,0.6815,0.6815
+form,1000,100,leave-one-work-out,sallust_catilina,4,30-37,Sallust,Sallust,0.7182,0.7182
+form,1000,100,leave-one-work-out,sallust_catilina,5,37-45,Sallust,Sallust,0.7558,0.7558
+form,1000,100,leave-one-work-out,sallust_catilina,6,45-51,Sallust,Sallust,0.7749,0.7749
+form,1000,100,leave-one-work-out,sallust_catilina,7,51-52,Sallust,Sallust,0.8811,0.8811
+form,1000,100,leave-one-work-out,sallust_catilina,8,52-55,Sallust,Sallust,0.7399,0.7399
+form,1000,100,leave-one-work-out,sallust_catilina,9,55-61,Sallust,Sallust,0.7666,0.7666
+form,1000,100,leave-one-work-out,sallust_iugurtha,0,1-7,Sallust,Sallust,0.6539,0.6539
+form,1000,100,leave-one-work-out,sallust_iugurtha,1,7-13,Sallust,Sallust,0.6783,0.6783
+form,1000,100,leave-one-work-out,sallust_iugurtha,2,13-15,Sallust,Sallust,0.7536,0.7536
+form,1000,100,leave-one-work-out,sallust_iugurtha,3,15-21,Sallust,Sallust,0.6388,0.6388
+form,1000,100,leave-one-work-out,sallust_iugurtha,4,21-29,Sallust,Sallust,0.7231,0.7231
+form,1000,100,leave-one-work-out,sallust_iugurtha,5,29-31,Sallust,Sallust,0.6576,0.6576
+form,1000,100,leave-one-work-out,sallust_iugurtha,6,31-38,Sallust,Sallust,0.6365,0.6365
+form,1000,100,leave-one-work-out,sallust_iugurtha,7,38-44,Sallust,Sallust,0.6791,0.6791
+form,1000,100,leave-one-work-out,sallust_iugurtha,8,44-50,Sallust,Sallust,0.8349,0.8349
+form,1000,100,leave-one-work-out,sallust_iugurtha,9,50-56,Sallust,Sallust,0.8674,0.8674
+form,1000,100,leave-one-work-out,sallust_iugurtha,10,56-62,Sallust,Sallust,0.7791,0.7791
+form,1000,100,leave-one-work-out,sallust_iugurtha,11,62-68,Sallust,Sallust,0.723,0.723
+form,1000,100,leave-one-work-out,sallust_iugurtha,12,68-75,Sallust,Sallust,0.7557,0.7557
+form,1000,100,leave-one-work-out,sallust_iugurtha,13,75-83,Sallust,Sallust,0.7724,0.7724
+form,1000,100,leave-one-work-out,sallust_iugurtha,14,83-85,Sallust,Sallust,0.7782,0.7782
+form,1000,100,leave-one-work-out,sallust_iugurtha,15,85-90,Sallust,Sallust,0.7013,0.7013
+form,1000,100,leave-one-work-out,sallust_iugurtha,16,90-95,Sallust,Sallust,0.7502,0.7502
+form,1000,100,leave-one-work-out,sallust_iugurtha,17,95-101,Sallust,Sallust,0.8284,0.8284
+form,1000,100,leave-one-work-out,sallust_iugurtha,18,101-106,Sallust,Sallust,0.7978,0.7978
+form,1000,100,leave-one-work-out,sallust_iugurtha,19,106-114,Sallust,Sallust,0.7653,0.7653
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,0,1.1-1.9,Caesar,Caesar,0.8205,0.8205
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,1,1.9-1.16,Caesar,Caesar,0.7987,0.7987
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,2,1.16-1.24,Caesar,Caesar,0.7813,0.7813
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,3,1.24-1.31,Caesar,Caesar,0.7861,0.7861
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,4,1.31-1.39,Caesar,Nepos,0.8819,0.8674
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,5,1.39-1.43,Caesar,Caesar,0.8314,0.8314
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,6,1.43-1.50,Caesar,Caesar,0.8887,0.8887
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,7,1.50-2.5,Caesar,Caesar,0.8193,0.8193
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,8,2.5-2.13,Caesar,Caesar,0.746,0.746
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,9,2.13-2.23,Caesar,Caesar,0.8032,0.8032
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,10,2.23-2.31,Caesar,Caesar,0.843,0.843
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,11,2.31-3.6,Caesar,Caesar,0.661,0.661
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,12,3.6-3.14,Caesar,Caesar,0.7527,0.7527
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,13,3.14-3.22,Caesar,Caesar,0.7382,0.7382
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,14,3.22-4.2,Caesar,Caesar,0.6655,0.6655
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,15,4.2-4.12,Caesar,Caesar,0.8045,0.8045
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,16,4.12-4.20,Caesar,Caesar,0.7462,0.7462
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,17,4.20-4.27,Caesar,Caesar,0.7535,0.7535
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,18,4.27-4.38,Caesar,Caesar,0.8073,0.8073
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,19,4.38-5.8,Caesar,Caesar,0.7794,0.7794
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,20,5.8-5.16,Caesar,Caesar,0.7213,0.7213
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,21,5.16-5.26,Caesar,Caesar,0.7108,0.7108
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,22,5.26-5.34,Caesar,Caesar,0.7385,0.7385
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,23,5.34-5.43,Caesar,Caesar,0.7403,0.7403
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,24,5.43-5.51,Caesar,Caesar,0.7749,0.7749
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,25,5.51-6.1,Caesar,Caesar,0.6963,0.6963
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,26,6.1-6.10,Caesar,Caesar,0.8315,0.8315
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,27,6.10-6.17,Caesar,Caesar,0.7727,0.7727
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,28,6.17-6.27,Caesar,Caesar,0.7848,0.7848
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,29,6.27-6.35,Caesar,Caesar,0.661,0.661
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,30,6.35-6.44,Caesar,Caesar,0.7595,0.7595
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,31,6.44-7.9,Caesar,Caesar,0.7778,0.7778
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,32,7.9-7.18,Caesar,Caesar,0.7338,0.7338
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,33,7.18-7.25,Caesar,Caesar,0.6667,0.6667
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,34,7.25-7.34,Caesar,Caesar,0.7154,0.7154
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,35,7.34-7.41,Caesar,Caesar,0.653,0.653
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,36,7.41-7.50,Caesar,Caesar,0.6754,0.6754
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,37,7.50-7.59,Caesar,Caesar,0.6921,0.6921
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,38,7.59-7.67,Caesar,Caesar,0.7166,0.7166
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,39,7.67-7.76,Caesar,Caesar,0.7795,0.7795
+form,1000,200,leave-one-chunk-out,caesar_bg_1-7,40,7.76-7.82,Caesar,Caesar,0.7433,0.7433
+form,1000,200,leave-one-chunk-out,caesar_bc,0,1.1-1.8,Caesar,Caesar,0.7241,0.7241
+form,1000,200,leave-one-chunk-out,caesar_bc,1,1.8-1.18,Caesar,Caesar,0.7872,0.7872
+form,1000,200,leave-one-chunk-out,caesar_bc,2,1.18-1.25,Caesar,Caesar,0.7333,0.7333
+form,1000,200,leave-one-chunk-out,caesar_bc,3,1.25-1.34,Caesar,Caesar,0.7314,0.7314
+form,1000,200,leave-one-chunk-out,caesar_bc,4,1.34-1.43,Caesar,Caesar,0.7985,0.7985
+form,1000,200,leave-one-chunk-out,caesar_bc,5,1.43-1.52,Caesar,Caesar,0.7933,0.7933
+form,1000,200,leave-one-chunk-out,caesar_bc,6,1.52-1.63,Caesar,Caesar,0.7474,0.7474
+form,1000,200,leave-one-chunk-out,caesar_bc,7,1.63-1.72,Caesar,Caesar,0.829,0.829
+form,1000,200,leave-one-chunk-out,caesar_bc,8,1.72-1.81,Caesar,Caesar,0.7555,0.7555
+form,1000,200,leave-one-chunk-out,caesar_bc,9,1.81-1.87,Caesar,Caesar,0.7618,0.7618
+form,1000,200,leave-one-chunk-out,caesar_bc,10,1.87-2.9,Caesar,Caesar,0.715,0.715
+form,1000,200,leave-one-chunk-out,caesar_bc,11,2.9-2.16,Caesar,Caesar,0.7962,0.7962
+form,1000,200,leave-one-chunk-out,caesar_bc,12,2.16-2.22,Caesar,Caesar,0.768,0.768
+form,1000,200,leave-one-chunk-out,caesar_bc,13,2.22-2.31,Caesar,Caesar,0.7687,0.7687
+form,1000,200,leave-one-chunk-out,caesar_bc,14,2.31-2.36,Caesar,Caesar,0.7478,0.7478
+form,1000,200,leave-one-chunk-out,caesar_bc,15,2.36-2.44,Caesar,Caesar,0.7106,0.7106
+form,1000,200,leave-one-chunk-out,caesar_bc,16,2.44-3.10,Caesar,Caesar,0.6943,0.6943
+form,1000,200,leave-one-chunk-out,caesar_bc,17,3.10-3.17,Caesar,Caesar,0.8353,0.8353
+form,1000,200,leave-one-chunk-out,caesar_bc,18,3.17-3.25,Caesar,Caesar,0.6864,0.6864
+form,1000,200,leave-one-chunk-out,caesar_bc,19,3.25-3.34,Caesar,Caesar,0.696,0.696
+form,1000,200,leave-one-chunk-out,caesar_bc,20,3.34-3.42,Caesar,Caesar,0.7168,0.7168
+form,1000,200,leave-one-chunk-out,caesar_bc,21,3.42-3.49,Caesar,Caesar,0.7326,0.7326
+form,1000,200,leave-one-chunk-out,caesar_bc,22,3.50-3.60,Caesar,Caesar,0.7058,0.7058
+form,1000,200,leave-one-chunk-out,caesar_bc,23,3.60-3.68,Caesar,Caesar,0.7062,0.7062
+form,1000,200,leave-one-chunk-out,caesar_bc,24,3.68-3.76,Caesar,Caesar,0.7752,0.7752
+form,1000,200,leave-one-chunk-out,caesar_bc,25,3.76-3.84,Caesar,Caesar,0.7815,0.7815
+form,1000,200,leave-one-chunk-out,caesar_bc,26,3.84-3.92,Caesar,Caesar,0.7651,0.7651
+form,1000,200,leave-one-chunk-out,caesar_bc,27,3.92-3.101,Caesar,Caesar,0.6869,0.6869
+form,1000,200,leave-one-chunk-out,caesar_bc,28,3.101-3.108,Caesar,Caesar,0.7198,0.7198
+form,1000,200,leave-one-chunk-out,hirtius_bg_8,0,8.0-8.7,Hirtius,Hirtius,0.738,0.738
+form,1000,200,leave-one-chunk-out,hirtius_bg_8,1,8.7-8.16,Hirtius,Hirtius,0.8321,0.8321
+form,1000,200,leave-one-chunk-out,hirtius_bg_8,2,8.16-8.25,Hirtius,Hirtius,0.6432,0.6432
+form,1000,200,leave-one-chunk-out,hirtius_bg_8,3,8.25-8.36,Hirtius,Hirtius,0.7063,0.7063
+form,1000,200,leave-one-chunk-out,hirtius_bg_8,4,8.36-8.46,Hirtius,Hirtius,0.6757,0.6757
+form,1000,200,leave-one-chunk-out,hirtius_bg_8,5,8.46-8.55,Hirtius,Hirtius,0.7503,0.7503
+form,1000,200,leave-one-chunk-out,sallust_catilina,0,1-7,Sallust,Sallust,0.7219,0.7219
+form,1000,200,leave-one-chunk-out,sallust_catilina,1,7-15,Sallust,Sallust,0.6678,0.6678
+form,1000,200,leave-one-chunk-out,sallust_catilina,2,15-21,Sallust,Sallust,0.645,0.645
+form,1000,200,leave-one-chunk-out,sallust_catilina,3,21-30,Sallust,Sallust,0.6779,0.6779
+form,1000,200,leave-one-chunk-out,sallust_catilina,4,30-37,Sallust,Sallust,0.6518,0.6518
+form,1000,200,leave-one-chunk-out,sallust_catilina,5,37-45,Sallust,Sallust,0.6968,0.6968
+form,1000,200,leave-one-chunk-out,sallust_catilina,6,45-51,Sallust,Sallust,0.6764,0.6764
+form,1000,200,leave-one-chunk-out,sallust_catilina,7,51-52,Sallust,Sallust,0.7119,0.7119
+form,1000,200,leave-one-chunk-out,sallust_catilina,8,52-55,Sallust,Sallust,0.6181,0.6181
+form,1000,200,leave-one-chunk-out,sallust_catilina,9,55-61,Sallust,Sallust,0.7541,0.7541
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,0,1-7,Sallust,Sallust,0.6705,0.6705
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,1,7-13,Sallust,Sallust,0.6502,0.6502
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,2,13-15,Sallust,Sallust,0.613,0.613
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,3,15-21,Sallust,Sallust,0.5608,0.5608
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,4,21-29,Sallust,Sallust,0.6591,0.6591
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,5,29-31,Sallust,Sallust,0.652,0.652
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,6,31-38,Sallust,Sallust,0.5795,0.5795
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,7,38-44,Sallust,Sallust,0.5855,0.5855
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,8,44-50,Sallust,Sallust,0.6599,0.6599
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,9,50-56,Sallust,Sallust,0.6445,0.6445
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,10,56-62,Sallust,Sallust,0.6898,0.6898
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,11,62-68,Sallust,Sallust,0.6584,0.6584
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,12,68-75,Sallust,Sallust,0.6599,0.6599
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,13,75-83,Sallust,Sallust,0.687,0.687
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,14,83-85,Sallust,Sallust,0.6644,0.6644
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,15,85-90,Sallust,Sallust,0.6374,0.6374
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,16,90-95,Sallust,Sallust,0.688,0.688
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,17,95-101,Sallust,Sallust,0.7314,0.7314
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,18,101-106,Sallust,Sallust,0.6515,0.6515
+form,1000,200,leave-one-chunk-out,sallust_iugurtha,19,106-114,Sallust,Sallust,0.6965,0.6965
+form,1000,200,leave-one-chunk-out,nepos_vitae,0,Miltiades 1-Miltiades 7,Nepos,Nepos,0.6769,0.6769
+form,1000,200,leave-one-chunk-out,nepos_vitae,1,Miltiades 7-Themistocles 6,Nepos,Nepos,0.663,0.663
+form,1000,200,leave-one-chunk-out,nepos_vitae,2,Themistocles 6-Aristides 2,Nepos,Nepos,0.6453,0.6453
+form,1000,200,leave-one-chunk-out,nepos_vitae,3,Aristides 2-Cimon 1,Nepos,Nepos,0.6036,0.6036
+form,1000,200,leave-one-chunk-out,nepos_vitae,4,Cimon 1-Alcibiades 1,Nepos,Nepos,0.612,0.612
+form,1000,200,leave-one-chunk-out,nepos_vitae,5,Alcibiades 1-Alcibiades 7,Nepos,Nepos,0.6508,0.6508
+form,1000,200,leave-one-chunk-out,nepos_vitae,6,Alcibiades 7-Thrasybulus 2,Nepos,Nepos,0.6374,0.6374
+form,1000,200,leave-one-chunk-out,nepos_vitae,7,Thrasybulus 2-Conon 5,Nepos,Nepos,0.6367,0.6367
+form,1000,200,leave-one-chunk-out,nepos_vitae,8,Conon 5-Dion 7,Nepos,Nepos,0.6546,0.6546
+form,1000,200,leave-one-chunk-out,nepos_vitae,9,Dion 7-Chabrias 2,Nepos,Nepos,0.5742,0.5742
+form,1000,200,leave-one-chunk-out,nepos_vitae,10,Chabrias 2-Datames 2,Nepos,Nepos,0.6145,0.6145
+form,1000,200,leave-one-chunk-out,nepos_vitae,11,Datames 2-Datames 8,Nepos,Nepos,0.7031,0.7031
+form,1000,200,leave-one-chunk-out,nepos_vitae,12,Datames 8-Epaminondas 3,Nepos,Nepos,0.6297,0.6297
+form,1000,200,leave-one-chunk-out,nepos_vitae,13,Epaminondas 3-Epaminondas 10,Nepos,Nepos,0.6056,0.6056
+form,1000,200,leave-one-chunk-out,nepos_vitae,14,Epaminondas 10-Agesilaus 2,Nepos,Nepos,0.6275,0.6275
+form,1000,200,leave-one-chunk-out,nepos_vitae,15,Agesilaus 2-Agesilaus 8,Nepos,Nepos,0.6319,0.6319
+form,1000,200,leave-one-chunk-out,nepos_vitae,16,Agesilaus 8-Eumenes 6,Nepos,Nepos,0.6633,0.6633
+form,1000,200,leave-one-chunk-out,nepos_vitae,17,Eumenes 6-Eumenes 12,Nepos,Nepos,0.6852,0.6852
+form,1000,200,leave-one-chunk-out,nepos_vitae,18,Eumenes 12-Timoleon 2,Nepos,Nepos,0.5931,0.5931
+form,1000,200,leave-one-chunk-out,nepos_vitae,19,Timoleon 2-Hamilcar 1,Nepos,Nepos,0.6114,0.6114
+form,1000,200,leave-one-chunk-out,nepos_vitae,20,Hamilcar 1-Hannibal 5,Nepos,Nepos,0.6718,0.6718
+form,1000,200,leave-one-chunk-out,nepos_vitae,21,Hannibal 5-Hannibal 12,Nepos,Nepos,0.6894,0.6894
+form,1000,200,leave-one-chunk-out,nepos_vitae,22,Hannibal 12-Atticus 4,Nepos,Nepos,0.6649,0.6649
+form,1000,200,leave-one-chunk-out,nepos_vitae,23,Atticus 4-Atticus 10,Nepos,Nepos,0.6721,0.6721
+form,1000,200,leave-one-chunk-out,nepos_vitae,24,Atticus 10-Atticus 16,Nepos,Nepos,0.7151,0.7151
+form,1000,200,leave-one-work-out,caesar_bc,0,1.1-1.8,Caesar,Caesar,0.7467,0.7467
+form,1000,200,leave-one-work-out,caesar_bc,1,1.8-1.18,Caesar,Caesar,0.7946,0.7946
+form,1000,200,leave-one-work-out,caesar_bc,2,1.18-1.25,Caesar,Caesar,0.743,0.743
+form,1000,200,leave-one-work-out,caesar_bc,3,1.25-1.34,Caesar,Caesar,0.7215,0.7215
+form,1000,200,leave-one-work-out,caesar_bc,4,1.34-1.43,Caesar,Caesar,0.7569,0.7569
+form,1000,200,leave-one-work-out,caesar_bc,5,1.43-1.52,Caesar,Caesar,0.7885,0.7885
+form,1000,200,leave-one-work-out,caesar_bc,6,1.52-1.63,Caesar,Caesar,0.7445,0.7445
+form,1000,200,leave-one-work-out,caesar_bc,7,1.63-1.72,Caesar,Caesar,0.8097,0.8097
+form,1000,200,leave-one-work-out,caesar_bc,8,1.72-1.81,Caesar,Caesar,0.7666,0.7666
+form,1000,200,leave-one-work-out,caesar_bc,9,1.81-1.87,Caesar,Caesar,0.7851,0.7851
+form,1000,200,leave-one-work-out,caesar_bc,10,1.87-2.9,Caesar,Caesar,0.7431,0.7431
+form,1000,200,leave-one-work-out,caesar_bc,11,2.9-2.16,Caesar,Hirtius,0.7974,0.7911
+form,1000,200,leave-one-work-out,caesar_bc,12,2.16-2.22,Caesar,Caesar,0.7565,0.7565
+form,1000,200,leave-one-work-out,caesar_bc,13,2.22-2.31,Caesar,Caesar,0.7983,0.7983
+form,1000,200,leave-one-work-out,caesar_bc,14,2.31-2.36,Caesar,Caesar,0.7634,0.7634
+form,1000,200,leave-one-work-out,caesar_bc,15,2.36-2.44,Caesar,Caesar,0.7254,0.7254
+form,1000,200,leave-one-work-out,caesar_bc,16,2.44-3.10,Caesar,Caesar,0.6867,0.6867
+form,1000,200,leave-one-work-out,caesar_bc,17,3.10-3.17,Caesar,Caesar,0.8448,0.8448
+form,1000,200,leave-one-work-out,caesar_bc,18,3.17-3.25,Caesar,Caesar,0.6988,0.6988
+form,1000,200,leave-one-work-out,caesar_bc,19,3.25-3.34,Caesar,Caesar,0.6979,0.6979
+form,1000,200,leave-one-work-out,caesar_bc,20,3.34-3.42,Caesar,Caesar,0.7173,0.7173
+form,1000,200,leave-one-work-out,caesar_bc,21,3.42-3.49,Caesar,Hirtius,0.7614,0.751
+form,1000,200,leave-one-work-out,caesar_bc,22,3.50-3.60,Caesar,Caesar,0.6951,0.6951
+form,1000,200,leave-one-work-out,caesar_bc,23,3.60-3.68,Caesar,Caesar,0.7207,0.7207
+form,1000,200,leave-one-work-out,caesar_bc,24,3.68-3.76,Caesar,Caesar,0.7664,0.7664
+form,1000,200,leave-one-work-out,caesar_bc,25,3.76-3.84,Caesar,Caesar,0.7836,0.7836
+form,1000,200,leave-one-work-out,caesar_bc,26,3.84-3.92,Caesar,Caesar,0.7872,0.7872
+form,1000,200,leave-one-work-out,caesar_bc,27,3.92-3.101,Caesar,Caesar,0.6986,0.6986
+form,1000,200,leave-one-work-out,caesar_bc,28,3.101-3.108,Caesar,Caesar,0.7141,0.7141
+form,1000,200,leave-one-work-out,caesar_bg_1-7,0,1.1-1.9,Caesar,Caesar,0.8053,0.8053
+form,1000,200,leave-one-work-out,caesar_bg_1-7,1,1.9-1.16,Caesar,Caesar,0.8043,0.8043
+form,1000,200,leave-one-work-out,caesar_bg_1-7,2,1.16-1.24,Caesar,Caesar,0.7867,0.7867
+form,1000,200,leave-one-work-out,caesar_bg_1-7,3,1.24-1.31,Caesar,Caesar,0.7875,0.7875
+form,1000,200,leave-one-work-out,caesar_bg_1-7,4,1.31-1.39,Caesar,Nepos,0.8834,0.8659
+form,1000,200,leave-one-work-out,caesar_bg_1-7,5,1.39-1.43,Caesar,Caesar,0.8459,0.8459
+form,1000,200,leave-one-work-out,caesar_bg_1-7,6,1.43-1.50,Caesar,Caesar,0.8736,0.8736
+form,1000,200,leave-one-work-out,caesar_bg_1-7,7,1.50-2.5,Caesar,Hirtius,0.8855,0.8645
+form,1000,200,leave-one-work-out,caesar_bg_1-7,8,2.5-2.13,Caesar,Caesar,0.7656,0.7656
+form,1000,200,leave-one-work-out,caesar_bg_1-7,9,2.13-2.23,Caesar,Caesar,0.8117,0.8117
+form,1000,200,leave-one-work-out,caesar_bg_1-7,10,2.23-2.31,Caesar,Caesar,0.8089,0.8089
+form,1000,200,leave-one-work-out,caesar_bg_1-7,11,2.31-3.6,Caesar,Caesar,0.6646,0.6646
+form,1000,200,leave-one-work-out,caesar_bg_1-7,12,3.6-3.14,Caesar,Caesar,0.7514,0.7514
+form,1000,200,leave-one-work-out,caesar_bg_1-7,13,3.14-3.22,Caesar,Caesar,0.708,0.708
+form,1000,200,leave-one-work-out,caesar_bg_1-7,14,3.22-4.2,Caesar,Caesar,0.6533,0.6533
+form,1000,200,leave-one-work-out,caesar_bg_1-7,15,4.2-4.12,Caesar,Caesar,0.8622,0.8622
+form,1000,200,leave-one-work-out,caesar_bg_1-7,16,4.12-4.20,Caesar,Caesar,0.7533,0.7533
+form,1000,200,leave-one-work-out,caesar_bg_1-7,17,4.20-4.27,Caesar,Caesar,0.7435,0.7435
+form,1000,200,leave-one-work-out,caesar_bg_1-7,18,4.27-4.38,Caesar,Caesar,0.8037,0.8037
+form,1000,200,leave-one-work-out,caesar_bg_1-7,19,4.38-5.8,Caesar,Caesar,0.7622,0.7622
+form,1000,200,leave-one-work-out,caesar_bg_1-7,20,5.8-5.16,Caesar,Caesar,0.6932,0.6932
+form,1000,200,leave-one-work-out,caesar_bg_1-7,21,5.16-5.26,Caesar,Caesar,0.6863,0.6863
+form,1000,200,leave-one-work-out,caesar_bg_1-7,22,5.26-5.34,Caesar,Caesar,0.8493,0.8493
+form,1000,200,leave-one-work-out,caesar_bg_1-7,23,5.34-5.43,Caesar,Caesar,0.7412,0.7412
+form,1000,200,leave-one-work-out,caesar_bg_1-7,24,5.43-5.51,Caesar,Caesar,0.7271,0.7271
+form,1000,200,leave-one-work-out,caesar_bg_1-7,25,5.51-6.1,Caesar,Caesar,0.6924,0.6924
+form,1000,200,leave-one-work-out,caesar_bg_1-7,26,6.1-6.10,Caesar,Caesar,0.7874,0.7874
+form,1000,200,leave-one-work-out,caesar_bg_1-7,27,6.10-6.17,Caesar,Caesar,0.778,0.778
+form,1000,200,leave-one-work-out,caesar_bg_1-7,28,6.17-6.27,Caesar,Caesar,0.7849,0.7849
+form,1000,200,leave-one-work-out,caesar_bg_1-7,29,6.27-6.35,Caesar,Caesar,0.6547,0.6547
+form,1000,200,leave-one-work-out,caesar_bg_1-7,30,6.35-6.44,Caesar,Caesar,0.7343,0.7343
+form,1000,200,leave-one-work-out,caesar_bg_1-7,31,6.44-7.9,Caesar,Caesar,0.7541,0.7541
+form,1000,200,leave-one-work-out,caesar_bg_1-7,32,7.9-7.18,Caesar,Caesar,0.6919,0.6919
+form,1000,200,leave-one-work-out,caesar_bg_1-7,33,7.18-7.25,Caesar,Caesar,0.6725,0.6725
+form,1000,200,leave-one-work-out,caesar_bg_1-7,34,7.25-7.34,Caesar,Caesar,0.7299,0.7299
+form,1000,200,leave-one-work-out,caesar_bg_1-7,35,7.34-7.41,Caesar,Caesar,0.6642,0.6642
+form,1000,200,leave-one-work-out,caesar_bg_1-7,36,7.41-7.50,Caesar,Caesar,0.6834,0.6834
+form,1000,200,leave-one-work-out,caesar_bg_1-7,37,7.50-7.59,Caesar,Caesar,0.6804,0.6804
+form,1000,200,leave-one-work-out,caesar_bg_1-7,38,7.59-7.67,Caesar,Caesar,0.7358,0.7358
+form,1000,200,leave-one-work-out,caesar_bg_1-7,39,7.67-7.76,Caesar,Caesar,0.7975,0.7975
+form,1000,200,leave-one-work-out,caesar_bg_1-7,40,7.76-7.82,Caesar,Caesar,0.7447,0.7447
+form,1000,200,leave-one-work-out,sallust_catilina,0,1-7,Sallust,Sallust,0.7167,0.7167
+form,1000,200,leave-one-work-out,sallust_catilina,1,7-15,Sallust,Sallust,0.6959,0.6959
+form,1000,200,leave-one-work-out,sallust_catilina,2,15-21,Sallust,Sallust,0.6537,0.6537
+form,1000,200,leave-one-work-out,sallust_catilina,3,21-30,Sallust,Sallust,0.6905,0.6905
+form,1000,200,leave-one-work-out,sallust_catilina,4,30-37,Sallust,Sallust,0.6877,0.6877
+form,1000,200,leave-one-work-out,sallust_catilina,5,37-45,Sallust,Sallust,0.7091,0.7091
+form,1000,200,leave-one-work-out,sallust_catilina,6,45-51,Sallust,Sallust,0.6774,0.6774
+form,1000,200,leave-one-work-out,sallust_catilina,7,51-52,Sallust,Sallust,0.7414,0.7414
+form,1000,200,leave-one-work-out,sallust_catilina,8,52-55,Sallust,Sallust,0.6627,0.6627
+form,1000,200,leave-one-work-out,sallust_catilina,9,55-61,Sallust,Sallust,0.7522,0.7522
+form,1000,200,leave-one-work-out,sallust_iugurtha,0,1-7,Sallust,Sallust,0.631,0.631
+form,1000,200,leave-one-work-out,sallust_iugurtha,1,7-13,Sallust,Sallust,0.6542,0.6542
+form,1000,200,leave-one-work-out,sallust_iugurtha,2,13-15,Sallust,Sallust,0.5971,0.5971
+form,1000,200,leave-one-work-out,sallust_iugurtha,3,15-21,Sallust,Sallust,0.5882,0.5882
+form,1000,200,leave-one-work-out,sallust_iugurtha,4,21-29,Sallust,Sallust,0.6364,0.6364
+form,1000,200,leave-one-work-out,sallust_iugurtha,5,29-31,Sallust,Sallust,0.6313,0.6313
+form,1000,200,leave-one-work-out,sallust_iugurtha,6,31-38,Sallust,Sallust,0.5965,0.5965
+form,1000,200,leave-one-work-out,sallust_iugurtha,7,38-44,Sallust,Sallust,0.6083,0.6083
+form,1000,200,leave-one-work-out,sallust_iugurtha,8,44-50,Sallust,Sallust,0.7205,0.7205
+form,1000,200,leave-one-work-out,sallust_iugurtha,9,50-56,Sallust,Sallust,0.7067,0.7067
+form,1000,200,leave-one-work-out,sallust_iugurtha,10,56-62,Sallust,Sallust,0.6832,0.6832
+form,1000,200,leave-one-work-out,sallust_iugurtha,11,62-68,Sallust,Sallust,0.7027,0.7027
+form,1000,200,leave-one-work-out,sallust_iugurtha,12,68-75,Sallust,Sallust,0.7084,0.7084
+form,1000,200,leave-one-work-out,sallust_iugurtha,13,75-83,Sallust,Sallust,0.6993,0.6993
+form,1000,200,leave-one-work-out,sallust_iugurtha,14,83-85,Sallust,Sallust,0.6458,0.6458
+form,1000,200,leave-one-work-out,sallust_iugurtha,15,85-90,Sallust,Sallust,0.6667,0.6667
+form,1000,200,leave-one-work-out,sallust_iugurtha,16,90-95,Sallust,Sallust,0.7235,0.7235
+form,1000,200,leave-one-work-out,sallust_iugurtha,17,95-101,Sallust,Sallust,0.8158,0.8158
+form,1000,200,leave-one-work-out,sallust_iugurtha,18,101-106,Sallust,Sallust,0.7295,0.7295
+form,1000,200,leave-one-work-out,sallust_iugurtha,19,106-114,Sallust,Sallust,0.7227,0.7227
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,0,1.1-1.9,Caesar,Caesar,0.7964,0.7964
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,1,1.9-1.16,Caesar,Caesar,0.783,0.783
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,2,1.16-1.24,Caesar,Caesar,0.7539,0.7539
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,3,1.24-1.31,Caesar,Caesar,0.7618,0.7618
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,4,1.31-1.39,Caesar,Caesar,0.8371,0.8371
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,5,1.39-1.43,Caesar,Caesar,0.7697,0.7697
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,6,1.43-1.50,Caesar,Caesar,0.8525,0.8525
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,7,1.50-2.5,Caesar,Caesar,0.7968,0.7968
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,8,2.5-2.13,Caesar,Caesar,0.7515,0.7515
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,9,2.13-2.23,Caesar,Caesar,0.7686,0.7686
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,10,2.23-2.31,Caesar,Caesar,0.8056,0.8056
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,11,2.31-3.6,Caesar,Caesar,0.7057,0.7057
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,12,3.6-3.14,Caesar,Caesar,0.7443,0.7443
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,13,3.14-3.22,Caesar,Caesar,0.6993,0.6993
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,14,3.22-4.2,Caesar,Caesar,0.6779,0.6779
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,15,4.2-4.12,Caesar,Caesar,0.8026,0.8026
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,16,4.12-4.20,Caesar,Caesar,0.7421,0.7421
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,17,4.20-4.27,Caesar,Caesar,0.7416,0.7416
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,18,4.27-4.38,Caesar,Caesar,0.7795,0.7795
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,19,4.38-5.8,Caesar,Caesar,0.7772,0.7772
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,20,5.8-5.16,Caesar,Caesar,0.7508,0.7508
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,21,5.16-5.26,Caesar,Caesar,0.6987,0.6987
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,22,5.26-5.34,Caesar,Caesar,0.7794,0.7794
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,23,5.34-5.43,Caesar,Caesar,0.7495,0.7495
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,24,5.43-5.51,Caesar,Caesar,0.7598,0.7598
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,25,5.51-6.1,Caesar,Caesar,0.7076,0.7076
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,26,6.1-6.10,Caesar,Caesar,0.7875,0.7875
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,27,6.10-6.17,Caesar,Caesar,0.7793,0.7793
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,28,6.17-6.27,Caesar,Caesar,0.7678,0.7678
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,29,6.27-6.35,Caesar,Caesar,0.6746,0.6746
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,30,6.35-6.44,Caesar,Caesar,0.7433,0.7433
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,31,6.44-7.9,Caesar,Caesar,0.7541,0.7541
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,32,7.9-7.18,Caesar,Caesar,0.7356,0.7356
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,33,7.18-7.25,Caesar,Caesar,0.6558,0.6558
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,34,7.25-7.34,Caesar,Caesar,0.7135,0.7135
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,35,7.34-7.41,Caesar,Caesar,0.6552,0.6552
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,36,7.41-7.50,Caesar,Caesar,0.655,0.655
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,37,7.50-7.59,Caesar,Caesar,0.7038,0.7038
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,38,7.59-7.67,Caesar,Caesar,0.705,0.705
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,39,7.67-7.76,Caesar,Caesar,0.7401,0.7401
+form,1000,300,leave-one-chunk-out,caesar_bg_1-7,40,7.76-7.82,Caesar,Caesar,0.754,0.754
+form,1000,300,leave-one-chunk-out,caesar_bc,0,1.1-1.8,Caesar,Caesar,0.7423,0.7423
+form,1000,300,leave-one-chunk-out,caesar_bc,1,1.8-1.18,Caesar,Caesar,0.7675,0.7675
+form,1000,300,leave-one-chunk-out,caesar_bc,2,1.18-1.25,Caesar,Caesar,0.6916,0.6916
+form,1000,300,leave-one-chunk-out,caesar_bc,3,1.25-1.34,Caesar,Caesar,0.7001,0.7001
+form,1000,300,leave-one-chunk-out,caesar_bc,4,1.34-1.43,Caesar,Caesar,0.8101,0.8101
+form,1000,300,leave-one-chunk-out,caesar_bc,5,1.43-1.52,Caesar,Caesar,0.8004,0.8004
+form,1000,300,leave-one-chunk-out,caesar_bc,6,1.52-1.63,Caesar,Caesar,0.7374,0.7374
+form,1000,300,leave-one-chunk-out,caesar_bc,7,1.63-1.72,Caesar,Caesar,0.8084,0.8084
+form,1000,300,leave-one-chunk-out,caesar_bc,8,1.72-1.81,Caesar,Caesar,0.7347,0.7347
+form,1000,300,leave-one-chunk-out,caesar_bc,9,1.81-1.87,Caesar,Caesar,0.7283,0.7283
+form,1000,300,leave-one-chunk-out,caesar_bc,10,1.87-2.9,Caesar,Caesar,0.6955,0.6955
+form,1000,300,leave-one-chunk-out,caesar_bc,11,2.9-2.16,Caesar,Caesar,0.7462,0.7462
+form,1000,300,leave-one-chunk-out,caesar_bc,12,2.16-2.22,Caesar,Caesar,0.7588,0.7588
+form,1000,300,leave-one-chunk-out,caesar_bc,13,2.22-2.31,Caesar,Caesar,0.739,0.739
+form,1000,300,leave-one-chunk-out,caesar_bc,14,2.31-2.36,Caesar,Caesar,0.7744,0.7744
+form,1000,300,leave-one-chunk-out,caesar_bc,15,2.36-2.44,Caesar,Caesar,0.718,0.718
+form,1000,300,leave-one-chunk-out,caesar_bc,16,2.44-3.10,Caesar,Caesar,0.7069,0.7069
+form,1000,300,leave-one-chunk-out,caesar_bc,17,3.10-3.17,Caesar,Caesar,0.8002,0.8002
+form,1000,300,leave-one-chunk-out,caesar_bc,18,3.17-3.25,Caesar,Caesar,0.6914,0.6914
+form,1000,300,leave-one-chunk-out,caesar_bc,19,3.25-3.34,Caesar,Caesar,0.706,0.706
+form,1000,300,leave-one-chunk-out,caesar_bc,20,3.34-3.42,Caesar,Caesar,0.7222,0.7222
+form,1000,300,leave-one-chunk-out,caesar_bc,21,3.42-3.49,Caesar,Caesar,0.7591,0.7591
+form,1000,300,leave-one-chunk-out,caesar_bc,22,3.50-3.60,Caesar,Caesar,0.6957,0.6957
+form,1000,300,leave-one-chunk-out,caesar_bc,23,3.60-3.68,Caesar,Caesar,0.6808,0.6808
+form,1000,300,leave-one-chunk-out,caesar_bc,24,3.68-3.76,Caesar,Caesar,0.7347,0.7347
+form,1000,300,leave-one-chunk-out,caesar_bc,25,3.76-3.84,Caesar,Caesar,0.742,0.742
+form,1000,300,leave-one-chunk-out,caesar_bc,26,3.84-3.92,Caesar,Caesar,0.7636,0.7636
+form,1000,300,leave-one-chunk-out,caesar_bc,27,3.92-3.101,Caesar,Caesar,0.7088,0.7088
+form,1000,300,leave-one-chunk-out,caesar_bc,28,3.101-3.108,Caesar,Caesar,0.7373,0.7373
+form,1000,300,leave-one-chunk-out,hirtius_bg_8,0,8.0-8.7,Hirtius,Hirtius,0.6973,0.6973
+form,1000,300,leave-one-chunk-out,hirtius_bg_8,1,8.7-8.16,Hirtius,Hirtius,0.7972,0.7972
+form,1000,300,leave-one-chunk-out,hirtius_bg_8,2,8.16-8.25,Hirtius,Hirtius,0.6302,0.6302
+form,1000,300,leave-one-chunk-out,hirtius_bg_8,3,8.25-8.36,Hirtius,Hirtius,0.6957,0.6957
+form,1000,300,leave-one-chunk-out,hirtius_bg_8,4,8.36-8.46,Hirtius,Hirtius,0.6819,0.6819
+form,1000,300,leave-one-chunk-out,hirtius_bg_8,5,8.46-8.55,Hirtius,Hirtius,0.7381,0.7381
+form,1000,300,leave-one-chunk-out,sallust_catilina,0,1-7,Sallust,Sallust,0.7308,0.7308
+form,1000,300,leave-one-chunk-out,sallust_catilina,1,7-15,Sallust,Sallust,0.7053,0.7053
+form,1000,300,leave-one-chunk-out,sallust_catilina,2,15-21,Sallust,Sallust,0.6403,0.6403
+form,1000,300,leave-one-chunk-out,sallust_catilina,3,21-30,Sallust,Sallust,0.7071,0.7071
+form,1000,300,leave-one-chunk-out,sallust_catilina,4,30-37,Sallust,Sallust,0.649,0.649
+form,1000,300,leave-one-chunk-out,sallust_catilina,5,37-45,Sallust,Sallust,0.7291,0.7291
+form,1000,300,leave-one-chunk-out,sallust_catilina,6,45-51,Sallust,Sallust,0.6622,0.6622
+form,1000,300,leave-one-chunk-out,sallust_catilina,7,51-52,Sallust,Sallust,0.6997,0.6997
+form,1000,300,leave-one-chunk-out,sallust_catilina,8,52-55,Sallust,Sallust,0.646,0.646
+form,1000,300,leave-one-chunk-out,sallust_catilina,9,55-61,Sallust,Sallust,0.7419,0.7419
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,0,1-7,Sallust,Sallust,0.6525,0.6525
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,1,7-13,Sallust,Sallust,0.644,0.644
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,2,13-15,Sallust,Sallust,0.6923,0.6923
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,3,15-21,Sallust,Sallust,0.628,0.628
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,4,21-29,Sallust,Sallust,0.6415,0.6415
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,5,29-31,Sallust,Sallust,0.6551,0.6551
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,6,31-38,Sallust,Sallust,0.6346,0.6346
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,7,38-44,Sallust,Sallust,0.5902,0.5902
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,8,44-50,Sallust,Sallust,0.6451,0.6451
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,9,50-56,Sallust,Sallust,0.6634,0.6634
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,10,56-62,Sallust,Sallust,0.7195,0.7195
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,11,62-68,Sallust,Sallust,0.6956,0.6956
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,12,68-75,Sallust,Sallust,0.6815,0.6815
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,13,75-83,Sallust,Sallust,0.6644,0.6644
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,14,83-85,Sallust,Sallust,0.7174,0.7174
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,15,85-90,Sallust,Sallust,0.6178,0.6178
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,16,90-95,Sallust,Sallust,0.692,0.692
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,17,95-101,Sallust,Sallust,0.7083,0.7083
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,18,101-106,Sallust,Sallust,0.6404,0.6404
+form,1000,300,leave-one-chunk-out,sallust_iugurtha,19,106-114,Sallust,Sallust,0.7207,0.7207
+form,1000,300,leave-one-chunk-out,nepos_vitae,0,Miltiades 1-Miltiades 7,Nepos,Nepos,0.6878,0.6878
+form,1000,300,leave-one-chunk-out,nepos_vitae,1,Miltiades 7-Themistocles 6,Nepos,Nepos,0.665,0.665
+form,1000,300,leave-one-chunk-out,nepos_vitae,2,Themistocles 6-Aristides 2,Nepos,Nepos,0.652,0.652
+form,1000,300,leave-one-chunk-out,nepos_vitae,3,Aristides 2-Cimon 1,Nepos,Nepos,0.6357,0.6357
+form,1000,300,leave-one-chunk-out,nepos_vitae,4,Cimon 1-Alcibiades 1,Nepos,Nepos,0.6014,0.6014
+form,1000,300,leave-one-chunk-out,nepos_vitae,5,Alcibiades 1-Alcibiades 7,Nepos,Nepos,0.6006,0.6006
+form,1000,300,leave-one-chunk-out,nepos_vitae,6,Alcibiades 7-Thrasybulus 2,Nepos,Nepos,0.6495,0.6495
+form,1000,300,leave-one-chunk-out,nepos_vitae,7,Thrasybulus 2-Conon 5,Nepos,Nepos,0.6296,0.6296
+form,1000,300,leave-one-chunk-out,nepos_vitae,8,Conon 5-Dion 7,Nepos,Nepos,0.6201,0.6201
+form,1000,300,leave-one-chunk-out,nepos_vitae,9,Dion 7-Chabrias 2,Nepos,Nepos,0.5974,0.5974
+form,1000,300,leave-one-chunk-out,nepos_vitae,10,Chabrias 2-Datames 2,Nepos,Nepos,0.625,0.625
+form,1000,300,leave-one-chunk-out,nepos_vitae,11,Datames 2-Datames 8,Nepos,Nepos,0.7233,0.7233
+form,1000,300,leave-one-chunk-out,nepos_vitae,12,Datames 8-Epaminondas 3,Nepos,Nepos,0.627,0.627
+form,1000,300,leave-one-chunk-out,nepos_vitae,13,Epaminondas 3-Epaminondas 10,Nepos,Nepos,0.6436,0.6436
+form,1000,300,leave-one-chunk-out,nepos_vitae,14,Epaminondas 10-Agesilaus 2,Nepos,Nepos,0.6055,0.6055
+form,1000,300,leave-one-chunk-out,nepos_vitae,15,Agesilaus 2-Agesilaus 8,Nepos,Nepos,0.6223,0.6223
+form,1000,300,leave-one-chunk-out,nepos_vitae,16,Agesilaus 8-Eumenes 6,Nepos,Nepos,0.6763,0.6763
+form,1000,300,leave-one-chunk-out,nepos_vitae,17,Eumenes 6-Eumenes 12,Nepos,Nepos,0.6965,0.6965
+form,1000,300,leave-one-chunk-out,nepos_vitae,18,Eumenes 12-Timoleon 2,Nepos,Nepos,0.6106,0.6106
+form,1000,300,leave-one-chunk-out,nepos_vitae,19,Timoleon 2-Hamilcar 1,Nepos,Nepos,0.6276,0.6276
+form,1000,300,leave-one-chunk-out,nepos_vitae,20,Hamilcar 1-Hannibal 5,Nepos,Nepos,0.6692,0.6692
+form,1000,300,leave-one-chunk-out,nepos_vitae,21,Hannibal 5-Hannibal 12,Nepos,Nepos,0.7285,0.7285
+form,1000,300,leave-one-chunk-out,nepos_vitae,22,Hannibal 12-Atticus 4,Nepos,Nepos,0.6362,0.6362
+form,1000,300,leave-one-chunk-out,nepos_vitae,23,Atticus 4-Atticus 10,Nepos,Nepos,0.6615,0.6615
+form,1000,300,leave-one-chunk-out,nepos_vitae,24,Atticus 10-Atticus 16,Nepos,Nepos,0.6696,0.6696
+form,1000,300,leave-one-work-out,caesar_bc,0,1.1-1.8,Caesar,Caesar,0.7631,0.7631
+form,1000,300,leave-one-work-out,caesar_bc,1,1.8-1.18,Caesar,Caesar,0.7967,0.7967
+form,1000,300,leave-one-work-out,caesar_bc,2,1.18-1.25,Caesar,Caesar,0.7022,0.7022
+form,1000,300,leave-one-work-out,caesar_bc,3,1.25-1.34,Caesar,Caesar,0.7065,0.7065
+form,1000,300,leave-one-work-out,caesar_bc,4,1.34-1.43,Caesar,Caesar,0.7987,0.7987
+form,1000,300,leave-one-work-out,caesar_bc,5,1.43-1.52,Caesar,Caesar,0.7804,0.7804
+form,1000,300,leave-one-work-out,caesar_bc,6,1.52-1.63,Caesar,Caesar,0.7321,0.7321
+form,1000,300,leave-one-work-out,caesar_bc,7,1.63-1.72,Caesar,Caesar,0.8009,0.8009
+form,1000,300,leave-one-work-out,caesar_bc,8,1.72-1.81,Caesar,Caesar,0.7326,0.7326
+form,1000,300,leave-one-work-out,caesar_bc,9,1.81-1.87,Caesar,Caesar,0.7232,0.7232
+form,1000,300,leave-one-work-out,caesar_bc,10,1.87-2.9,Caesar,Caesar,0.7018,0.7018
+form,1000,300,leave-one-work-out,caesar_bc,11,2.9-2.16,Caesar,Caesar,0.7438,0.7438
+form,1000,300,leave-one-work-out,caesar_bc,12,2.16-2.22,Caesar,Caesar,0.7563,0.7563
+form,1000,300,leave-one-work-out,caesar_bc,13,2.22-2.31,Caesar,Caesar,0.749,0.749
+form,1000,300,leave-one-work-out,caesar_bc,14,2.31-2.36,Caesar,Caesar,0.7793,0.7793
+form,1000,300,leave-one-work-out,caesar_bc,15,2.36-2.44,Caesar,Caesar,0.7165,0.7165
+form,1000,300,leave-one-work-out,caesar_bc,16,2.44-3.10,Caesar,Caesar,0.7247,0.7247
+form,1000,300,leave-one-work-out,caesar_bc,17,3.10-3.17,Caesar,Caesar,0.8065,0.8065
+form,1000,300,leave-one-work-out,caesar_bc,18,3.17-3.25,Caesar,Caesar,0.6829,0.6829
+form,1000,300,leave-one-work-out,caesar_bc,19,3.25-3.34,Caesar,Caesar,0.7135,0.7135
+form,1000,300,leave-one-work-out,caesar_bc,20,3.34-3.42,Caesar,Caesar,0.7504,0.7504
+form,1000,300,leave-one-work-out,caesar_bc,21,3.42-3.49,Caesar,Caesar,0.7747,0.7747
+form,1000,300,leave-one-work-out,caesar_bc,22,3.50-3.60,Caesar,Caesar,0.6957,0.6957
+form,1000,300,leave-one-work-out,caesar_bc,23,3.60-3.68,Caesar,Caesar,0.6887,0.6887
+form,1000,300,leave-one-work-out,caesar_bc,24,3.68-3.76,Caesar,Caesar,0.7445,0.7445
+form,1000,300,leave-one-work-out,caesar_bc,25,3.76-3.84,Caesar,Caesar,0.7612,0.7612
+form,1000,300,leave-one-work-out,caesar_bc,26,3.84-3.92,Caesar,Caesar,0.7663,0.7663
+form,1000,300,leave-one-work-out,caesar_bc,27,3.92-3.101,Caesar,Caesar,0.7056,0.7056
+form,1000,300,leave-one-work-out,caesar_bc,28,3.101-3.108,Caesar,Caesar,0.7737,0.7737
+form,1000,300,leave-one-work-out,caesar_bg_1-7,0,1.1-1.9,Caesar,Caesar,0.7967,0.7967
+form,1000,300,leave-one-work-out,caesar_bg_1-7,1,1.9-1.16,Caesar,Caesar,0.7913,0.7913
+form,1000,300,leave-one-work-out,caesar_bg_1-7,2,1.16-1.24,Caesar,Caesar,0.7684,0.7684
+form,1000,300,leave-one-work-out,caesar_bg_1-7,3,1.24-1.31,Caesar,Caesar,0.7792,0.7792
+form,1000,300,leave-one-work-out,caesar_bg_1-7,4,1.31-1.39,Caesar,Caesar,0.8458,0.8458
+form,1000,300,leave-one-work-out,caesar_bg_1-7,5,1.39-1.43,Caesar,Caesar,0.785,0.785
+form,1000,300,leave-one-work-out,caesar_bg_1-7,6,1.43-1.50,Caesar,Caesar,0.8724,0.8724
+form,1000,300,leave-one-work-out,caesar_bg_1-7,7,1.50-2.5,Caesar,Caesar,0.84,0.84
+form,1000,300,leave-one-work-out,caesar_bg_1-7,8,2.5-2.13,Caesar,Caesar,0.7566,0.7566
+form,1000,300,leave-one-work-out,caesar_bg_1-7,9,2.13-2.23,Caesar,Caesar,0.7834,0.7834
+form,1000,300,leave-one-work-out,caesar_bg_1-7,10,2.23-2.31,Caesar,Caesar,0.8068,0.8068
+form,1000,300,leave-one-work-out,caesar_bg_1-7,11,2.31-3.6,Caesar,Caesar,0.707,0.707
+form,1000,300,leave-one-work-out,caesar_bg_1-7,12,3.6-3.14,Caesar,Caesar,0.7282,0.7282
+form,1000,300,leave-one-work-out,caesar_bg_1-7,13,3.14-3.22,Caesar,Caesar,0.7088,0.7088
+form,1000,300,leave-one-work-out,caesar_bg_1-7,14,3.22-4.2,Caesar,Caesar,0.6748,0.6748
+form,1000,300,leave-one-work-out,caesar_bg_1-7,15,4.2-4.12,Caesar,Caesar,0.7975,0.7975
+form,1000,300,leave-one-work-out,caesar_bg_1-7,16,4.12-4.20,Caesar,Caesar,0.7741,0.7741
+form,1000,300,leave-one-work-out,caesar_bg_1-7,17,4.20-4.27,Caesar,Caesar,0.7361,0.7361
+form,1000,300,leave-one-work-out,caesar_bg_1-7,18,4.27-4.38,Caesar,Caesar,0.7609,0.7609
+form,1000,300,leave-one-work-out,caesar_bg_1-7,19,4.38-5.8,Caesar,Caesar,0.7645,0.7645
+form,1000,300,leave-one-work-out,caesar_bg_1-7,20,5.8-5.16,Caesar,Caesar,0.6902,0.6902
+form,1000,300,leave-one-work-out,caesar_bg_1-7,21,5.16-5.26,Caesar,Caesar,0.6875,0.6875
+form,1000,300,leave-one-work-out,caesar_bg_1-7,22,5.26-5.34,Caesar,Caesar,0.7994,0.7994
+form,1000,300,leave-one-work-out,caesar_bg_1-7,23,5.34-5.43,Caesar,Caesar,0.7272,0.7272
+form,1000,300,leave-one-work-out,caesar_bg_1-7,24,5.43-5.51,Caesar,Caesar,0.7427,0.7427
+form,1000,300,leave-one-work-out,caesar_bg_1-7,25,5.51-6.1,Caesar,Caesar,0.6972,0.6972
+form,1000,300,leave-one-work-out,caesar_bg_1-7,26,6.1-6.10,Caesar,Caesar,0.7868,0.7868
+form,1000,300,leave-one-work-out,caesar_bg_1-7,27,6.10-6.17,Caesar,Caesar,0.7639,0.7639
+form,1000,300,leave-one-work-out,caesar_bg_1-7,28,6.17-6.27,Caesar,Caesar,0.7664,0.7664
+form,1000,300,leave-one-work-out,caesar_bg_1-7,29,6.27-6.35,Caesar,Caesar,0.6454,0.6454
+form,1000,300,leave-one-work-out,caesar_bg_1-7,30,6.35-6.44,Caesar,Caesar,0.7226,0.7226
+form,1000,300,leave-one-work-out,caesar_bg_1-7,31,6.44-7.9,Caesar,Caesar,0.7513,0.7513
+form,1000,300,leave-one-work-out,caesar_bg_1-7,32,7.9-7.18,Caesar,Caesar,0.7084,0.7084
+form,1000,300,leave-one-work-out,caesar_bg_1-7,33,7.18-7.25,Caesar,Caesar,0.6451,0.6451
+form,1000,300,leave-one-work-out,caesar_bg_1-7,34,7.25-7.34,Caesar,Caesar,0.7268,0.7268
+form,1000,300,leave-one-work-out,caesar_bg_1-7,35,7.34-7.41,Caesar,Caesar,0.6459,0.6459
+form,1000,300,leave-one-work-out,caesar_bg_1-7,36,7.41-7.50,Caesar,Caesar,0.6641,0.6641
+form,1000,300,leave-one-work-out,caesar_bg_1-7,37,7.50-7.59,Caesar,Caesar,0.6748,0.6748
+form,1000,300,leave-one-work-out,caesar_bg_1-7,38,7.59-7.67,Caesar,Caesar,0.702,0.702
+form,1000,300,leave-one-work-out,caesar_bg_1-7,39,7.67-7.76,Caesar,Caesar,0.7646,0.7646
+form,1000,300,leave-one-work-out,caesar_bg_1-7,40,7.76-7.82,Caesar,Caesar,0.7437,0.7437
+form,1000,300,leave-one-work-out,sallust_catilina,0,1-7,Sallust,Sallust,0.7367,0.7367
+form,1000,300,leave-one-work-out,sallust_catilina,1,7-15,Sallust,Sallust,0.7233,0.7233
+form,1000,300,leave-one-work-out,sallust_catilina,2,15-21,Sallust,Sallust,0.6576,0.6576
+form,1000,300,leave-one-work-out,sallust_catilina,3,21-30,Sallust,Sallust,0.7483,0.7483
+form,1000,300,leave-one-work-out,sallust_catilina,4,30-37,Sallust,Sallust,0.6617,0.6617
+form,1000,300,leave-one-work-out,sallust_catilina,5,37-45,Sallust,Sallust,0.7663,0.7663
+form,1000,300,leave-one-work-out,sallust_catilina,6,45-51,Sallust,Sallust,0.6994,0.6994
+form,1000,300,leave-one-work-out,sallust_catilina,7,51-52,Sallust,Sallust,0.7313,0.7313
+form,1000,300,leave-one-work-out,sallust_catilina,8,52-55,Sallust,Sallust,0.6623,0.6623
+form,1000,300,leave-one-work-out,sallust_catilina,9,55-61,Sallust,Sallust,0.7466,0.7466
+form,1000,300,leave-one-work-out,sallust_iugurtha,0,1-7,Sallust,Sallust,0.6178,0.6178
+form,1000,300,leave-one-work-out,sallust_iugurtha,1,7-13,Sallust,Sallust,0.6679,0.6679
+form,1000,300,leave-one-work-out,sallust_iugurtha,2,13-15,Sallust,Sallust,0.6195,0.6195
+form,1000,300,leave-one-work-out,sallust_iugurtha,3,15-21,Sallust,Sallust,0.628,0.628
+form,1000,300,leave-one-work-out,sallust_iugurtha,4,21-29,Sallust,Sallust,0.6328,0.6328
+form,1000,300,leave-one-work-out,sallust_iugurtha,5,29-31,Sallust,Sallust,0.6215,0.6215
+form,1000,300,leave-one-work-out,sallust_iugurtha,6,31-38,Sallust,Sallust,0.6566,0.6566
+form,1000,300,leave-one-work-out,sallust_iugurtha,7,38-44,Sallust,Sallust,0.6183,0.6183
+form,1000,300,leave-one-work-out,sallust_iugurtha,8,44-50,Sallust,Sallust,0.7086,0.7086
+form,1000,300,leave-one-work-out,sallust_iugurtha,9,50-56,Sallust,Sallust,0.7136,0.7136
+form,1000,300,leave-one-work-out,sallust_iugurtha,10,56-62,Sallust,Sallust,0.7291,0.7291
+form,1000,300,leave-one-work-out,sallust_iugurtha,11,62-68,Sallust,Sallust,0.7392,0.7392
+form,1000,300,leave-one-work-out,sallust_iugurtha,12,68-75,Sallust,Sallust,0.7124,0.7124
+form,1000,300,leave-one-work-out,sallust_iugurtha,13,75-83,Sallust,Sallust,0.7038,0.7038
+form,1000,300,leave-one-work-out,sallust_iugurtha,14,83-85,Sallust,Sallust,0.6124,0.6124
+form,1000,300,leave-one-work-out,sallust_iugurtha,15,85-90,Sallust,Sallust,0.64,0.64
+form,1000,300,leave-one-work-out,sallust_iugurtha,16,90-95,Sallust,Sallust,0.746,0.746
+form,1000,300,leave-one-work-out,sallust_iugurtha,17,95-101,Sallust,Sallust,0.7618,0.7618
+form,1000,300,leave-one-work-out,sallust_iugurtha,18,101-106,Sallust,Sallust,0.7002,0.7002
+form,1000,300,leave-one-work-out,sallust_iugurtha,19,106-114,Sallust,Sallust,0.7333,0.7333
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,0,1.1-1.9,Caesar,Caesar,0.8188,0.8188
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,1,1.9-1.16,Caesar,Caesar,0.7472,0.7472
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,2,1.16-1.24,Caesar,Caesar,0.7462,0.7462
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,3,1.24-1.31,Caesar,Caesar,0.7401,0.7401
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,4,1.31-1.39,Caesar,Caesar,0.8108,0.8108
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,5,1.39-1.43,Caesar,Caesar,0.7673,0.7673
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,6,1.43-1.50,Caesar,Caesar,0.8147,0.8147
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,7,1.50-2.5,Caesar,Caesar,0.7496,0.7496
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,8,2.5-2.13,Caesar,Caesar,0.7431,0.7431
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,9,2.13-2.23,Caesar,Caesar,0.755,0.755
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,10,2.23-2.31,Caesar,Caesar,0.7455,0.7455
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,11,2.31-3.6,Caesar,Caesar,0.7264,0.7264
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,12,3.6-3.14,Caesar,Caesar,0.7226,0.7226
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,13,3.14-3.22,Caesar,Caesar,0.6789,0.6789
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,14,3.22-4.2,Caesar,Caesar,0.6904,0.6904
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,15,4.2-4.12,Caesar,Caesar,0.7407,0.7407
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,16,4.12-4.20,Caesar,Caesar,0.7353,0.7353
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,17,4.20-4.27,Caesar,Caesar,0.7248,0.7248
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,18,4.27-4.38,Caesar,Caesar,0.7279,0.7279
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,19,4.38-5.8,Caesar,Caesar,0.7503,0.7503
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,20,5.8-5.16,Caesar,Caesar,0.7182,0.7182
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,21,5.16-5.26,Caesar,Caesar,0.698,0.698
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,22,5.26-5.34,Caesar,Caesar,0.7398,0.7398
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,23,5.34-5.43,Caesar,Caesar,0.7442,0.7442
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,24,5.43-5.51,Caesar,Caesar,0.7711,0.7711
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,25,5.51-6.1,Caesar,Caesar,0.7358,0.7358
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,26,6.1-6.10,Caesar,Caesar,0.7519,0.7519
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,27,6.10-6.17,Caesar,Caesar,0.7773,0.7773
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,28,6.17-6.27,Caesar,Caesar,0.7365,0.7365
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,29,6.27-6.35,Caesar,Caesar,0.6906,0.6906
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,30,6.35-6.44,Caesar,Caesar,0.7415,0.7415
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,31,6.44-7.9,Caesar,Caesar,0.766,0.766
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,32,7.9-7.18,Caesar,Caesar,0.7379,0.7379
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,33,7.18-7.25,Caesar,Caesar,0.6954,0.6954
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,34,7.25-7.34,Caesar,Caesar,0.7316,0.7316
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,35,7.34-7.41,Caesar,Caesar,0.6855,0.6855
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,36,7.41-7.50,Caesar,Caesar,0.6951,0.6951
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,37,7.50-7.59,Caesar,Caesar,0.7113,0.7113
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,38,7.59-7.67,Caesar,Caesar,0.7342,0.7342
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,39,7.67-7.76,Caesar,Caesar,0.7577,0.7577
+form,1000,500,leave-one-chunk-out,caesar_bg_1-7,40,7.76-7.82,Caesar,Caesar,0.7261,0.7261
+form,1000,500,leave-one-chunk-out,caesar_bc,0,1.1-1.8,Caesar,Caesar,0.7526,0.7526
+form,1000,500,leave-one-chunk-out,caesar_bc,1,1.8-1.18,Caesar,Caesar,0.7856,0.7856
+form,1000,500,leave-one-chunk-out,caesar_bc,2,1.18-1.25,Caesar,Caesar,0.7076,0.7076
+form,1000,500,leave-one-chunk-out,caesar_bc,3,1.25-1.34,Caesar,Caesar,0.7,0.7
+form,1000,500,leave-one-chunk-out,caesar_bc,4,1.34-1.43,Caesar,Caesar,0.7854,0.7854
+form,1000,500,leave-one-chunk-out,caesar_bc,5,1.43-1.52,Caesar,Caesar,0.7783,0.7783
+form,1000,500,leave-one-chunk-out,caesar_bc,6,1.52-1.63,Caesar,Caesar,0.7526,0.7526
+form,1000,500,leave-one-chunk-out,caesar_bc,7,1.63-1.72,Caesar,Caesar,0.7907,0.7907
+form,1000,500,leave-one-chunk-out,caesar_bc,8,1.72-1.81,Caesar,Caesar,0.7284,0.7284
+form,1000,500,leave-one-chunk-out,caesar_bc,9,1.81-1.87,Caesar,Caesar,0.7432,0.7432
+form,1000,500,leave-one-chunk-out,caesar_bc,10,1.87-2.9,Caesar,Caesar,0.7072,0.7072
+form,1000,500,leave-one-chunk-out,caesar_bc,11,2.9-2.16,Caesar,Caesar,0.7264,0.7264
+form,1000,500,leave-one-chunk-out,caesar_bc,12,2.16-2.22,Caesar,Caesar,0.7752,0.7752
+form,1000,500,leave-one-chunk-out,caesar_bc,13,2.22-2.31,Caesar,Caesar,0.7212,0.7212
+form,1000,500,leave-one-chunk-out,caesar_bc,14,2.31-2.36,Caesar,Caesar,0.7404,0.7404
+form,1000,500,leave-one-chunk-out,caesar_bc,15,2.36-2.44,Caesar,Caesar,0.758,0.758
+form,1000,500,leave-one-chunk-out,caesar_bc,16,2.44-3.10,Caesar,Caesar,0.732,0.732
+form,1000,500,leave-one-chunk-out,caesar_bc,17,3.10-3.17,Caesar,Caesar,0.7652,0.7652
+form,1000,500,leave-one-chunk-out,caesar_bc,18,3.17-3.25,Caesar,Caesar,0.6894,0.6894
+form,1000,500,leave-one-chunk-out,caesar_bc,19,3.25-3.34,Caesar,Caesar,0.6759,0.6759
+form,1000,500,leave-one-chunk-out,caesar_bc,20,3.34-3.42,Caesar,Caesar,0.7143,0.7143
+form,1000,500,leave-one-chunk-out,caesar_bc,21,3.42-3.49,Caesar,Caesar,0.7277,0.7277
+form,1000,500,leave-one-chunk-out,caesar_bc,22,3.50-3.60,Caesar,Caesar,0.7119,0.7119
+form,1000,500,leave-one-chunk-out,caesar_bc,23,3.60-3.68,Caesar,Caesar,0.692,0.692
+form,1000,500,leave-one-chunk-out,caesar_bc,24,3.68-3.76,Caesar,Caesar,0.7458,0.7458
+form,1000,500,leave-one-chunk-out,caesar_bc,25,3.76-3.84,Caesar,Caesar,0.7661,0.7661
+form,1000,500,leave-one-chunk-out,caesar_bc,26,3.84-3.92,Caesar,Caesar,0.7934,0.7934
+form,1000,500,leave-one-chunk-out,caesar_bc,27,3.92-3.101,Caesar,Caesar,0.7114,0.7114
+form,1000,500,leave-one-chunk-out,caesar_bc,28,3.101-3.108,Caesar,Caesar,0.7304,0.7304
+form,1000,500,leave-one-chunk-out,hirtius_bg_8,0,8.0-8.7,Hirtius,Hirtius,0.67,0.67
+form,1000,500,leave-one-chunk-out,hirtius_bg_8,1,8.7-8.16,Hirtius,Hirtius,0.7554,0.7554
+form,1000,500,leave-one-chunk-out,hirtius_bg_8,2,8.16-8.25,Hirtius,Hirtius,0.6457,0.6457
+form,1000,500,leave-one-chunk-out,hirtius_bg_8,3,8.25-8.36,Hirtius,Hirtius,0.7102,0.7102
+form,1000,500,leave-one-chunk-out,hirtius_bg_8,4,8.36-8.46,Hirtius,Hirtius,0.6885,0.6885
+form,1000,500,leave-one-chunk-out,hirtius_bg_8,5,8.46-8.55,Hirtius,Hirtius,0.7105,0.7105
+form,1000,500,leave-one-chunk-out,sallust_catilina,0,1-7,Sallust,Sallust,0.7021,0.7021
+form,1000,500,leave-one-chunk-out,sallust_catilina,1,7-15,Sallust,Sallust,0.6579,0.6579
+form,1000,500,leave-one-chunk-out,sallust_catilina,2,15-21,Sallust,Sallust,0.6482,0.6482
+form,1000,500,leave-one-chunk-out,sallust_catilina,3,21-30,Sallust,Sallust,0.6962,0.6962
+form,1000,500,leave-one-chunk-out,sallust_catilina,4,30-37,Sallust,Sallust,0.6243,0.6243
+form,1000,500,leave-one-chunk-out,sallust_catilina,5,37-45,Sallust,Sallust,0.6915,0.6915
+form,1000,500,leave-one-chunk-out,sallust_catilina,6,45-51,Sallust,Sallust,0.6388,0.6388
+form,1000,500,leave-one-chunk-out,sallust_catilina,7,51-52,Sallust,Sallust,0.66,0.66
+form,1000,500,leave-one-chunk-out,sallust_catilina,8,52-55,Sallust,Sallust,0.6489,0.6489
+form,1000,500,leave-one-chunk-out,sallust_catilina,9,55-61,Sallust,Sallust,0.6874,0.6874
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,0,1-7,Sallust,Sallust,0.6233,0.6233
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,1,7-13,Sallust,Sallust,0.6189,0.6189
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,2,13-15,Sallust,Sallust,0.6747,0.6747
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,3,15-21,Sallust,Sallust,0.6385,0.6385
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,4,21-29,Sallust,Sallust,0.6323,0.6323
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,5,29-31,Sallust,Sallust,0.628,0.628
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,6,31-38,Sallust,Sallust,0.6429,0.6429
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,7,38-44,Sallust,Sallust,0.6078,0.6078
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,8,44-50,Sallust,Sallust,0.6301,0.6301
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,9,50-56,Sallust,Sallust,0.6623,0.6623
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,10,56-62,Sallust,Sallust,0.6953,0.6953
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,11,62-68,Sallust,Sallust,0.6489,0.6489
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,12,68-75,Sallust,Sallust,0.6486,0.6486
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,13,75-83,Sallust,Sallust,0.6588,0.6588
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,14,83-85,Sallust,Sallust,0.6586,0.6586
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,15,85-90,Sallust,Sallust,0.5853,0.5853
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,16,90-95,Sallust,Sallust,0.6568,0.6568
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,17,95-101,Sallust,Sallust,0.6783,0.6783
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,18,101-106,Sallust,Sallust,0.655,0.655
+form,1000,500,leave-one-chunk-out,sallust_iugurtha,19,106-114,Sallust,Sallust,0.7243,0.7243
+form,1000,500,leave-one-chunk-out,nepos_vitae,0,Miltiades 1-Miltiades 7,Nepos,Nepos,0.6609,0.6609
+form,1000,500,leave-one-chunk-out,nepos_vitae,1,Miltiades 7-Themistocles 6,Nepos,Nepos,0.6307,0.6307
+form,1000,500,leave-one-chunk-out,nepos_vitae,2,Themistocles 6-Aristides 2,Nepos,Nepos,0.6193,0.6193
+form,1000,500,leave-one-chunk-out,nepos_vitae,3,Aristides 2-Cimon 1,Nepos,Nepos,0.6038,0.6038
+form,1000,500,leave-one-chunk-out,nepos_vitae,4,Cimon 1-Alcibiades 1,Nepos,Nepos,0.5933,0.5933
+form,1000,500,leave-one-chunk-out,nepos_vitae,5,Alcibiades 1-Alcibiades 7,Nepos,Nepos,0.61,0.61
+form,1000,500,leave-one-chunk-out,nepos_vitae,6,Alcibiades 7-Thrasybulus 2,Nepos,Nepos,0.5979,0.5979
+form,1000,500,leave-one-chunk-out,nepos_vitae,7,Thrasybulus 2-Conon 5,Nepos,Nepos,0.6156,0.6156
+form,1000,500,leave-one-chunk-out,nepos_vitae,8,Conon 5-Dion 7,Nepos,Nepos,0.6178,0.6178
+form,1000,500,leave-one-chunk-out,nepos_vitae,9,Dion 7-Chabrias 2,Nepos,Nepos,0.5881,0.5881
+form,1000,500,leave-one-chunk-out,nepos_vitae,10,Chabrias 2-Datames 2,Nepos,Nepos,0.5845,0.5845
+form,1000,500,leave-one-chunk-out,nepos_vitae,11,Datames 2-Datames 8,Nepos,Nepos,0.6892,0.6892
+form,1000,500,leave-one-chunk-out,nepos_vitae,12,Datames 8-Epaminondas 3,Nepos,Nepos,0.5892,0.5892
+form,1000,500,leave-one-chunk-out,nepos_vitae,13,Epaminondas 3-Epaminondas 10,Nepos,Nepos,0.61,0.61
+form,1000,500,leave-one-chunk-out,nepos_vitae,14,Epaminondas 10-Agesilaus 2,Nepos,Nepos,0.5923,0.5923
+form,1000,500,leave-one-chunk-out,nepos_vitae,15,Agesilaus 2-Agesilaus 8,Nepos,Nepos,0.5876,0.5876
+form,1000,500,leave-one-chunk-out,nepos_vitae,16,Agesilaus 8-Eumenes 6,Nepos,Nepos,0.6144,0.6144
+form,1000,500,leave-one-chunk-out,nepos_vitae,17,Eumenes 6-Eumenes 12,Nepos,Nepos,0.6345,0.6345
+form,1000,500,leave-one-chunk-out,nepos_vitae,18,Eumenes 12-Timoleon 2,Nepos,Nepos,0.5942,0.5942
+form,1000,500,leave-one-chunk-out,nepos_vitae,19,Timoleon 2-Hamilcar 1,Nepos,Nepos,0.6108,0.6108
+form,1000,500,leave-one-chunk-out,nepos_vitae,20,Hamilcar 1-Hannibal 5,Nepos,Nepos,0.6279,0.6279
+form,1000,500,leave-one-chunk-out,nepos_vitae,21,Hannibal 5-Hannibal 12,Nepos,Nepos,0.6813,0.6813
+form,1000,500,leave-one-chunk-out,nepos_vitae,22,Hannibal 12-Atticus 4,Nepos,Nepos,0.6148,0.6148
+form,1000,500,leave-one-chunk-out,nepos_vitae,23,Atticus 4-Atticus 10,Nepos,Nepos,0.6368,0.6368
+form,1000,500,leave-one-chunk-out,nepos_vitae,24,Atticus 10-Atticus 16,Nepos,Nepos,0.6283,0.6283
+form,1000,500,leave-one-work-out,caesar_bc,0,1.1-1.8,Caesar,Caesar,0.759,0.759
+form,1000,500,leave-one-work-out,caesar_bc,1,1.8-1.18,Caesar,Caesar,0.7661,0.7661
+form,1000,500,leave-one-work-out,caesar_bc,2,1.18-1.25,Caesar,Caesar,0.6993,0.6993
+form,1000,500,leave-one-work-out,caesar_bc,3,1.25-1.34,Caesar,Caesar,0.6907,0.6907
+form,1000,500,leave-one-work-out,caesar_bc,4,1.34-1.43,Caesar,Caesar,0.7628,0.7628
+form,1000,500,leave-one-work-out,caesar_bc,5,1.43-1.52,Caesar,Caesar,0.7555,0.7555
+form,1000,500,leave-one-work-out,caesar_bc,6,1.52-1.63,Caesar,Caesar,0.7365,0.7365
+form,1000,500,leave-one-work-out,caesar_bc,7,1.63-1.72,Caesar,Caesar,0.7665,0.7665
+form,1000,500,leave-one-work-out,caesar_bc,8,1.72-1.81,Caesar,Caesar,0.7259,0.7259
+form,1000,500,leave-one-work-out,caesar_bc,9,1.81-1.87,Caesar,Caesar,0.7511,0.7511
+form,1000,500,leave-one-work-out,caesar_bc,10,1.87-2.9,Caesar,Caesar,0.7069,0.7069
+form,1000,500,leave-one-work-out,caesar_bc,11,2.9-2.16,Caesar,Caesar,0.6907,0.6907
+form,1000,500,leave-one-work-out,caesar_bc,12,2.16-2.22,Caesar,Caesar,0.7543,0.7543
+form,1000,500,leave-one-work-out,caesar_bc,13,2.22-2.31,Caesar,Caesar,0.7284,0.7284
+form,1000,500,leave-one-work-out,caesar_bc,14,2.31-2.36,Caesar,Caesar,0.7547,0.7547
+form,1000,500,leave-one-work-out,caesar_bc,15,2.36-2.44,Caesar,Caesar,0.745,0.745
+form,1000,500,leave-one-work-out,caesar_bc,16,2.44-3.10,Caesar,Caesar,0.7349,0.7349
+form,1000,500,leave-one-work-out,caesar_bc,17,3.10-3.17,Caesar,Caesar,0.7761,0.7761
+form,1000,500,leave-one-work-out,caesar_bc,18,3.17-3.25,Caesar,Caesar,0.7014,0.7014
+form,1000,500,leave-one-work-out,caesar_bc,19,3.25-3.34,Caesar,Caesar,0.6813,0.6813
+form,1000,500,leave-one-work-out,caesar_bc,20,3.34-3.42,Caesar,Caesar,0.7435,0.7435
+form,1000,500,leave-one-work-out,caesar_bc,21,3.42-3.49,Caesar,Caesar,0.7338,0.7338
+form,1000,500,leave-one-work-out,caesar_bc,22,3.50-3.60,Caesar,Caesar,0.7079,0.7079
+form,1000,500,leave-one-work-out,caesar_bc,23,3.60-3.68,Caesar,Caesar,0.6885,0.6885
+form,1000,500,leave-one-work-out,caesar_bc,24,3.68-3.76,Caesar,Caesar,0.7216,0.7216
+form,1000,500,leave-one-work-out,caesar_bc,25,3.76-3.84,Caesar,Caesar,0.7596,0.7596
+form,1000,500,leave-one-work-out,caesar_bc,26,3.84-3.92,Caesar,Caesar,0.7724,0.7724
+form,1000,500,leave-one-work-out,caesar_bc,27,3.92-3.101,Caesar,Caesar,0.6974,0.6974
+form,1000,500,leave-one-work-out,caesar_bc,28,3.101-3.108,Caesar,Caesar,0.7499,0.7499
+form,1000,500,leave-one-work-out,caesar_bg_1-7,0,1.1-1.9,Caesar,Caesar,0.7638,0.7638
+form,1000,500,leave-one-work-out,caesar_bg_1-7,1,1.9-1.16,Caesar,Caesar,0.7385,0.7385
+form,1000,500,leave-one-work-out,caesar_bg_1-7,2,1.16-1.24,Caesar,Caesar,0.7221,0.7221
+form,1000,500,leave-one-work-out,caesar_bg_1-7,3,1.24-1.31,Caesar,Caesar,0.7391,0.7391
+form,1000,500,leave-one-work-out,caesar_bg_1-7,4,1.31-1.39,Caesar,Nepos,0.7765,0.7748
+form,1000,500,leave-one-work-out,caesar_bg_1-7,5,1.39-1.43,Caesar,Caesar,0.7335,0.7335
+form,1000,500,leave-one-work-out,caesar_bg_1-7,6,1.43-1.50,Caesar,Caesar,0.8111,0.8111
+form,1000,500,leave-one-work-out,caesar_bg_1-7,7,1.50-2.5,Caesar,Caesar,0.7539,0.7539
+form,1000,500,leave-one-work-out,caesar_bg_1-7,8,2.5-2.13,Caesar,Caesar,0.711,0.711
+form,1000,500,leave-one-work-out,caesar_bg_1-7,9,2.13-2.23,Caesar,Caesar,0.7569,0.7569
+form,1000,500,leave-one-work-out,caesar_bg_1-7,10,2.23-2.31,Caesar,Caesar,0.7313,0.7313
+form,1000,500,leave-one-work-out,caesar_bg_1-7,11,2.31-3.6,Caesar,Caesar,0.6839,0.6839
+form,1000,500,leave-one-work-out,caesar_bg_1-7,12,3.6-3.14,Caesar,Caesar,0.7126,0.7126
+form,1000,500,leave-one-work-out,caesar_bg_1-7,13,3.14-3.22,Caesar,Caesar,0.6783,0.6783
+form,1000,500,leave-one-work-out,caesar_bg_1-7,14,3.22-4.2,Caesar,Caesar,0.6741,0.6741
+form,1000,500,leave-one-work-out,caesar_bg_1-7,15,4.2-4.12,Caesar,Caesar,0.7399,0.7399
+form,1000,500,leave-one-work-out,caesar_bg_1-7,16,4.12-4.20,Caesar,Caesar,0.7196,0.7196
+form,1000,500,leave-one-work-out,caesar_bg_1-7,17,4.20-4.27,Caesar,Caesar,0.6938,0.6938
+form,1000,500,leave-one-work-out,caesar_bg_1-7,18,4.27-4.38,Caesar,Caesar,0.6911,0.6911
+form,1000,500,leave-one-work-out,caesar_bg_1-7,19,4.38-5.8,Caesar,Caesar,0.7386,0.7386
+form,1000,500,leave-one-work-out,caesar_bg_1-7,20,5.8-5.16,Caesar,Caesar,0.7085,0.7085
+form,1000,500,leave-one-work-out,caesar_bg_1-7,21,5.16-5.26,Caesar,Caesar,0.6896,0.6896
+form,1000,500,leave-one-work-out,caesar_bg_1-7,22,5.26-5.34,Caesar,Caesar,0.7585,0.7585
+form,1000,500,leave-one-work-out,caesar_bg_1-7,23,5.34-5.43,Caesar,Caesar,0.7261,0.7261
+form,1000,500,leave-one-work-out,caesar_bg_1-7,24,5.43-5.51,Caesar,Caesar,0.7175,0.7175
+form,1000,500,leave-one-work-out,caesar_bg_1-7,25,5.51-6.1,Caesar,Caesar,0.7124,0.7124
+form,1000,500,leave-one-work-out,caesar_bg_1-7,26,6.1-6.10,Caesar,Caesar,0.7165,0.7165
+form,1000,500,leave-one-work-out,caesar_bg_1-7,27,6.10-6.17,Caesar,Caesar,0.7499,0.7499
+form,1000,500,leave-one-work-out,caesar_bg_1-7,28,6.17-6.27,Caesar,Caesar,0.7176,0.7176
+form,1000,500,leave-one-work-out,caesar_bg_1-7,29,6.27-6.35,Caesar,Caesar,0.6723,0.6723
+form,1000,500,leave-one-work-out,caesar_bg_1-7,30,6.35-6.44,Caesar,Caesar,0.7053,0.7053
+form,1000,500,leave-one-work-out,caesar_bg_1-7,31,6.44-7.9,Caesar,Caesar,0.726,0.726
+form,1000,500,leave-one-work-out,caesar_bg_1-7,32,7.9-7.18,Caesar,Caesar,0.6998,0.6998
+form,1000,500,leave-one-work-out,caesar_bg_1-7,33,7.18-7.25,Caesar,Caesar,0.6734,0.6734
+form,1000,500,leave-one-work-out,caesar_bg_1-7,34,7.25-7.34,Caesar,Caesar,0.7228,0.7228
+form,1000,500,leave-one-work-out,caesar_bg_1-7,35,7.34-7.41,Caesar,Caesar,0.6628,0.6628
+form,1000,500,leave-one-work-out,caesar_bg_1-7,36,7.41-7.50,Caesar,Caesar,0.6986,0.6986
+form,1000,500,leave-one-work-out,caesar_bg_1-7,37,7.50-7.59,Caesar,Caesar,0.6821,0.6821
+form,1000,500,leave-one-work-out,caesar_bg_1-7,38,7.59-7.67,Caesar,Caesar,0.6895,0.6895
+form,1000,500,leave-one-work-out,caesar_bg_1-7,39,7.67-7.76,Caesar,Caesar,0.7478,0.7478
+form,1000,500,leave-one-work-out,caesar_bg_1-7,40,7.76-7.82,Caesar,Caesar,0.7031,0.7031
+form,1000,500,leave-one-work-out,sallust_catilina,0,1-7,Sallust,Sallust,0.7165,0.7165
+form,1000,500,leave-one-work-out,sallust_catilina,1,7-15,Sallust,Sallust,0.6849,0.6849
+form,1000,500,leave-one-work-out,sallust_catilina,2,15-21,Sallust,Sallust,0.6536,0.6536
+form,1000,500,leave-one-work-out,sallust_catilina,3,21-30,Sallust,Sallust,0.7066,0.7066
+form,1000,500,leave-one-work-out,sallust_catilina,4,30-37,Sallust,Sallust,0.6511,0.6511
+form,1000,500,leave-one-work-out,sallust_catilina,5,37-45,Sallust,Sallust,0.7223,0.7223
+form,1000,500,leave-one-work-out,sallust_catilina,6,45-51,Sallust,Sallust,0.66,0.66
+form,1000,500,leave-one-work-out,sallust_catilina,7,51-52,Sallust,Sallust,0.6876,0.6876
+form,1000,500,leave-one-work-out,sallust_catilina,8,52-55,Sallust,Sallust,0.6651,0.6651
+form,1000,500,leave-one-work-out,sallust_catilina,9,55-61,Sallust,Sallust,0.6994,0.6994
+form,1000,500,leave-one-work-out,sallust_iugurtha,0,1-7,Sallust,Sallust,0.5905,0.5905
+form,1000,500,leave-one-work-out,sallust_iugurtha,1,7-13,Sallust,Sallust,0.6521,0.6521
+form,1000,500,leave-one-work-out,sallust_iugurtha,2,13-15,Sallust,Sallust,0.664,0.664
+form,1000,500,leave-one-work-out,sallust_iugurtha,3,15-21,Sallust,Sallust,0.6339,0.6339
+form,1000,500,leave-one-work-out,sallust_iugurtha,4,21-29,Sallust,Sallust,0.6166,0.6166
+form,1000,500,leave-one-work-out,sallust_iugurtha,5,29-31,Sallust,Sallust,0.6114,0.6114
+form,1000,500,leave-one-work-out,sallust_iugurtha,6,31-38,Sallust,Sallust,0.6555,0.6555
+form,1000,500,leave-one-work-out,sallust_iugurtha,7,38-44,Sallust,Sallust,0.6208,0.6208
+form,1000,500,leave-one-work-out,sallust_iugurtha,8,44-50,Sallust,Sallust,0.6865,0.6865
+form,1000,500,leave-one-work-out,sallust_iugurtha,9,50-56,Sallust,Sallust,0.6916,0.6916
+form,1000,500,leave-one-work-out,sallust_iugurtha,10,56-62,Sallust,Sallust,0.7183,0.7183
+form,1000,500,leave-one-work-out,sallust_iugurtha,11,62-68,Sallust,Sallust,0.6944,0.6944
+form,1000,500,leave-one-work-out,sallust_iugurtha,12,68-75,Sallust,Sallust,0.6848,0.6848
+form,1000,500,leave-one-work-out,sallust_iugurtha,13,75-83,Sallust,Sallust,0.6858,0.6858
+form,1000,500,leave-one-work-out,sallust_iugurtha,14,83-85,Sallust,Sallust,0.65,0.65
+form,1000,500,leave-one-work-out,sallust_iugurtha,15,85-90,Sallust,Sallust,0.6189,0.6189
+form,1000,500,leave-one-work-out,sallust_iugurtha,16,90-95,Sallust,Sallust,0.674,0.674
+form,1000,500,leave-one-work-out,sallust_iugurtha,17,95-101,Sallust,Sallust,0.7007,0.7007
+form,1000,500,leave-one-work-out,sallust_iugurtha,18,101-106,Sallust,Sallust,0.6947,0.6947
+form,1000,500,leave-one-work-out,sallust_iugurtha,19,106-114,Sallust,Sallust,0.7483,0.7483
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,0,1.1-1.13,Caesar,Caesar,0.8101,0.8101
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,1,1.13-1.24,Caesar,Caesar,0.8593,0.8593
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,2,1.24-1.34,Caesar,Caesar,0.7274,0.7274
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,3,1.34-1.43,Caesar,Caesar,0.9121,0.9121
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,4,1.43-2.1,Caesar,Caesar,0.9277,0.9277
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,5,2.1-2.13,Caesar,Caesar,0.7333,0.7333
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,6,2.13-2.27,Caesar,Caesar,0.8127,0.8127
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,7,2.27-3.6,Caesar,Caesar,0.6058,0.6058
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,8,3.6-3.18,Caesar,Caesar,0.7371,0.7371
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,9,3.18-4.2,Caesar,Caesar,0.6335,0.6335
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,10,4.2-4.16,Caesar,Caesar,0.7989,0.7989
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,11,4.16-4.27,Caesar,Caesar,0.6921,0.6921
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,12,4.27-5.4,Caesar,Caesar,0.687,0.687
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,13,5.4-5.16,Caesar,Caesar,0.7479,0.7479
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,14,5.16-5.29,Caesar,Caesar,0.6967,0.6967
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,15,5.29-5.43,Caesar,Caesar,0.7346,0.7346
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,16,5.43-5.55,Caesar,Caesar,0.7368,0.7368
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,17,5.55-6.10,Caesar,Caesar,0.6661,0.6661
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,18,6.10-6.22,Caesar,Caesar,0.8004,0.8004
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,19,6.22-6.35,Caesar,Caesar,0.7478,0.7478
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,20,6.35-7.4,Caesar,Caesar,0.7142,0.7142
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,21,7.4-7.18,Caesar,Caesar,0.7087,0.7087
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,22,7.18-7.29,Caesar,Caesar,0.6636,0.6636
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,23,7.29-7.41,Caesar,Caesar,0.6468,0.6468
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,24,7.41-7.55,Caesar,Caesar,0.6165,0.6165
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,25,7.55-7.67,Caesar,Caesar,0.6586,0.6586
+form,1500,100,leave-one-chunk-out,caesar_bg_1-7,26,7.67-7.78,Caesar,Caesar,0.7451,0.7451
+form,1500,100,leave-one-chunk-out,caesar_bc,0,1.1-1.13,Caesar,Caesar,0.8012,0.8012
+form,1500,100,leave-one-chunk-out,caesar_bc,1,1.13-1.25,Caesar,Caesar,0.6714,0.6714
+form,1500,100,leave-one-chunk-out,caesar_bc,2,1.25-1.39,Caesar,Caesar,0.6722,0.6722
+form,1500,100,leave-one-chunk-out,caesar_bc,3,1.39-1.52,Caesar,Caesar,0.8639,0.8639
+form,1500,100,leave-one-chunk-out,caesar_bc,4,1.52-1.67,Caesar,Caesar,0.6932,0.6932
+form,1500,100,leave-one-chunk-out,caesar_bc,5,1.67-1.81,Caesar,Caesar,0.7404,0.7404
+form,1500,100,leave-one-chunk-out,caesar_bc,6,1.81-2.5,Caesar,Caesar,0.6556,0.6556
+form,1500,100,leave-one-chunk-out,caesar_bc,7,2.5-2.16,Caesar,Caesar,0.8456,0.8456
+form,1500,100,leave-one-chunk-out,caesar_bc,8,2.16-2.26,Caesar,Caesar,0.6884,0.6884
+form,1500,100,leave-one-chunk-out,caesar_bc,9,2.26-2.36,Caesar,Caesar,0.7003,0.7003
+form,1500,100,leave-one-chunk-out,caesar_bc,10,2.36-3.5,Caesar,Caesar,0.6523,0.6523
+form,1500,100,leave-one-chunk-out,caesar_bc,11,3.5-3.17,Caesar,Caesar,0.7239,0.7239
+form,1500,100,leave-one-chunk-out,caesar_bc,12,3.17-3.30,Caesar,Caesar,0.6326,0.6326
+form,1500,100,leave-one-chunk-out,caesar_bc,13,3.30-3.42,Caesar,Caesar,0.6106,0.6106
+form,1500,100,leave-one-chunk-out,caesar_bc,14,3.42-3.55,Caesar,Caesar,0.7533,0.7533
+form,1500,100,leave-one-chunk-out,caesar_bc,15,3.55-3.68,Caesar,Caesar,0.684,0.684
+form,1500,100,leave-one-chunk-out,caesar_bc,16,3.68-3.80,Caesar,Caesar,0.7847,0.7847
+form,1500,100,leave-one-chunk-out,caesar_bc,17,3.80-3.92,Caesar,Caesar,0.7292,0.7292
+form,1500,100,leave-one-chunk-out,caesar_bc,18,3.92-3.103,Caesar,Caesar,0.6433,0.6433
+form,1500,100,leave-one-chunk-out,hirtius_bg_8,0,8.0-8.12,Hirtius,Hirtius,0.6496,0.6496
+form,1500,100,leave-one-chunk-out,hirtius_bg_8,1,8.12-8.25,Hirtius,Hirtius,0.5751,0.5751
+form,1500,100,leave-one-chunk-out,hirtius_bg_8,2,8.25-8.41,Hirtius,Hirtius,0.6671,0.6671
+form,1500,100,leave-one-chunk-out,hirtius_bg_8,3,8.41-8.55,Hirtius,Hirtius,0.711,0.711
+form,1500,100,leave-one-chunk-out,sallust_catilina,0,1-11,Sallust,Sallust,0.7594,0.7594
+form,1500,100,leave-one-chunk-out,sallust_catilina,1,11-21,Sallust,Sallust,0.6271,0.6271
+form,1500,100,leave-one-chunk-out,sallust_catilina,2,21-33,Sallust,Sallust,0.6783,0.6783
+form,1500,100,leave-one-chunk-out,sallust_catilina,3,33-45,Sallust,Sallust,0.6786,0.6786
+form,1500,100,leave-one-chunk-out,sallust_catilina,4,45-51,Sallust,Sallust,0.7526,0.7526
+form,1500,100,leave-one-chunk-out,sallust_catilina,5,51-55,Sallust,Sallust,0.7354,0.7354
+form,1500,100,leave-one-chunk-out,sallust_iugurtha,0,1-10,Sallust,Sallust,0.6269,0.6269
+form,1500,100,leave-one-chunk-out,sallust_iugurtha,1,10-15,Sallust,Sallust,0.6602,0.6602
+form,1500,100,leave-one-chunk-out,sallust_iugurtha,2,15-25,Sallust,Sallust,0.5514,0.5514
+form,1500,100,leave-one-chunk-out,sallust_iugurtha,3,25-31,Sallust,Sallust,0.5905,0.5905
+form,1500,100,leave-one-chunk-out,sallust_iugurtha,4,31-41,Sallust,Sallust,0.5573,0.5573
+form,1500,100,leave-one-chunk-out,sallust_iugurtha,5,41-50,Sallust,Sallust,0.6147,0.6147
+form,1500,100,leave-one-chunk-out,sallust_iugurtha,6,50-59,Sallust,Sallust,0.754,0.754
+form,1500,100,leave-one-chunk-out,sallust_iugurtha,7,59-68,Sallust,Sallust,0.6479,0.6479
+form,1500,100,leave-one-chunk-out,sallust_iugurtha,8,68-79,Sallust,Sallust,0.6484,0.6484
+form,1500,100,leave-one-chunk-out,sallust_iugurtha,9,79-85,Sallust,Sallust,0.7818,0.7818
+form,1500,100,leave-one-chunk-out,sallust_iugurtha,10,85-93,Sallust,Sallust,0.6525,0.6525
+form,1500,100,leave-one-chunk-out,sallust_iugurtha,11,93-101,Sallust,Sallust,0.6987,0.6987
+form,1500,100,leave-one-chunk-out,sallust_iugurtha,12,101-110,Sallust,Sallust,0.7523,0.7523
+form,1500,100,leave-one-chunk-out,nepos_vitae,0,Miltiades 1-Themistocles 2,Nepos,Nepos,0.6056,0.6056
+form,1500,100,leave-one-chunk-out,nepos_vitae,1,Themistocles 2-Aristides 2,Nepos,Nepos,0.6148,0.6148
+form,1500,100,leave-one-chunk-out,nepos_vitae,2,Aristides 2-Lysander 1,Nepos,Nepos,0.6053,0.6053
+form,1500,100,leave-one-chunk-out,nepos_vitae,3,Lysander 1-Alcibiades 7,Nepos,Nepos,0.6087,0.6087
+form,1500,100,leave-one-chunk-out,nepos_vitae,4,Alcibiades 7-Conon 2,Nepos,Nepos,0.5855,0.5855
+form,1500,100,leave-one-chunk-out,nepos_vitae,5,Conon 2-Dion 7,Nepos,Nepos,0.6094,0.6094
+form,1500,100,leave-one-chunk-out,nepos_vitae,6,Dion 7-Timotheus 3,Nepos,Nepos,0.6631,0.6631
+form,1500,100,leave-one-chunk-out,nepos_vitae,7,Timotheus 3-Datames 8,Nepos,Nepos,0.7186,0.7186
+form,1500,100,leave-one-chunk-out,nepos_vitae,8,Datames 8-Epaminondas 6,Nepos,Nepos,0.6574,0.6574
+form,1500,100,leave-one-chunk-out,nepos_vitae,9,Epaminondas 6-Agesilaus 2,Nepos,Nepos,0.685,0.685
+form,1500,100,leave-one-chunk-out,nepos_vitae,10,Agesilaus 2-Eumenes 3,Nepos,Nepos,0.6903,0.6903
+form,1500,100,leave-one-chunk-out,nepos_vitae,11,Eumenes 3-Eumenes 12,Nepos,Nepos,0.698,0.698
+form,1500,100,leave-one-chunk-out,nepos_vitae,12,Eumenes 12-De Regibus 1,Nepos,Nepos,0.5711,0.5711
+form,1500,100,leave-one-chunk-out,nepos_vitae,13,De Regibus 1-Hannibal 5,Nepos,Nepos,0.7114,0.7114
+form,1500,100,leave-one-chunk-out,nepos_vitae,14,Hannibal 5-Cato 3,Nepos,Nepos,0.5425,0.5425
+form,1500,100,leave-one-chunk-out,nepos_vitae,15,Cato 3-Atticus 10,Nepos,Nepos,0.6695,0.6695
+form,1500,100,leave-one-chunk-out,nepos_vitae,16,Atticus 10-Atticus 20,Nepos,Nepos,0.7083,0.7083
+form,1500,100,leave-one-work-out,caesar_bc,0,1.1-1.13,Caesar,Caesar,0.8055,0.8055
+form,1500,100,leave-one-work-out,caesar_bc,1,1.13-1.25,Caesar,Caesar,0.6341,0.6341
+form,1500,100,leave-one-work-out,caesar_bc,2,1.25-1.39,Caesar,Caesar,0.6769,0.6769
+form,1500,100,leave-one-work-out,caesar_bc,3,1.39-1.52,Caesar,Caesar,0.8745,0.8745
+form,1500,100,leave-one-work-out,caesar_bc,4,1.52-1.67,Caesar,Caesar,0.7243,0.7243
+form,1500,100,leave-one-work-out,caesar_bc,5,1.67-1.81,Caesar,Caesar,0.7493,0.7493
+form,1500,100,leave-one-work-out,caesar_bc,6,1.81-2.5,Caesar,Caesar,0.6953,0.6953
+form,1500,100,leave-one-work-out,caesar_bc,7,2.5-2.16,Caesar,Caesar,0.8727,0.8727
+form,1500,100,leave-one-work-out,caesar_bc,8,2.16-2.26,Caesar,Caesar,0.7153,0.7153
+form,1500,100,leave-one-work-out,caesar_bc,9,2.26-2.36,Caesar,Caesar,0.7089,0.7089
+form,1500,100,leave-one-work-out,caesar_bc,10,2.36-3.5,Caesar,Caesar,0.6968,0.6968
+form,1500,100,leave-one-work-out,caesar_bc,11,3.5-3.17,Caesar,Caesar,0.7691,0.7691
+form,1500,100,leave-one-work-out,caesar_bc,12,3.17-3.30,Caesar,Caesar,0.6452,0.6452
+form,1500,100,leave-one-work-out,caesar_bc,13,3.30-3.42,Caesar,Caesar,0.644,0.644
+form,1500,100,leave-one-work-out,caesar_bc,14,3.42-3.55,Caesar,Caesar,0.8158,0.8158
+form,1500,100,leave-one-work-out,caesar_bc,15,3.55-3.68,Caesar,Caesar,0.7653,0.7653
+form,1500,100,leave-one-work-out,caesar_bc,16,3.68-3.80,Caesar,Caesar,0.7546,0.7546
+form,1500,100,leave-one-work-out,caesar_bc,17,3.80-3.92,Caesar,Caesar,0.7631,0.7631
+form,1500,100,leave-one-work-out,caesar_bc,18,3.92-3.103,Caesar,Caesar,0.6457,0.6457
+form,1500,100,leave-one-work-out,caesar_bg_1-7,0,1.1-1.13,Caesar,Caesar,0.8653,0.8653
+form,1500,100,leave-one-work-out,caesar_bg_1-7,1,1.13-1.24,Caesar,Caesar,0.9167,0.9167
+form,1500,100,leave-one-work-out,caesar_bg_1-7,2,1.24-1.34,Caesar,Caesar,0.8165,0.8165
+form,1500,100,leave-one-work-out,caesar_bg_1-7,3,1.34-1.43,Caesar,Caesar,0.9832,0.9832
+form,1500,100,leave-one-work-out,caesar_bg_1-7,4,1.43-2.1,Caesar,Caesar,1.0109,1.0109
+form,1500,100,leave-one-work-out,caesar_bg_1-7,5,2.1-2.13,Caesar,Caesar,0.8486,0.8486
+form,1500,100,leave-one-work-out,caesar_bg_1-7,6,2.13-2.27,Caesar,Caesar,0.847,0.847
+form,1500,100,leave-one-work-out,caesar_bg_1-7,7,2.27-3.6,Caesar,Caesar,0.6599,0.6599
+form,1500,100,leave-one-work-out,caesar_bg_1-7,8,3.6-3.18,Caesar,Caesar,0.7719,0.7719
+form,1500,100,leave-one-work-out,caesar_bg_1-7,9,3.18-4.2,Caesar,Caesar,0.6325,0.6325
+form,1500,100,leave-one-work-out,caesar_bg_1-7,10,4.2-4.16,Caesar,Caesar,0.8534,0.8534
+form,1500,100,leave-one-work-out,caesar_bg_1-7,11,4.16-4.27,Caesar,Caesar,0.7136,0.7136
+form,1500,100,leave-one-work-out,caesar_bg_1-7,12,4.27-5.4,Caesar,Caesar,0.7283,0.7283
+form,1500,100,leave-one-work-out,caesar_bg_1-7,13,5.4-5.16,Caesar,Caesar,0.8091,0.8091
+form,1500,100,leave-one-work-out,caesar_bg_1-7,14,5.16-5.29,Caesar,Caesar,0.7237,0.7237
+form,1500,100,leave-one-work-out,caesar_bg_1-7,15,5.29-5.43,Caesar,Caesar,0.7676,0.7676
+form,1500,100,leave-one-work-out,caesar_bg_1-7,16,5.43-5.55,Caesar,Caesar,0.7522,0.7522
+form,1500,100,leave-one-work-out,caesar_bg_1-7,17,5.55-6.10,Caesar,Caesar,0.7345,0.7345
+form,1500,100,leave-one-work-out,caesar_bg_1-7,18,6.10-6.22,Caesar,Caesar,0.8701,0.8701
+form,1500,100,leave-one-work-out,caesar_bg_1-7,19,6.22-6.35,Caesar,Caesar,0.8204,0.8204
+form,1500,100,leave-one-work-out,caesar_bg_1-7,20,6.35-7.4,Caesar,Caesar,0.7491,0.7491
+form,1500,100,leave-one-work-out,caesar_bg_1-7,21,7.4-7.18,Caesar,Caesar,0.7713,0.7713
+form,1500,100,leave-one-work-out,caesar_bg_1-7,22,7.18-7.29,Caesar,Caesar,0.6846,0.6846
+form,1500,100,leave-one-work-out,caesar_bg_1-7,23,7.29-7.41,Caesar,Caesar,0.6934,0.6934
+form,1500,100,leave-one-work-out,caesar_bg_1-7,24,7.41-7.55,Caesar,Caesar,0.649,0.649
+form,1500,100,leave-one-work-out,caesar_bg_1-7,25,7.55-7.67,Caesar,Caesar,0.7299,0.7299
+form,1500,100,leave-one-work-out,caesar_bg_1-7,26,7.67-7.78,Caesar,Caesar,0.819,0.819
+form,1500,100,leave-one-work-out,sallust_catilina,0,1-11,Sallust,Sallust,0.794,0.794
+form,1500,100,leave-one-work-out,sallust_catilina,1,11-21,Sallust,Sallust,0.6809,0.6809
+form,1500,100,leave-one-work-out,sallust_catilina,2,21-33,Sallust,Sallust,0.7193,0.7193
+form,1500,100,leave-one-work-out,sallust_catilina,3,33-45,Sallust,Sallust,0.7408,0.7408
+form,1500,100,leave-one-work-out,sallust_catilina,4,45-51,Sallust,Sallust,0.8064,0.8064
+form,1500,100,leave-one-work-out,sallust_catilina,5,51-55,Sallust,Sallust,0.8042,0.8042
+form,1500,100,leave-one-work-out,sallust_iugurtha,0,1-10,Sallust,Sallust,0.6047,0.6047
+form,1500,100,leave-one-work-out,sallust_iugurtha,1,10-15,Sallust,Sallust,0.7181,0.7181
+form,1500,100,leave-one-work-out,sallust_iugurtha,2,15-25,Sallust,Sallust,0.6954,0.6954
+form,1500,100,leave-one-work-out,sallust_iugurtha,3,25-31,Sallust,Sallust,0.6566,0.6566
+form,1500,100,leave-one-work-out,sallust_iugurtha,4,31-41,Sallust,Sallust,0.7174,0.7174
+form,1500,100,leave-one-work-out,sallust_iugurtha,5,41-50,Sallust,Sallust,0.8283,0.8283
+form,1500,100,leave-one-work-out,sallust_iugurtha,6,50-59,Sallust,Sallust,0.9108,0.9108
+form,1500,100,leave-one-work-out,sallust_iugurtha,7,59-68,Sallust,Sallust,0.8225,0.8225
+form,1500,100,leave-one-work-out,sallust_iugurtha,8,68-79,Sallust,Sallust,0.7672,0.7672
+form,1500,100,leave-one-work-out,sallust_iugurtha,9,79-85,Sallust,Sallust,0.837,0.837
+form,1500,100,leave-one-work-out,sallust_iugurtha,10,85-93,Sallust,Sallust,0.7181,0.7181
+form,1500,100,leave-one-work-out,sallust_iugurtha,11,93-101,Sallust,Sallust,0.8773,0.8773
+form,1500,100,leave-one-work-out,sallust_iugurtha,12,101-110,Sallust,Sallust,0.8978,0.8978
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,0,1.1-1.13,Caesar,Caesar,0.8688,0.8688
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,1,1.13-1.24,Caesar,Caesar,0.8264,0.8264
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,2,1.24-1.34,Caesar,Caesar,0.8081,0.8081
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,3,1.34-1.43,Caesar,Caesar,0.8901,0.8901
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,4,1.43-2.1,Caesar,Caesar,0.8713,0.8713
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,5,2.1-2.13,Caesar,Caesar,0.8057,0.8057
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,6,2.13-2.27,Caesar,Caesar,0.8526,0.8526
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,7,2.27-3.6,Caesar,Caesar,0.6794,0.6794
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,8,3.6-3.18,Caesar,Caesar,0.7471,0.7471
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,9,3.18-4.2,Caesar,Caesar,0.7203,0.7203
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,10,4.2-4.16,Caesar,Caesar,0.7741,0.7741
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,11,4.16-4.27,Caesar,Caesar,0.7724,0.7724
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,12,4.27-5.4,Caesar,Caesar,0.7085,0.7085
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,13,5.4-5.16,Caesar,Caesar,0.7069,0.7069
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,14,5.16-5.29,Caesar,Caesar,0.6953,0.6953
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,15,5.29-5.43,Caesar,Caesar,0.7911,0.7911
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,16,5.43-5.55,Caesar,Caesar,0.7953,0.7953
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,17,5.55-6.10,Caesar,Caesar,0.7778,0.7778
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,18,6.10-6.22,Caesar,Caesar,0.803,0.803
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,19,6.22-6.35,Caesar,Caesar,0.6839,0.6839
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,20,6.35-7.4,Caesar,Caesar,0.7507,0.7507
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,21,7.4-7.18,Caesar,Caesar,0.7243,0.7243
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,22,7.18-7.29,Caesar,Caesar,0.694,0.694
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,23,7.29-7.41,Caesar,Caesar,0.6538,0.6538
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,24,7.41-7.55,Caesar,Caesar,0.679,0.679
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,25,7.55-7.67,Caesar,Caesar,0.6873,0.6873
+form,1500,200,leave-one-chunk-out,caesar_bg_1-7,26,7.67-7.78,Caesar,Caesar,0.7729,0.7729
+form,1500,200,leave-one-chunk-out,caesar_bc,0,1.1-1.13,Caesar,Caesar,0.8491,0.8491
+form,1500,200,leave-one-chunk-out,caesar_bc,1,1.13-1.25,Caesar,Caesar,0.7703,0.7703
+form,1500,200,leave-one-chunk-out,caesar_bc,2,1.25-1.39,Caesar,Caesar,0.7297,0.7297
+form,1500,200,leave-one-chunk-out,caesar_bc,3,1.39-1.52,Caesar,Caesar,0.8045,0.8045
+form,1500,200,leave-one-chunk-out,caesar_bc,4,1.52-1.67,Caesar,Caesar,0.7203,0.7203
+form,1500,200,leave-one-chunk-out,caesar_bc,5,1.67-1.81,Caesar,Caesar,0.7966,0.7966
+form,1500,200,leave-one-chunk-out,caesar_bc,6,1.81-2.5,Caesar,Caesar,0.6889,0.6889
+form,1500,200,leave-one-chunk-out,caesar_bc,7,2.5-2.16,Caesar,Caesar,0.7933,0.7933
+form,1500,200,leave-one-chunk-out,caesar_bc,8,2.16-2.26,Caesar,Caesar,0.796,0.796
+form,1500,200,leave-one-chunk-out,caesar_bc,9,2.26-2.36,Caesar,Caesar,0.7535,0.7535
+form,1500,200,leave-one-chunk-out,caesar_bc,10,2.36-3.5,Caesar,Caesar,0.7354,0.7354
+form,1500,200,leave-one-chunk-out,caesar_bc,11,3.5-3.17,Caesar,Caesar,0.7598,0.7598
+form,1500,200,leave-one-chunk-out,caesar_bc,12,3.17-3.30,Caesar,Caesar,0.6489,0.6489
+form,1500,200,leave-one-chunk-out,caesar_bc,13,3.30-3.42,Caesar,Caesar,0.6815,0.6815
+form,1500,200,leave-one-chunk-out,caesar_bc,14,3.42-3.55,Caesar,Caesar,0.7485,0.7485
+form,1500,200,leave-one-chunk-out,caesar_bc,15,3.55-3.68,Caesar,Caesar,0.696,0.696
+form,1500,200,leave-one-chunk-out,caesar_bc,16,3.68-3.80,Caesar,Caesar,0.7644,0.7644
+form,1500,200,leave-one-chunk-out,caesar_bc,17,3.80-3.92,Caesar,Caesar,0.7283,0.7283
+form,1500,200,leave-one-chunk-out,caesar_bc,18,3.92-3.103,Caesar,Caesar,0.6485,0.6485
+form,1500,200,leave-one-chunk-out,hirtius_bg_8,0,8.0-8.12,Hirtius,Hirtius,0.6699,0.6699
+form,1500,200,leave-one-chunk-out,hirtius_bg_8,1,8.12-8.25,Hirtius,Hirtius,0.6534,0.6534
+form,1500,200,leave-one-chunk-out,hirtius_bg_8,2,8.25-8.41,Hirtius,Hirtius,0.6888,0.6888
+form,1500,200,leave-one-chunk-out,hirtius_bg_8,3,8.41-8.55,Hirtius,Hirtius,0.773,0.773
+form,1500,200,leave-one-chunk-out,sallust_catilina,0,1-11,Sallust,Sallust,0.7273,0.7273
+form,1500,200,leave-one-chunk-out,sallust_catilina,1,11-21,Sallust,Sallust,0.6253,0.6253
+form,1500,200,leave-one-chunk-out,sallust_catilina,2,21-33,Sallust,Sallust,0.6624,0.6624
+form,1500,200,leave-one-chunk-out,sallust_catilina,3,33-45,Sallust,Sallust,0.6897,0.6897
+form,1500,200,leave-one-chunk-out,sallust_catilina,4,45-51,Sallust,Sallust,0.6538,0.6538
+form,1500,200,leave-one-chunk-out,sallust_catilina,5,51-55,Sallust,Sallust,0.6593,0.6593
+form,1500,200,leave-one-chunk-out,sallust_iugurtha,0,1-10,Sallust,Sallust,0.6386,0.6386
+form,1500,200,leave-one-chunk-out,sallust_iugurtha,1,10-15,Sallust,Sallust,0.6132,0.6132
+form,1500,200,leave-one-chunk-out,sallust_iugurtha,2,15-25,Sallust,Sallust,0.5592,0.5592
+form,1500,200,leave-one-chunk-out,sallust_iugurtha,3,25-31,Sallust,Sallust,0.6137,0.6137
+form,1500,200,leave-one-chunk-out,sallust_iugurtha,4,31-41,Sallust,Sallust,0.5934,0.5934
+form,1500,200,leave-one-chunk-out,sallust_iugurtha,5,41-50,Sallust,Sallust,0.5997,0.5997
+form,1500,200,leave-one-chunk-out,sallust_iugurtha,6,50-59,Sallust,Sallust,0.7009,0.7009
+form,1500,200,leave-one-chunk-out,sallust_iugurtha,7,59-68,Sallust,Sallust,0.6566,0.6566
+form,1500,200,leave-one-chunk-out,sallust_iugurtha,8,68-79,Sallust,Sallust,0.6208,0.6208
+form,1500,200,leave-one-chunk-out,sallust_iugurtha,9,79-85,Sallust,Sallust,0.7095,0.7095
+form,1500,200,leave-one-chunk-out,sallust_iugurtha,10,85-93,Sallust,Sallust,0.6583,0.6583
+form,1500,200,leave-one-chunk-out,sallust_iugurtha,11,93-101,Sallust,Sallust,0.6877,0.6877
+form,1500,200,leave-one-chunk-out,sallust_iugurtha,12,101-110,Sallust,Sallust,0.6901,0.6901
+form,1500,200,leave-one-chunk-out,nepos_vitae,0,Miltiades 1-Themistocles 2,Nepos,Nepos,0.6509,0.6509
+form,1500,200,leave-one-chunk-out,nepos_vitae,1,Themistocles 2-Aristides 2,Nepos,Nepos,0.6344,0.6344
+form,1500,200,leave-one-chunk-out,nepos_vitae,2,Aristides 2-Lysander 1,Nepos,Nepos,0.5694,0.5694
+form,1500,200,leave-one-chunk-out,nepos_vitae,3,Lysander 1-Alcibiades 7,Nepos,Nepos,0.6297,0.6297
+form,1500,200,leave-one-chunk-out,nepos_vitae,4,Alcibiades 7-Conon 2,Nepos,Nepos,0.5843,0.5843
+form,1500,200,leave-one-chunk-out,nepos_vitae,5,Conon 2-Dion 7,Nepos,Nepos,0.6266,0.6266
+form,1500,200,leave-one-chunk-out,nepos_vitae,6,Dion 7-Timotheus 3,Nepos,Nepos,0.605,0.605
+form,1500,200,leave-one-chunk-out,nepos_vitae,7,Timotheus 3-Datames 8,Nepos,Nepos,0.6791,0.6791
+form,1500,200,leave-one-chunk-out,nepos_vitae,8,Datames 8-Epaminondas 6,Nepos,Nepos,0.6274,0.6274
+form,1500,200,leave-one-chunk-out,nepos_vitae,9,Epaminondas 6-Agesilaus 2,Nepos,Nepos,0.6198,0.6198
+form,1500,200,leave-one-chunk-out,nepos_vitae,10,Agesilaus 2-Eumenes 3,Nepos,Nepos,0.6507,0.6507
+form,1500,200,leave-one-chunk-out,nepos_vitae,11,Eumenes 3-Eumenes 12,Nepos,Nepos,0.6545,0.6545
+form,1500,200,leave-one-chunk-out,nepos_vitae,12,Eumenes 12-De Regibus 1,Nepos,Nepos,0.5909,0.5909
+form,1500,200,leave-one-chunk-out,nepos_vitae,13,De Regibus 1-Hannibal 5,Nepos,Nepos,0.7025,0.7025
+form,1500,200,leave-one-chunk-out,nepos_vitae,14,Hannibal 5-Cato 3,Nepos,Nepos,0.6087,0.6087
+form,1500,200,leave-one-chunk-out,nepos_vitae,15,Cato 3-Atticus 10,Nepos,Nepos,0.6521,0.6521
+form,1500,200,leave-one-chunk-out,nepos_vitae,16,Atticus 10-Atticus 20,Nepos,Nepos,0.7012,0.7012
+form,1500,200,leave-one-work-out,caesar_bc,0,1.1-1.13,Caesar,Caesar,0.8905,0.8905
+form,1500,200,leave-one-work-out,caesar_bc,1,1.13-1.25,Caesar,Caesar,0.7756,0.7756
+form,1500,200,leave-one-work-out,caesar_bc,2,1.25-1.39,Caesar,Caesar,0.6883,0.6883
+form,1500,200,leave-one-work-out,caesar_bc,3,1.39-1.52,Caesar,Caesar,0.7997,0.7997
+form,1500,200,leave-one-work-out,caesar_bc,4,1.52-1.67,Caesar,Caesar,0.7282,0.7282
+form,1500,200,leave-one-work-out,caesar_bc,5,1.67-1.81,Caesar,Caesar,0.7827,0.7827
+form,1500,200,leave-one-work-out,caesar_bc,6,1.81-2.5,Caesar,Caesar,0.7337,0.7337
+form,1500,200,leave-one-work-out,caesar_bc,7,2.5-2.16,Caesar,Caesar,0.7951,0.7951
+form,1500,200,leave-one-work-out,caesar_bc,8,2.16-2.26,Caesar,Caesar,0.7849,0.7849
+form,1500,200,leave-one-work-out,caesar_bc,9,2.26-2.36,Caesar,Caesar,0.7877,0.7877
+form,1500,200,leave-one-work-out,caesar_bc,10,2.36-3.5,Caesar,Caesar,0.7649,0.7649
+form,1500,200,leave-one-work-out,caesar_bc,11,3.5-3.17,Caesar,Caesar,0.7631,0.7631
+form,1500,200,leave-one-work-out,caesar_bc,12,3.17-3.30,Caesar,Caesar,0.6551,0.6551
+form,1500,200,leave-one-work-out,caesar_bc,13,3.30-3.42,Caesar,Caesar,0.6828,0.6828
+form,1500,200,leave-one-work-out,caesar_bc,14,3.42-3.55,Caesar,Caesar,0.7828,0.7828
+form,1500,200,leave-one-work-out,caesar_bc,15,3.55-3.68,Caesar,Caesar,0.7275,0.7275
+form,1500,200,leave-one-work-out,caesar_bc,16,3.68-3.80,Caesar,Caesar,0.747,0.747
+form,1500,200,leave-one-work-out,caesar_bc,17,3.80-3.92,Caesar,Caesar,0.7646,0.7646
+form,1500,200,leave-one-work-out,caesar_bc,18,3.92-3.103,Caesar,Caesar,0.6805,0.6805
+form,1500,200,leave-one-work-out,caesar_bg_1-7,0,1.1-1.13,Caesar,Caesar,0.8607,0.8607
+form,1500,200,leave-one-work-out,caesar_bg_1-7,1,1.13-1.24,Caesar,Caesar,0.877,0.877
+form,1500,200,leave-one-work-out,caesar_bg_1-7,2,1.24-1.34,Caesar,Caesar,0.8545,0.8545
+form,1500,200,leave-one-work-out,caesar_bg_1-7,3,1.34-1.43,Caesar,Caesar,0.9442,0.9442
+form,1500,200,leave-one-work-out,caesar_bg_1-7,4,1.43-2.1,Caesar,Hirtius,0.9515,0.9431
+form,1500,200,leave-one-work-out,caesar_bg_1-7,5,2.1-2.13,Caesar,Caesar,0.8687,0.8687
+form,1500,200,leave-one-work-out,caesar_bg_1-7,6,2.13-2.27,Caesar,Caesar,0.8793,0.8793
+form,1500,200,leave-one-work-out,caesar_bg_1-7,7,2.27-3.6,Caesar,Caesar,0.7086,0.7086
+form,1500,200,leave-one-work-out,caesar_bg_1-7,8,3.6-3.18,Caesar,Caesar,0.7646,0.7646
+form,1500,200,leave-one-work-out,caesar_bg_1-7,9,3.18-4.2,Caesar,Caesar,0.7313,0.7313
+form,1500,200,leave-one-work-out,caesar_bg_1-7,10,4.2-4.16,Caesar,Caesar,0.8749,0.8749
+form,1500,200,leave-one-work-out,caesar_bg_1-7,11,4.16-4.27,Caesar,Caesar,0.7662,0.7662
+form,1500,200,leave-one-work-out,caesar_bg_1-7,12,4.27-5.4,Caesar,Caesar,0.7157,0.7157
+form,1500,200,leave-one-work-out,caesar_bg_1-7,13,5.4-5.16,Caesar,Caesar,0.6805,0.6805
+form,1500,200,leave-one-work-out,caesar_bg_1-7,14,5.16-5.29,Caesar,Caesar,0.6995,0.6995
+form,1500,200,leave-one-work-out,caesar_bg_1-7,15,5.29-5.43,Caesar,Caesar,0.8193,0.8193
+form,1500,200,leave-one-work-out,caesar_bg_1-7,16,5.43-5.55,Caesar,Caesar,0.751,0.751
+form,1500,200,leave-one-work-out,caesar_bg_1-7,17,5.55-6.10,Caesar,Caesar,0.7567,0.7567
+form,1500,200,leave-one-work-out,caesar_bg_1-7,18,6.10-6.22,Caesar,Caesar,0.8134,0.8134
+form,1500,200,leave-one-work-out,caesar_bg_1-7,19,6.22-6.35,Caesar,Caesar,0.6871,0.6871
+form,1500,200,leave-one-work-out,caesar_bg_1-7,20,6.35-7.4,Caesar,Caesar,0.7447,0.7447
+form,1500,200,leave-one-work-out,caesar_bg_1-7,21,7.4-7.18,Caesar,Caesar,0.7196,0.7196
+form,1500,200,leave-one-work-out,caesar_bg_1-7,22,7.18-7.29,Caesar,Caesar,0.7057,0.7057
+form,1500,200,leave-one-work-out,caesar_bg_1-7,23,7.29-7.41,Caesar,Caesar,0.6875,0.6875
+form,1500,200,leave-one-work-out,caesar_bg_1-7,24,7.41-7.55,Caesar,Caesar,0.7007,0.7007
+form,1500,200,leave-one-work-out,caesar_bg_1-7,25,7.55-7.67,Caesar,Caesar,0.7263,0.7263
+form,1500,200,leave-one-work-out,caesar_bg_1-7,26,7.67-7.78,Caesar,Caesar,0.8084,0.8084
+form,1500,200,leave-one-work-out,sallust_catilina,0,1-11,Sallust,Sallust,0.7332,0.7332
+form,1500,200,leave-one-work-out,sallust_catilina,1,11-21,Sallust,Sallust,0.6496,0.6496
+form,1500,200,leave-one-work-out,sallust_catilina,2,21-33,Sallust,Sallust,0.7003,0.7003
+form,1500,200,leave-one-work-out,sallust_catilina,3,33-45,Sallust,Sallust,0.7143,0.7143
+form,1500,200,leave-one-work-out,sallust_catilina,4,45-51,Sallust,Sallust,0.677,0.677
+form,1500,200,leave-one-work-out,sallust_catilina,5,51-55,Sallust,Sallust,0.7077,0.7077
+form,1500,200,leave-one-work-out,sallust_iugurtha,0,1-10,Sallust,Sallust,0.5965,0.5965
+form,1500,200,leave-one-work-out,sallust_iugurtha,1,10-15,Sallust,Sallust,0.6355,0.6355
+form,1500,200,leave-one-work-out,sallust_iugurtha,2,15-25,Sallust,Sallust,0.6353,0.6353
+form,1500,200,leave-one-work-out,sallust_iugurtha,3,25-31,Sallust,Sallust,0.6264,0.6264
+form,1500,200,leave-one-work-out,sallust_iugurtha,4,31-41,Sallust,Sallust,0.6349,0.6349
+form,1500,200,leave-one-work-out,sallust_iugurtha,5,41-50,Sallust,Sallust,0.7162,0.7162
+form,1500,200,leave-one-work-out,sallust_iugurtha,6,50-59,Sallust,Sallust,0.7879,0.7879
+form,1500,200,leave-one-work-out,sallust_iugurtha,7,59-68,Sallust,Sallust,0.7675,0.7675
+form,1500,200,leave-one-work-out,sallust_iugurtha,8,68-79,Sallust,Sallust,0.717,0.717
+form,1500,200,leave-one-work-out,sallust_iugurtha,9,79-85,Sallust,Sallust,0.7006,0.7006
+form,1500,200,leave-one-work-out,sallust_iugurtha,10,85-93,Sallust,Sallust,0.712,0.712
+form,1500,200,leave-one-work-out,sallust_iugurtha,11,93-101,Sallust,Sallust,0.8488,0.8488
+form,1500,200,leave-one-work-out,sallust_iugurtha,12,101-110,Sallust,Sallust,0.8062,0.8062
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,0,1.1-1.13,Caesar,Caesar,0.8263,0.8263
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,1,1.13-1.24,Caesar,Caesar,0.7777,0.7777
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,2,1.24-1.34,Caesar,Caesar,0.7736,0.7736
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,3,1.34-1.43,Caesar,Caesar,0.8245,0.8245
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,4,1.43-2.1,Caesar,Caesar,0.8337,0.8337
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,5,2.1-2.13,Caesar,Caesar,0.7826,0.7826
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,6,2.13-2.27,Caesar,Caesar,0.7769,0.7769
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,7,2.27-3.6,Caesar,Caesar,0.709,0.709
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,8,3.6-3.18,Caesar,Caesar,0.7273,0.7273
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,9,3.18-4.2,Caesar,Caesar,0.699,0.699
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,10,4.2-4.16,Caesar,Caesar,0.7697,0.7697
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,11,4.16-4.27,Caesar,Caesar,0.7437,0.7437
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,12,4.27-5.4,Caesar,Caesar,0.7032,0.7032
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,13,5.4-5.16,Caesar,Caesar,0.7243,0.7243
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,14,5.16-5.29,Caesar,Caesar,0.6652,0.6652
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,15,5.29-5.43,Caesar,Caesar,0.764,0.764
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,16,5.43-5.55,Caesar,Caesar,0.7637,0.7637
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,17,5.55-6.10,Caesar,Caesar,0.7677,0.7677
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,18,6.10-6.22,Caesar,Caesar,0.8013,0.8013
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,19,6.22-6.35,Caesar,Caesar,0.6943,0.6943
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,20,6.35-7.4,Caesar,Caesar,0.7143,0.7143
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,21,7.4-7.18,Caesar,Caesar,0.7258,0.7258
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,22,7.18-7.29,Caesar,Caesar,0.6785,0.6785
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,23,7.29-7.41,Caesar,Caesar,0.6596,0.6596
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,24,7.41-7.55,Caesar,Caesar,0.6607,0.6607
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,25,7.55-7.67,Caesar,Caesar,0.6725,0.6725
+form,1500,300,leave-one-chunk-out,caesar_bg_1-7,26,7.67-7.78,Caesar,Caesar,0.7401,0.7401
+form,1500,300,leave-one-chunk-out,caesar_bc,0,1.1-1.13,Caesar,Caesar,0.8445,0.8445
+form,1500,300,leave-one-chunk-out,caesar_bc,1,1.13-1.25,Caesar,Caesar,0.7052,0.7052
+form,1500,300,leave-one-chunk-out,caesar_bc,2,1.25-1.39,Caesar,Caesar,0.7106,0.7106
+form,1500,300,leave-one-chunk-out,caesar_bc,3,1.39-1.52,Caesar,Caesar,0.8188,0.8188
+form,1500,300,leave-one-chunk-out,caesar_bc,4,1.52-1.67,Caesar,Caesar,0.7311,0.7311
+form,1500,300,leave-one-chunk-out,caesar_bc,5,1.67-1.81,Caesar,Caesar,0.7656,0.7656
+form,1500,300,leave-one-chunk-out,caesar_bc,6,1.81-2.5,Caesar,Caesar,0.6693,0.6693
+form,1500,300,leave-one-chunk-out,caesar_bc,7,2.5-2.16,Caesar,Caesar,0.7609,0.7609
+form,1500,300,leave-one-chunk-out,caesar_bc,8,2.16-2.26,Caesar,Caesar,0.7723,0.7723
+form,1500,300,leave-one-chunk-out,caesar_bc,9,2.26-2.36,Caesar,Caesar,0.7802,0.7802
+form,1500,300,leave-one-chunk-out,caesar_bc,10,2.36-3.5,Caesar,Caesar,0.7278,0.7278
+form,1500,300,leave-one-chunk-out,caesar_bc,11,3.5-3.17,Caesar,Caesar,0.7646,0.7646
+form,1500,300,leave-one-chunk-out,caesar_bc,12,3.17-3.30,Caesar,Caesar,0.6599,0.6599
+form,1500,300,leave-one-chunk-out,caesar_bc,13,3.30-3.42,Caesar,Caesar,0.6822,0.6822
+form,1500,300,leave-one-chunk-out,caesar_bc,14,3.42-3.55,Caesar,Caesar,0.7482,0.7482
+form,1500,300,leave-one-chunk-out,caesar_bc,15,3.55-3.68,Caesar,Caesar,0.6648,0.6648
+form,1500,300,leave-one-chunk-out,caesar_bc,16,3.68-3.80,Caesar,Caesar,0.7079,0.7079
+form,1500,300,leave-one-chunk-out,caesar_bc,17,3.80-3.92,Caesar,Caesar,0.7347,0.7347
+form,1500,300,leave-one-chunk-out,caesar_bc,18,3.92-3.103,Caesar,Caesar,0.7038,0.7038
+form,1500,300,leave-one-chunk-out,hirtius_bg_8,0,8.0-8.12,Hirtius,Hirtius,0.6551,0.6551
+form,1500,300,leave-one-chunk-out,hirtius_bg_8,1,8.12-8.25,Hirtius,Hirtius,0.6108,0.6108
+form,1500,300,leave-one-chunk-out,hirtius_bg_8,2,8.25-8.41,Hirtius,Hirtius,0.7039,0.7039
+form,1500,300,leave-one-chunk-out,hirtius_bg_8,3,8.41-8.55,Hirtius,Hirtius,0.787,0.787
+form,1500,300,leave-one-chunk-out,sallust_catilina,0,1-11,Sallust,Sallust,0.7711,0.7711
+form,1500,300,leave-one-chunk-out,sallust_catilina,1,11-21,Sallust,Sallust,0.6027,0.6027
+form,1500,300,leave-one-chunk-out,sallust_catilina,2,21-33,Sallust,Sallust,0.6972,0.6972
+form,1500,300,leave-one-chunk-out,sallust_catilina,3,33-45,Sallust,Sallust,0.6955,0.6955
+form,1500,300,leave-one-chunk-out,sallust_catilina,4,45-51,Sallust,Sallust,0.6431,0.6431
+form,1500,300,leave-one-chunk-out,sallust_catilina,5,51-55,Sallust,Sallust,0.6815,0.6815
+form,1500,300,leave-one-chunk-out,sallust_iugurtha,0,1-10,Sallust,Sallust,0.6483,0.6483
+form,1500,300,leave-one-chunk-out,sallust_iugurtha,1,10-15,Sallust,Sallust,0.6492,0.6492
+form,1500,300,leave-one-chunk-out,sallust_iugurtha,2,15-25,Sallust,Sallust,0.5938,0.5938
+form,1500,300,leave-one-chunk-out,sallust_iugurtha,3,25-31,Sallust,Sallust,0.6378,0.6378
+form,1500,300,leave-one-chunk-out,sallust_iugurtha,4,31-41,Sallust,Sallust,0.6317,0.6317
+form,1500,300,leave-one-chunk-out,sallust_iugurtha,5,41-50,Sallust,Sallust,0.5879,0.5879
+form,1500,300,leave-one-chunk-out,sallust_iugurtha,6,50-59,Sallust,Sallust,0.742,0.742
+form,1500,300,leave-one-chunk-out,sallust_iugurtha,7,59-68,Sallust,Sallust,0.676,0.676
+form,1500,300,leave-one-chunk-out,sallust_iugurtha,8,68-79,Sallust,Sallust,0.6589,0.6589
+form,1500,300,leave-one-chunk-out,sallust_iugurtha,9,79-85,Sallust,Sallust,0.7188,0.7188
+form,1500,300,leave-one-chunk-out,sallust_iugurtha,10,85-93,Sallust,Sallust,0.6491,0.6491
+form,1500,300,leave-one-chunk-out,sallust_iugurtha,11,93-101,Sallust,Sallust,0.6757,0.6757
+form,1500,300,leave-one-chunk-out,sallust_iugurtha,12,101-110,Sallust,Sallust,0.6859,0.6859
+form,1500,300,leave-one-chunk-out,nepos_vitae,0,Miltiades 1-Themistocles 2,Nepos,Nepos,0.6616,0.6616
+form,1500,300,leave-one-chunk-out,nepos_vitae,1,Themistocles 2-Aristides 2,Nepos,Nepos,0.6314,0.6314
+form,1500,300,leave-one-chunk-out,nepos_vitae,2,Aristides 2-Lysander 1,Nepos,Nepos,0.6052,0.6052
+form,1500,300,leave-one-chunk-out,nepos_vitae,3,Lysander 1-Alcibiades 7,Nepos,Nepos,0.5778,0.5778
+form,1500,300,leave-one-chunk-out,nepos_vitae,4,Alcibiades 7-Conon 2,Nepos,Nepos,0.5997,0.5997
+form,1500,300,leave-one-chunk-out,nepos_vitae,5,Conon 2-Dion 7,Nepos,Nepos,0.6007,0.6007
+form,1500,300,leave-one-chunk-out,nepos_vitae,6,Dion 7-Timotheus 3,Nepos,Nepos,0.6245,0.6245
+form,1500,300,leave-one-chunk-out,nepos_vitae,7,Timotheus 3-Datames 8,Nepos,Nepos,0.6854,0.6854
+form,1500,300,leave-one-chunk-out,nepos_vitae,8,Datames 8-Epaminondas 6,Nepos,Nepos,0.649,0.649
+form,1500,300,leave-one-chunk-out,nepos_vitae,9,Epaminondas 6-Agesilaus 2,Nepos,Nepos,0.6042,0.6042
+form,1500,300,leave-one-chunk-out,nepos_vitae,10,Agesilaus 2-Eumenes 3,Nepos,Nepos,0.6344,0.6344
+form,1500,300,leave-one-chunk-out,nepos_vitae,11,Eumenes 3-Eumenes 12,Nepos,Nepos,0.6732,0.6732
+form,1500,300,leave-one-chunk-out,nepos_vitae,12,Eumenes 12-De Regibus 1,Nepos,Nepos,0.6139,0.6139
+form,1500,300,leave-one-chunk-out,nepos_vitae,13,De Regibus 1-Hannibal 5,Nepos,Nepos,0.688,0.688
+form,1500,300,leave-one-chunk-out,nepos_vitae,14,Hannibal 5-Cato 3,Nepos,Nepos,0.6333,0.6333
+form,1500,300,leave-one-chunk-out,nepos_vitae,15,Cato 3-Atticus 10,Nepos,Nepos,0.6373,0.6373
+form,1500,300,leave-one-chunk-out,nepos_vitae,16,Atticus 10-Atticus 20,Nepos,Nepos,0.6861,0.6861
+form,1500,300,leave-one-work-out,caesar_bc,0,1.1-1.13,Caesar,Caesar,0.8807,0.8807
+form,1500,300,leave-one-work-out,caesar_bc,1,1.13-1.25,Caesar,Caesar,0.7385,0.7385
+form,1500,300,leave-one-work-out,caesar_bc,2,1.25-1.39,Caesar,Caesar,0.7231,0.7231
+form,1500,300,leave-one-work-out,caesar_bc,3,1.39-1.52,Caesar,Caesar,0.8052,0.8052
+form,1500,300,leave-one-work-out,caesar_bc,4,1.52-1.67,Caesar,Caesar,0.7321,0.7321
+form,1500,300,leave-one-work-out,caesar_bc,5,1.67-1.81,Caesar,Caesar,0.7804,0.7804
+form,1500,300,leave-one-work-out,caesar_bc,6,1.81-2.5,Caesar,Caesar,0.6764,0.6764
+form,1500,300,leave-one-work-out,caesar_bc,7,2.5-2.16,Caesar,Caesar,0.7688,0.7688
+form,1500,300,leave-one-work-out,caesar_bc,8,2.16-2.26,Caesar,Caesar,0.7819,0.7819
+form,1500,300,leave-one-work-out,caesar_bc,9,2.26-2.36,Caesar,Caesar,0.7965,0.7965
+form,1500,300,leave-one-work-out,caesar_bc,10,2.36-3.5,Caesar,Caesar,0.7429,0.7429
+form,1500,300,leave-one-work-out,caesar_bc,11,3.5-3.17,Caesar,Caesar,0.7651,0.7651
+form,1500,300,leave-one-work-out,caesar_bc,12,3.17-3.30,Caesar,Caesar,0.6651,0.6651
+form,1500,300,leave-one-work-out,caesar_bc,13,3.30-3.42,Caesar,Caesar,0.7289,0.7289
+form,1500,300,leave-one-work-out,caesar_bc,14,3.42-3.55,Caesar,Caesar,0.7808,0.7808
+form,1500,300,leave-one-work-out,caesar_bc,15,3.55-3.68,Caesar,Caesar,0.7078,0.7078
+form,1500,300,leave-one-work-out,caesar_bc,16,3.68-3.80,Caesar,Caesar,0.7418,0.7418
+form,1500,300,leave-one-work-out,caesar_bc,17,3.80-3.92,Caesar,Caesar,0.7381,0.7381
+form,1500,300,leave-one-work-out,caesar_bc,18,3.92-3.103,Caesar,Caesar,0.7392,0.7392
+form,1500,300,leave-one-work-out,caesar_bg_1-7,0,1.1-1.13,Caesar,Caesar,0.8253,0.8253
+form,1500,300,leave-one-work-out,caesar_bg_1-7,1,1.13-1.24,Caesar,Caesar,0.808,0.808
+form,1500,300,leave-one-work-out,caesar_bg_1-7,2,1.24-1.34,Caesar,Caesar,0.8305,0.8305
+form,1500,300,leave-one-work-out,caesar_bg_1-7,3,1.34-1.43,Caesar,Caesar,0.8653,0.8653
+form,1500,300,leave-one-work-out,caesar_bg_1-7,4,1.43-2.1,Caesar,Caesar,0.8801,0.8801
+form,1500,300,leave-one-work-out,caesar_bg_1-7,5,2.1-2.13,Caesar,Caesar,0.8348,0.8348
+form,1500,300,leave-one-work-out,caesar_bg_1-7,6,2.13-2.27,Caesar,Caesar,0.8221,0.8221
+form,1500,300,leave-one-work-out,caesar_bg_1-7,7,2.27-3.6,Caesar,Caesar,0.7373,0.7373
+form,1500,300,leave-one-work-out,caesar_bg_1-7,8,3.6-3.18,Caesar,Caesar,0.7302,0.7302
+form,1500,300,leave-one-work-out,caesar_bg_1-7,9,3.18-4.2,Caesar,Caesar,0.7333,0.7333
+form,1500,300,leave-one-work-out,caesar_bg_1-7,10,4.2-4.16,Caesar,Caesar,0.8273,0.8273
+form,1500,300,leave-one-work-out,caesar_bg_1-7,11,4.16-4.27,Caesar,Caesar,0.7522,0.7522
+form,1500,300,leave-one-work-out,caesar_bg_1-7,12,4.27-5.4,Caesar,Caesar,0.7071,0.7071
+form,1500,300,leave-one-work-out,caesar_bg_1-7,13,5.4-5.16,Caesar,Caesar,0.6995,0.6995
+form,1500,300,leave-one-work-out,caesar_bg_1-7,14,5.16-5.29,Caesar,Caesar,0.6899,0.6899
+form,1500,300,leave-one-work-out,caesar_bg_1-7,15,5.29-5.43,Caesar,Caesar,0.7862,0.7862
+form,1500,300,leave-one-work-out,caesar_bg_1-7,16,5.43-5.55,Caesar,Caesar,0.7608,0.7608
+form,1500,300,leave-one-work-out,caesar_bg_1-7,17,5.55-6.10,Caesar,Caesar,0.7819,0.7819
+form,1500,300,leave-one-work-out,caesar_bg_1-7,18,6.10-6.22,Caesar,Caesar,0.8141,0.8141
+form,1500,300,leave-one-work-out,caesar_bg_1-7,19,6.22-6.35,Caesar,Caesar,0.6734,0.6734
+form,1500,300,leave-one-work-out,caesar_bg_1-7,20,6.35-7.4,Caesar,Caesar,0.726,0.726
+form,1500,300,leave-one-work-out,caesar_bg_1-7,21,7.4-7.18,Caesar,Caesar,0.7179,0.7179
+form,1500,300,leave-one-work-out,caesar_bg_1-7,22,7.18-7.29,Caesar,Caesar,0.6845,0.6845
+form,1500,300,leave-one-work-out,caesar_bg_1-7,23,7.29-7.41,Caesar,Caesar,0.6734,0.6734
+form,1500,300,leave-one-work-out,caesar_bg_1-7,24,7.41-7.55,Caesar,Caesar,0.6881,0.6881
+form,1500,300,leave-one-work-out,caesar_bg_1-7,25,7.55-7.67,Caesar,Caesar,0.6938,0.6938
+form,1500,300,leave-one-work-out,caesar_bg_1-7,26,7.67-7.78,Caesar,Caesar,0.7749,0.7749
+form,1500,300,leave-one-work-out,sallust_catilina,0,1-11,Sallust,Sallust,0.785,0.785
+form,1500,300,leave-one-work-out,sallust_catilina,1,11-21,Sallust,Sallust,0.6413,0.6413
+form,1500,300,leave-one-work-out,sallust_catilina,2,21-33,Sallust,Sallust,0.7268,0.7268
+form,1500,300,leave-one-work-out,sallust_catilina,3,33-45,Sallust,Sallust,0.7469,0.7469
+form,1500,300,leave-one-work-out,sallust_catilina,4,45-51,Sallust,Sallust,0.6831,0.6831
+form,1500,300,leave-one-work-out,sallust_catilina,5,51-55,Sallust,Sallust,0.7367,0.7367
+form,1500,300,leave-one-work-out,sallust_iugurtha,0,1-10,Sallust,Sallust,0.6203,0.6203
+form,1500,300,leave-one-work-out,sallust_iugurtha,1,10-15,Sallust,Sallust,0.6601,0.6601
+form,1500,300,leave-one-work-out,sallust_iugurtha,2,15-25,Sallust,Sallust,0.6517,0.6517
+form,1500,300,leave-one-work-out,sallust_iugurtha,3,25-31,Sallust,Sallust,0.6465,0.6465
+form,1500,300,leave-one-work-out,sallust_iugurtha,4,31-41,Sallust,Sallust,0.687,0.687
+form,1500,300,leave-one-work-out,sallust_iugurtha,5,41-50,Sallust,Sallust,0.6903,0.6903
+form,1500,300,leave-one-work-out,sallust_iugurtha,6,50-59,Sallust,Sallust,0.8147,0.8147
+form,1500,300,leave-one-work-out,sallust_iugurtha,7,59-68,Sallust,Sallust,0.7802,0.7802
+form,1500,300,leave-one-work-out,sallust_iugurtha,8,68-79,Sallust,Sallust,0.7297,0.7297
+form,1500,300,leave-one-work-out,sallust_iugurtha,9,79-85,Sallust,Sallust,0.6801,0.6801
+form,1500,300,leave-one-work-out,sallust_iugurtha,10,85-93,Sallust,Sallust,0.7177,0.7177
+form,1500,300,leave-one-work-out,sallust_iugurtha,11,93-101,Sallust,Sallust,0.7921,0.7921
+form,1500,300,leave-one-work-out,sallust_iugurtha,12,101-110,Sallust,Sallust,0.7737,0.7737
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,0,1.1-1.13,Caesar,Caesar,0.8443,0.8443
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,1,1.13-1.24,Caesar,Caesar,0.7535,0.7535
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,2,1.24-1.34,Caesar,Caesar,0.7556,0.7556
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,3,1.34-1.43,Caesar,Caesar,0.8007,0.8007
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,4,1.43-2.1,Caesar,Caesar,0.8103,0.8103
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,5,2.1-2.13,Caesar,Caesar,0.7615,0.7615
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,6,2.13-2.27,Caesar,Caesar,0.767,0.767
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,7,2.27-3.6,Caesar,Caesar,0.7238,0.7238
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,8,3.6-3.18,Caesar,Caesar,0.7033,0.7033
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,9,3.18-4.2,Caesar,Caesar,0.6905,0.6905
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,10,4.2-4.16,Caesar,Caesar,0.7401,0.7401
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,11,4.16-4.27,Caesar,Caesar,0.7383,0.7383
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,12,4.27-5.4,Caesar,Caesar,0.6952,0.6952
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,13,5.4-5.16,Caesar,Caesar,0.7122,0.7122
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,14,5.16-5.29,Caesar,Caesar,0.6635,0.6635
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,15,5.29-5.43,Caesar,Caesar,0.7698,0.7698
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,16,5.43-5.55,Caesar,Caesar,0.7822,0.7822
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,17,5.55-6.10,Caesar,Caesar,0.74,0.74
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,18,6.10-6.22,Caesar,Caesar,0.8049,0.8049
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,19,6.22-6.35,Caesar,Caesar,0.7013,0.7013
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,20,6.35-7.4,Caesar,Caesar,0.7151,0.7151
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,21,7.4-7.18,Caesar,Caesar,0.7492,0.7492
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,22,7.18-7.29,Caesar,Caesar,0.7188,0.7188
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,23,7.29-7.41,Caesar,Caesar,0.7017,0.7017
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,24,7.41-7.55,Caesar,Caesar,0.6972,0.6972
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,25,7.55-7.67,Caesar,Caesar,0.7179,0.7179
+form,1500,500,leave-one-chunk-out,caesar_bg_1-7,26,7.67-7.78,Caesar,Caesar,0.7528,0.7528
+form,1500,500,leave-one-chunk-out,caesar_bc,0,1.1-1.13,Caesar,Caesar,0.8538,0.8538
+form,1500,500,leave-one-chunk-out,caesar_bc,1,1.13-1.25,Caesar,Caesar,0.7152,0.7152
+form,1500,500,leave-one-chunk-out,caesar_bc,2,1.25-1.39,Caesar,Caesar,0.7116,0.7116
+form,1500,500,leave-one-chunk-out,caesar_bc,3,1.39-1.52,Caesar,Caesar,0.8174,0.8174
+form,1500,500,leave-one-chunk-out,caesar_bc,4,1.52-1.67,Caesar,Caesar,0.7591,0.7591
+form,1500,500,leave-one-chunk-out,caesar_bc,5,1.67-1.81,Caesar,Caesar,0.7531,0.7531
+form,1500,500,leave-one-chunk-out,caesar_bc,6,1.81-2.5,Caesar,Caesar,0.6837,0.6837
+form,1500,500,leave-one-chunk-out,caesar_bc,7,2.5-2.16,Caesar,Caesar,0.7522,0.7522
+form,1500,500,leave-one-chunk-out,caesar_bc,8,2.16-2.26,Caesar,Caesar,0.7597,0.7597
+form,1500,500,leave-one-chunk-out,caesar_bc,9,2.26-2.36,Caesar,Caesar,0.75,0.75
+form,1500,500,leave-one-chunk-out,caesar_bc,10,2.36-3.5,Caesar,Caesar,0.7765,0.7765
+form,1500,500,leave-one-chunk-out,caesar_bc,11,3.5-3.17,Caesar,Caesar,0.7434,0.7434
+form,1500,500,leave-one-chunk-out,caesar_bc,12,3.17-3.30,Caesar,Caesar,0.6725,0.6725
+form,1500,500,leave-one-chunk-out,caesar_bc,13,3.30-3.42,Caesar,Caesar,0.6863,0.6863
+form,1500,500,leave-one-chunk-out,caesar_bc,14,3.42-3.55,Caesar,Caesar,0.7272,0.7272
+form,1500,500,leave-one-chunk-out,caesar_bc,15,3.55-3.68,Caesar,Caesar,0.7107,0.7107
+form,1500,500,leave-one-chunk-out,caesar_bc,16,3.68-3.80,Caesar,Caesar,0.7353,0.7353
+form,1500,500,leave-one-chunk-out,caesar_bc,17,3.80-3.92,Caesar,Caesar,0.7693,0.7693
+form,1500,500,leave-one-chunk-out,caesar_bc,18,3.92-3.103,Caesar,Caesar,0.7151,0.7151
+form,1500,500,leave-one-chunk-out,hirtius_bg_8,0,8.0-8.12,Hirtius,Hirtius,0.6532,0.6532
+form,1500,500,leave-one-chunk-out,hirtius_bg_8,1,8.12-8.25,Hirtius,Hirtius,0.6416,0.6416
+form,1500,500,leave-one-chunk-out,hirtius_bg_8,2,8.25-8.41,Hirtius,Hirtius,0.7356,0.7356
+form,1500,500,leave-one-chunk-out,hirtius_bg_8,3,8.41-8.55,Hirtius,Hirtius,0.7432,0.7432
+form,1500,500,leave-one-chunk-out,sallust_catilina,0,1-11,Sallust,Sallust,0.7316,0.7316
+form,1500,500,leave-one-chunk-out,sallust_catilina,1,11-21,Sallust,Sallust,0.6129,0.6129
+form,1500,500,leave-one-chunk-out,sallust_catilina,2,21-33,Sallust,Sallust,0.6716,0.6716
+form,1500,500,leave-one-chunk-out,sallust_catilina,3,33-45,Sallust,Sallust,0.6881,0.6881
+form,1500,500,leave-one-chunk-out,sallust_catilina,4,45-51,Sallust,Sallust,0.6279,0.6279
+form,1500,500,leave-one-chunk-out,sallust_catilina,5,51-55,Sallust,Sallust,0.6796,0.6796
+form,1500,500,leave-one-chunk-out,sallust_iugurtha,0,1-10,Sallust,Sallust,0.6686,0.6686
+form,1500,500,leave-one-chunk-out,sallust_iugurtha,1,10-15,Sallust,Sallust,0.6381,0.6381
+form,1500,500,leave-one-chunk-out,sallust_iugurtha,2,15-25,Sallust,Sallust,0.6123,0.6123
+form,1500,500,leave-one-chunk-out,sallust_iugurtha,3,25-31,Sallust,Sallust,0.6175,0.6175
+form,1500,500,leave-one-chunk-out,sallust_iugurtha,4,31-41,Sallust,Sallust,0.651,0.651
+form,1500,500,leave-one-chunk-out,sallust_iugurtha,5,41-50,Sallust,Sallust,0.5979,0.5979
+form,1500,500,leave-one-chunk-out,sallust_iugurtha,6,50-59,Sallust,Sallust,0.7069,0.7069
+form,1500,500,leave-one-chunk-out,sallust_iugurtha,7,59-68,Sallust,Sallust,0.6463,0.6463
+form,1500,500,leave-one-chunk-out,sallust_iugurtha,8,68-79,Sallust,Sallust,0.6588,0.6588
+form,1500,500,leave-one-chunk-out,sallust_iugurtha,9,79-85,Sallust,Sallust,0.6684,0.6684
+form,1500,500,leave-one-chunk-out,sallust_iugurtha,10,85-93,Sallust,Sallust,0.6245,0.6245
+form,1500,500,leave-one-chunk-out,sallust_iugurtha,11,93-101,Sallust,Sallust,0.658,0.658
+form,1500,500,leave-one-chunk-out,sallust_iugurtha,12,101-110,Sallust,Sallust,0.6783,0.6783
+form,1500,500,leave-one-chunk-out,nepos_vitae,0,Miltiades 1-Themistocles 2,Nepos,Nepos,0.636,0.636
+form,1500,500,leave-one-chunk-out,nepos_vitae,1,Themistocles 2-Aristides 2,Nepos,Nepos,0.6012,0.6012
+form,1500,500,leave-one-chunk-out,nepos_vitae,2,Aristides 2-Lysander 1,Nepos,Nepos,0.5818,0.5818
+form,1500,500,leave-one-chunk-out,nepos_vitae,3,Lysander 1-Alcibiades 7,Nepos,Nepos,0.6056,0.6056
+form,1500,500,leave-one-chunk-out,nepos_vitae,4,Alcibiades 7-Conon 2,Nepos,Nepos,0.56,0.56
+form,1500,500,leave-one-chunk-out,nepos_vitae,5,Conon 2-Dion 7,Nepos,Nepos,0.6057,0.6057
+form,1500,500,leave-one-chunk-out,nepos_vitae,6,Dion 7-Timotheus 3,Nepos,Nepos,0.5861,0.5861
+form,1500,500,leave-one-chunk-out,nepos_vitae,7,Timotheus 3-Datames 8,Nepos,Nepos,0.6711,0.6711
+form,1500,500,leave-one-chunk-out,nepos_vitae,8,Datames 8-Epaminondas 6,Nepos,Nepos,0.6001,0.6001
+form,1500,500,leave-one-chunk-out,nepos_vitae,9,Epaminondas 6-Agesilaus 2,Nepos,Nepos,0.5989,0.5989
+form,1500,500,leave-one-chunk-out,nepos_vitae,10,Agesilaus 2-Eumenes 3,Nepos,Nepos,0.6001,0.6001
+form,1500,500,leave-one-chunk-out,nepos_vitae,11,Eumenes 3-Eumenes 12,Nepos,Nepos,0.6303,0.6303
+form,1500,500,leave-one-chunk-out,nepos_vitae,12,Eumenes 12-De Regibus 1,Nepos,Nepos,0.5849,0.5849
+form,1500,500,leave-one-chunk-out,nepos_vitae,13,De Regibus 1-Hannibal 5,Nepos,Nepos,0.6412,0.6412
+form,1500,500,leave-one-chunk-out,nepos_vitae,14,Hannibal 5-Cato 3,Nepos,Nepos,0.629,0.629
+form,1500,500,leave-one-chunk-out,nepos_vitae,15,Cato 3-Atticus 10,Nepos,Nepos,0.6253,0.6253
+form,1500,500,leave-one-chunk-out,nepos_vitae,16,Atticus 10-Atticus 20,Nepos,Nepos,0.6803,0.6803
+form,1500,500,leave-one-work-out,caesar_bc,0,1.1-1.13,Caesar,Caesar,0.8546,0.8546
+form,1500,500,leave-one-work-out,caesar_bc,1,1.13-1.25,Caesar,Caesar,0.7151,0.7151
+form,1500,500,leave-one-work-out,caesar_bc,2,1.25-1.39,Caesar,Caesar,0.7117,0.7117
+form,1500,500,leave-one-work-out,caesar_bc,3,1.39-1.52,Caesar,Caesar,0.8029,0.8029
+form,1500,500,leave-one-work-out,caesar_bc,4,1.52-1.67,Caesar,Caesar,0.7553,0.7553
+form,1500,500,leave-one-work-out,caesar_bc,5,1.67-1.81,Caesar,Caesar,0.7429,0.7429
+form,1500,500,leave-one-work-out,caesar_bc,6,1.81-2.5,Caesar,Caesar,0.6847,0.6847
+form,1500,500,leave-one-work-out,caesar_bc,7,2.5-2.16,Caesar,Caesar,0.7367,0.7367
+form,1500,500,leave-one-work-out,caesar_bc,8,2.16-2.26,Caesar,Caesar,0.753,0.753
+form,1500,500,leave-one-work-out,caesar_bc,9,2.26-2.36,Caesar,Caesar,0.7703,0.7703
+form,1500,500,leave-one-work-out,caesar_bc,10,2.36-3.5,Caesar,Caesar,0.7753,0.7753
+form,1500,500,leave-one-work-out,caesar_bc,11,3.5-3.17,Caesar,Caesar,0.7603,0.7603
+form,1500,500,leave-one-work-out,caesar_bc,12,3.17-3.30,Caesar,Caesar,0.6881,0.6881
+form,1500,500,leave-one-work-out,caesar_bc,13,3.30-3.42,Caesar,Caesar,0.7141,0.7141
+form,1500,500,leave-one-work-out,caesar_bc,14,3.42-3.55,Caesar,Caesar,0.7421,0.7421
+form,1500,500,leave-one-work-out,caesar_bc,15,3.55-3.68,Caesar,Caesar,0.6994,0.6994
+form,1500,500,leave-one-work-out,caesar_bc,16,3.68-3.80,Caesar,Caesar,0.7295,0.7295
+form,1500,500,leave-one-work-out,caesar_bc,17,3.80-3.92,Caesar,Caesar,0.7618,0.7618
+form,1500,500,leave-one-work-out,caesar_bc,18,3.92-3.103,Caesar,Caesar,0.736,0.736
+form,1500,500,leave-one-work-out,caesar_bg_1-7,0,1.1-1.13,Caesar,Caesar,0.7855,0.7855
+form,1500,500,leave-one-work-out,caesar_bg_1-7,1,1.13-1.24,Caesar,Caesar,0.7498,0.7498
+form,1500,500,leave-one-work-out,caesar_bg_1-7,2,1.24-1.34,Caesar,Caesar,0.7522,0.7522
+form,1500,500,leave-one-work-out,caesar_bg_1-7,3,1.34-1.43,Caesar,Caesar,0.7941,0.7941
+form,1500,500,leave-one-work-out,caesar_bg_1-7,4,1.43-2.1,Caesar,Caesar,0.8238,0.8238
+form,1500,500,leave-one-work-out,caesar_bg_1-7,5,2.1-2.13,Caesar,Caesar,0.7547,0.7547
+form,1500,500,leave-one-work-out,caesar_bg_1-7,6,2.13-2.27,Caesar,Caesar,0.7909,0.7909
+form,1500,500,leave-one-work-out,caesar_bg_1-7,7,2.27-3.6,Caesar,Caesar,0.6959,0.6959
+form,1500,500,leave-one-work-out,caesar_bg_1-7,8,3.6-3.18,Caesar,Caesar,0.7113,0.7113
+form,1500,500,leave-one-work-out,caesar_bg_1-7,9,3.18-4.2,Caesar,Caesar,0.6845,0.6845
+form,1500,500,leave-one-work-out,caesar_bg_1-7,10,4.2-4.16,Caesar,Caesar,0.7544,0.7544
+form,1500,500,leave-one-work-out,caesar_bg_1-7,11,4.16-4.27,Caesar,Caesar,0.7084,0.7084
+form,1500,500,leave-one-work-out,caesar_bg_1-7,12,4.27-5.4,Caesar,Caesar,0.6721,0.6721
+form,1500,500,leave-one-work-out,caesar_bg_1-7,13,5.4-5.16,Caesar,Caesar,0.7094,0.7094
+form,1500,500,leave-one-work-out,caesar_bg_1-7,14,5.16-5.29,Caesar,Caesar,0.6703,0.6703
+form,1500,500,leave-one-work-out,caesar_bg_1-7,15,5.29-5.43,Caesar,Caesar,0.7643,0.7643
+form,1500,500,leave-one-work-out,caesar_bg_1-7,16,5.43-5.55,Caesar,Caesar,0.7476,0.7476
+form,1500,500,leave-one-work-out,caesar_bg_1-7,17,5.55-6.10,Caesar,Caesar,0.7269,0.7269
+form,1500,500,leave-one-work-out,caesar_bg_1-7,18,6.10-6.22,Caesar,Caesar,0.7689,0.7689
+form,1500,500,leave-one-work-out,caesar_bg_1-7,19,6.22-6.35,Caesar,Caesar,0.6962,0.6962
+form,1500,500,leave-one-work-out,caesar_bg_1-7,20,6.35-7.4,Caesar,Caesar,0.6905,0.6905
+form,1500,500,leave-one-work-out,caesar_bg_1-7,21,7.4-7.18,Caesar,Caesar,0.7127,0.7127
+form,1500,500,leave-one-work-out,caesar_bg_1-7,22,7.18-7.29,Caesar,Caesar,0.6975,0.6975
+form,1500,500,leave-one-work-out,caesar_bg_1-7,23,7.29-7.41,Caesar,Caesar,0.6883,0.6883
+form,1500,500,leave-one-work-out,caesar_bg_1-7,24,7.41-7.55,Caesar,Caesar,0.7159,0.7159
+form,1500,500,leave-one-work-out,caesar_bg_1-7,25,7.55-7.67,Caesar,Caesar,0.6662,0.6662
+form,1500,500,leave-one-work-out,caesar_bg_1-7,26,7.67-7.78,Caesar,Caesar,0.759,0.759
+form,1500,500,leave-one-work-out,sallust_catilina,0,1-11,Sallust,Sallust,0.7551,0.7551
+form,1500,500,leave-one-work-out,sallust_catilina,1,11-21,Sallust,Sallust,0.6479,0.6479
+form,1500,500,leave-one-work-out,sallust_catilina,2,21-33,Sallust,Sallust,0.7042,0.7042
+form,1500,500,leave-one-work-out,sallust_catilina,3,33-45,Sallust,Sallust,0.7321,0.7321
+form,1500,500,leave-one-work-out,sallust_catilina,4,45-51,Sallust,Sallust,0.657,0.657
+form,1500,500,leave-one-work-out,sallust_catilina,5,51-55,Sallust,Sallust,0.7096,0.7096
+form,1500,500,leave-one-work-out,sallust_iugurtha,0,1-10,Sallust,Sallust,0.6235,0.6235
+form,1500,500,leave-one-work-out,sallust_iugurtha,1,10-15,Sallust,Sallust,0.6769,0.6769
+form,1500,500,leave-one-work-out,sallust_iugurtha,2,15-25,Sallust,Sallust,0.64,0.64
+form,1500,500,leave-one-work-out,sallust_iugurtha,3,25-31,Sallust,Sallust,0.6327,0.6327
+form,1500,500,leave-one-work-out,sallust_iugurtha,4,31-41,Sallust,Sallust,0.6838,0.6838
+form,1500,500,leave-one-work-out,sallust_iugurtha,5,41-50,Sallust,Sallust,0.6762,0.6762
+form,1500,500,leave-one-work-out,sallust_iugurtha,6,50-59,Sallust,Sallust,0.7673,0.7673
+form,1500,500,leave-one-work-out,sallust_iugurtha,7,59-68,Sallust,Sallust,0.7395,0.7395
+form,1500,500,leave-one-work-out,sallust_iugurtha,8,68-79,Sallust,Sallust,0.7154,0.7154
+form,1500,500,leave-one-work-out,sallust_iugurtha,9,79-85,Sallust,Sallust,0.6693,0.6693
+form,1500,500,leave-one-work-out,sallust_iugurtha,10,85-93,Sallust,Sallust,0.6735,0.6735
+form,1500,500,leave-one-work-out,sallust_iugurtha,11,93-101,Sallust,Sallust,0.7241,0.7241
+form,1500,500,leave-one-work-out,sallust_iugurtha,12,101-110,Sallust,Sallust,0.7601,0.7601
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,0,1.1-1.16,Caesar,Caesar,0.8439,0.8439
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,1,1.16-1.31,Caesar,Caesar,0.7277,0.7277
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,2,1.31-1.43,Caesar,Caesar,0.879,0.879
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,3,1.43-2.5,Caesar,Caesar,0.886,0.886
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,4,2.5-2.23,Caesar,Caesar,0.6846,0.6846
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,5,2.23-3.6,Caesar,Caesar,0.6343,0.6343
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,6,3.6-3.22,Caesar,Caesar,0.6813,0.6813
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,7,3.22-4.12,Caesar,Caesar,0.6469,0.6469
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,8,4.12-4.27,Caesar,Caesar,0.7459,0.7459
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,9,4.27-5.8,Caesar,Caesar,0.7036,0.7036
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,10,5.8-5.26,Caesar,Caesar,0.7188,0.7188
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,11,5.26-5.43,Caesar,Caesar,0.7404,0.7404
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,12,5.43-6.1,Caesar,Caesar,0.7058,0.7058
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,13,6.1-6.17,Caesar,Caesar,0.7478,0.7478
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,14,6.17-6.35,Caesar,Caesar,0.7423,0.7423
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,15,6.35-7.9,Caesar,Caesar,0.7096,0.7096
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,16,7.9-7.25,Caesar,Caesar,0.6471,0.6471
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,17,7.25-7.41,Caesar,Caesar,0.654,0.654
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,18,7.41-7.59,Caesar,Caesar,0.6289,0.6289
+form,2000,100,leave-one-chunk-out,caesar_bg_1-7,19,7.59-7.76,Caesar,Caesar,0.7615,0.7615
+form,2000,100,leave-one-chunk-out,caesar_bc,0,1.1-1.18,Caesar,Caesar,0.7194,0.7194
+form,2000,100,leave-one-chunk-out,caesar_bc,1,1.18-1.34,Caesar,Caesar,0.6429,0.6429
+form,2000,100,leave-one-chunk-out,caesar_bc,2,1.34-1.52,Caesar,Caesar,0.6978,0.6978
+form,2000,100,leave-one-chunk-out,caesar_bc,3,1.52-1.72,Caesar,Caesar,0.6666,0.6666
+form,2000,100,leave-one-chunk-out,caesar_bc,4,1.72-1.87,Caesar,Caesar,0.7442,0.7442
+form,2000,100,leave-one-chunk-out,caesar_bc,5,1.87-2.16,Caesar,Caesar,0.8629,0.8629
+form,2000,100,leave-one-chunk-out,caesar_bc,6,2.16-2.31,Caesar,Caesar,0.6942,0.6942
+form,2000,100,leave-one-chunk-out,caesar_bc,7,2.31-2.44,Caesar,Caesar,0.6715,0.6715
+form,2000,100,leave-one-chunk-out,caesar_bc,8,2.44-3.17,Caesar,Caesar,0.7076,0.7076
+form,2000,100,leave-one-chunk-out,caesar_bc,9,3.17-3.34,Caesar,Caesar,0.6067,0.6067
+form,2000,100,leave-one-chunk-out,caesar_bc,10,3.34-3.49,Caesar,Caesar,0.6501,0.6501
+form,2000,100,leave-one-chunk-out,caesar_bc,11,3.50-3.68,Caesar,Caesar,0.6932,0.6932
+form,2000,100,leave-one-chunk-out,caesar_bc,12,3.68-3.84,Caesar,Caesar,0.7541,0.7541
+form,2000,100,leave-one-chunk-out,caesar_bc,13,3.84-3.101,Caesar,Caesar,0.6897,0.6897
+form,2000,100,leave-one-chunk-out,hirtius_bg_8,0,8.0-8.16,Hirtius,Hirtius,0.7312,0.7312
+form,2000,100,leave-one-chunk-out,hirtius_bg_8,1,8.16-8.36,Hirtius,Hirtius,0.6353,0.6353
+form,2000,100,leave-one-chunk-out,hirtius_bg_8,2,8.36-8.55,Hirtius,Hirtius,0.7407,0.7407
+form,2000,100,leave-one-chunk-out,sallust_catilina,0,1-15,Sallust,Sallust,0.6878,0.6878
+form,2000,100,leave-one-chunk-out,sallust_catilina,1,15-30,Sallust,Sallust,0.6437,0.6437
+form,2000,100,leave-one-chunk-out,sallust_catilina,2,30-45,Sallust,Sallust,0.6483,0.6483
+form,2000,100,leave-one-chunk-out,sallust_catilina,3,45-52,Sallust,Sallust,0.7632,0.7632
+form,2000,100,leave-one-chunk-out,sallust_catilina,4,52-61,Sallust,Sallust,0.6898,0.6898
+form,2000,100,leave-one-chunk-out,sallust_iugurtha,0,1-13,Sallust,Sallust,0.6003,0.6003
+form,2000,100,leave-one-chunk-out,sallust_iugurtha,1,13-21,Sallust,Sallust,0.6095,0.6095
+form,2000,100,leave-one-chunk-out,sallust_iugurtha,2,21-31,Sallust,Sallust,0.6,0.6
+form,2000,100,leave-one-chunk-out,sallust_iugurtha,3,31-44,Sallust,Sallust,0.5823,0.5823
+form,2000,100,leave-one-chunk-out,sallust_iugurtha,4,44-56,Sallust,Sallust,0.8566,0.8566
+form,2000,100,leave-one-chunk-out,sallust_iugurtha,5,56-68,Sallust,Sallust,0.6163,0.6163
+form,2000,100,leave-one-chunk-out,sallust_iugurtha,6,68-83,Sallust,Sallust,0.6627,0.6627
+form,2000,100,leave-one-chunk-out,sallust_iugurtha,7,83-90,Sallust,Sallust,0.7779,0.7779
+form,2000,100,leave-one-chunk-out,sallust_iugurtha,8,90-101,Sallust,Sallust,0.702,0.702
+form,2000,100,leave-one-chunk-out,sallust_iugurtha,9,101-114,Sallust,Sallust,0.6904,0.6904
+form,2000,100,leave-one-chunk-out,nepos_vitae,0,Miltiades 1-Themistocles 6,Nepos,Nepos,0.5632,0.5632
+form,2000,100,leave-one-chunk-out,nepos_vitae,1,Themistocles 6-Cimon 1,Nepos,Nepos,0.6504,0.6504
+form,2000,100,leave-one-chunk-out,nepos_vitae,2,Cimon 1-Alcibiades 7,Nepos,Nepos,0.5806,0.5806
+form,2000,100,leave-one-chunk-out,nepos_vitae,3,Alcibiades 7-Conon 5,Nepos,Nepos,0.6337,0.6337
+form,2000,100,leave-one-chunk-out,nepos_vitae,4,Conon 5-Chabrias 2,Nepos,Nepos,0.5878,0.5878
+form,2000,100,leave-one-chunk-out,nepos_vitae,5,Chabrias 2-Datames 8,Nepos,Nepos,0.7023,0.7023
+form,2000,100,leave-one-chunk-out,nepos_vitae,6,Datames 8-Epaminondas 10,Nepos,Nepos,0.5783,0.5783
+form,2000,100,leave-one-chunk-out,nepos_vitae,7,Epaminondas 10-Agesilaus 8,Nepos,Nepos,0.7058,0.7058
+form,2000,100,leave-one-chunk-out,nepos_vitae,8,Agesilaus 8-Eumenes 12,Nepos,Nepos,0.7225,0.7225
+form,2000,100,leave-one-chunk-out,nepos_vitae,9,Eumenes 12-Hamilcar 1,Nepos,Nepos,0.5917,0.5917
+form,2000,100,leave-one-chunk-out,nepos_vitae,10,Hamilcar 1-Hannibal 12,Nepos,Nepos,0.6763,0.6763
+form,2000,100,leave-one-chunk-out,nepos_vitae,11,Hannibal 12-Atticus 10,Nepos,Nepos,0.6336,0.6336
+form,2000,100,leave-one-work-out,caesar_bc,0,1.1-1.18,Caesar,Caesar,0.7478,0.7478
+form,2000,100,leave-one-work-out,caesar_bc,1,1.18-1.34,Caesar,Caesar,0.6349,0.6349
+form,2000,100,leave-one-work-out,caesar_bc,2,1.34-1.52,Caesar,Caesar,0.7184,0.7184
+form,2000,100,leave-one-work-out,caesar_bc,3,1.52-1.72,Caesar,Caesar,0.7181,0.7181
+form,2000,100,leave-one-work-out,caesar_bc,4,1.72-1.87,Caesar,Caesar,0.7677,0.7677
+form,2000,100,leave-one-work-out,caesar_bc,5,1.87-2.16,Caesar,Caesar,0.8983,0.8983
+form,2000,100,leave-one-work-out,caesar_bc,6,2.16-2.31,Caesar,Caesar,0.6994,0.6994
+form,2000,100,leave-one-work-out,caesar_bc,7,2.31-2.44,Caesar,Caesar,0.6933,0.6933
+form,2000,100,leave-one-work-out,caesar_bc,8,2.44-3.17,Caesar,Caesar,0.7383,0.7383
+form,2000,100,leave-one-work-out,caesar_bc,9,3.17-3.34,Caesar,Caesar,0.633,0.633
+form,2000,100,leave-one-work-out,caesar_bc,10,3.34-3.49,Caesar,Caesar,0.7036,0.7036
+form,2000,100,leave-one-work-out,caesar_bc,11,3.50-3.68,Caesar,Caesar,0.7672,0.7672
+form,2000,100,leave-one-work-out,caesar_bc,12,3.68-3.84,Caesar,Caesar,0.7343,0.7343
+form,2000,100,leave-one-work-out,caesar_bc,13,3.84-3.101,Caesar,Caesar,0.7312,0.7312
+form,2000,100,leave-one-work-out,caesar_bg_1-7,0,1.1-1.16,Caesar,Caesar,0.9228,0.9228
+form,2000,100,leave-one-work-out,caesar_bg_1-7,1,1.16-1.31,Caesar,Caesar,0.8297,0.8297
+form,2000,100,leave-one-work-out,caesar_bg_1-7,2,1.31-1.43,Caesar,Caesar,0.9744,0.9744
+form,2000,100,leave-one-work-out,caesar_bg_1-7,3,1.43-2.5,Caesar,Caesar,1.0152,1.0152
+form,2000,100,leave-one-work-out,caesar_bg_1-7,4,2.5-2.23,Caesar,Caesar,0.7589,0.7589
+form,2000,100,leave-one-work-out,caesar_bg_1-7,5,2.23-3.6,Caesar,Caesar,0.6718,0.6718
+form,2000,100,leave-one-work-out,caesar_bg_1-7,6,3.6-3.22,Caesar,Caesar,0.7347,0.7347
+form,2000,100,leave-one-work-out,caesar_bg_1-7,7,3.22-4.12,Caesar,Caesar,0.6919,0.6919
+form,2000,100,leave-one-work-out,caesar_bg_1-7,8,4.12-4.27,Caesar,Caesar,0.8031,0.8031
+form,2000,100,leave-one-work-out,caesar_bg_1-7,9,4.27-5.8,Caesar,Caesar,0.7538,0.7538
+form,2000,100,leave-one-work-out,caesar_bg_1-7,10,5.8-5.26,Caesar,Caesar,0.7415,0.7415
+form,2000,100,leave-one-work-out,caesar_bg_1-7,11,5.26-5.43,Caesar,Caesar,0.7785,0.7785
+form,2000,100,leave-one-work-out,caesar_bg_1-7,12,5.43-6.1,Caesar,Caesar,0.7303,0.7303
+form,2000,100,leave-one-work-out,caesar_bg_1-7,13,6.1-6.17,Caesar,Caesar,0.8459,0.8459
+form,2000,100,leave-one-work-out,caesar_bg_1-7,14,6.17-6.35,Caesar,Caesar,0.8362,0.8362
+form,2000,100,leave-one-work-out,caesar_bg_1-7,15,6.35-7.9,Caesar,Caesar,0.7828,0.7828
+form,2000,100,leave-one-work-out,caesar_bg_1-7,16,7.9-7.25,Caesar,Caesar,0.687,0.687
+form,2000,100,leave-one-work-out,caesar_bg_1-7,17,7.25-7.41,Caesar,Caesar,0.6975,0.6975
+form,2000,100,leave-one-work-out,caesar_bg_1-7,18,7.41-7.59,Caesar,Caesar,0.6614,0.6614
+form,2000,100,leave-one-work-out,caesar_bg_1-7,19,7.59-7.76,Caesar,Caesar,0.8523,0.8523
+form,2000,100,leave-one-work-out,sallust_catilina,0,1-15,Sallust,Sallust,0.7422,0.7422
+form,2000,100,leave-one-work-out,sallust_catilina,1,15-30,Sallust,Sallust,0.7115,0.7115
+form,2000,100,leave-one-work-out,sallust_catilina,2,30-45,Sallust,Sallust,0.712,0.712
+form,2000,100,leave-one-work-out,sallust_catilina,3,45-52,Sallust,Sallust,0.8355,0.8355
+form,2000,100,leave-one-work-out,sallust_catilina,4,52-61,Sallust,Sallust,0.7334,0.7334
+form,2000,100,leave-one-work-out,sallust_iugurtha,0,1-13,Sallust,Sallust,0.6264,0.6264
+form,2000,100,leave-one-work-out,sallust_iugurtha,1,13-21,Sallust,Sallust,0.7211,0.7211
+form,2000,100,leave-one-work-out,sallust_iugurtha,2,21-31,Sallust,Sallust,0.6722,0.6722
+form,2000,100,leave-one-work-out,sallust_iugurtha,3,31-44,Sallust,Sallust,0.7111,0.7111
+form,2000,100,leave-one-work-out,sallust_iugurtha,4,44-56,Sallust,Sallust,1.0081,1.0081
+form,2000,100,leave-one-work-out,sallust_iugurtha,5,56-68,Sallust,Sallust,0.7986,0.7986
+form,2000,100,leave-one-work-out,sallust_iugurtha,6,68-83,Sallust,Sallust,0.7707,0.7707
+form,2000,100,leave-one-work-out,sallust_iugurtha,7,83-90,Sallust,Sallust,0.8055,0.8055
+form,2000,100,leave-one-work-out,sallust_iugurtha,8,90-101,Sallust,Sallust,0.8372,0.8372
+form,2000,100,leave-one-work-out,sallust_iugurtha,9,101-114,Sallust,Sallust,0.8489,0.8489
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,0,1.1-1.16,Caesar,Caesar,0.8768,0.8768
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,1,1.16-1.31,Caesar,Caesar,0.7476,0.7476
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,2,1.31-1.43,Caesar,Caesar,0.8935,0.8935
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,3,1.43-2.5,Caesar,Caesar,0.8709,0.8709
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,4,2.5-2.23,Caesar,Caesar,0.7745,0.7745
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,5,2.23-3.6,Caesar,Caesar,0.6949,0.6949
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,6,3.6-3.22,Caesar,Caesar,0.7254,0.7254
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,7,3.22-4.12,Caesar,Caesar,0.7003,0.7003
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,8,4.12-4.27,Caesar,Caesar,0.7723,0.7723
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,9,4.27-5.8,Caesar,Caesar,0.7092,0.7092
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,10,5.8-5.26,Caesar,Caesar,0.7058,0.7058
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,11,5.26-5.43,Caesar,Caesar,0.7666,0.7666
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,12,5.43-6.1,Caesar,Caesar,0.7477,0.7477
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,13,6.1-6.17,Caesar,Caesar,0.7743,0.7743
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,14,6.17-6.35,Caesar,Caesar,0.7212,0.7212
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,15,6.35-7.9,Caesar,Caesar,0.7402,0.7402
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,16,7.9-7.25,Caesar,Caesar,0.7078,0.7078
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,17,7.25-7.41,Caesar,Caesar,0.6873,0.6873
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,18,7.41-7.59,Caesar,Caesar,0.6593,0.6593
+form,2000,200,leave-one-chunk-out,caesar_bg_1-7,19,7.59-7.76,Caesar,Caesar,0.7755,0.7755
+form,2000,200,leave-one-chunk-out,caesar_bc,0,1.1-1.18,Caesar,Caesar,0.7784,0.7784
+form,2000,200,leave-one-chunk-out,caesar_bc,1,1.18-1.34,Caesar,Caesar,0.7342,0.7342
+form,2000,200,leave-one-chunk-out,caesar_bc,2,1.34-1.52,Caesar,Caesar,0.7322,0.7322
+form,2000,200,leave-one-chunk-out,caesar_bc,3,1.52-1.72,Caesar,Caesar,0.7691,0.7691
+form,2000,200,leave-one-chunk-out,caesar_bc,4,1.72-1.87,Caesar,Caesar,0.7394,0.7394
+form,2000,200,leave-one-chunk-out,caesar_bc,5,1.87-2.16,Caesar,Caesar,0.7906,0.7906
+form,2000,200,leave-one-chunk-out,caesar_bc,6,2.16-2.31,Caesar,Caesar,0.7804,0.7804
+form,2000,200,leave-one-chunk-out,caesar_bc,7,2.31-2.44,Caesar,Caesar,0.7219,0.7219
+form,2000,200,leave-one-chunk-out,caesar_bc,8,2.44-3.17,Caesar,Caesar,0.7279,0.7279
+form,2000,200,leave-one-chunk-out,caesar_bc,9,3.17-3.34,Caesar,Caesar,0.6699,0.6699
+form,2000,200,leave-one-chunk-out,caesar_bc,10,3.34-3.49,Caesar,Caesar,0.6706,0.6706
+form,2000,200,leave-one-chunk-out,caesar_bc,11,3.50-3.68,Caesar,Caesar,0.7021,0.7021
+form,2000,200,leave-one-chunk-out,caesar_bc,12,3.68-3.84,Caesar,Caesar,0.7537,0.7537
+form,2000,200,leave-one-chunk-out,caesar_bc,13,3.84-3.101,Caesar,Caesar,0.6792,0.6792
+form,2000,200,leave-one-chunk-out,hirtius_bg_8,0,8.0-8.16,Hirtius,Hirtius,0.7878,0.7878
+form,2000,200,leave-one-chunk-out,hirtius_bg_8,1,8.16-8.36,Hirtius,Hirtius,0.7579,0.7579
+form,2000,200,leave-one-chunk-out,hirtius_bg_8,2,8.36-8.55,Hirtius,Hirtius,0.7737,0.7737
+form,2000,200,leave-one-chunk-out,sallust_catilina,0,1-15,Sallust,Sallust,0.6895,0.6895
+form,2000,200,leave-one-chunk-out,sallust_catilina,1,15-30,Sallust,Sallust,0.6839,0.6839
+form,2000,200,leave-one-chunk-out,sallust_catilina,2,30-45,Sallust,Sallust,0.6686,0.6686
+form,2000,200,leave-one-chunk-out,sallust_catilina,3,45-52,Sallust,Sallust,0.6658,0.6658
+form,2000,200,leave-one-chunk-out,sallust_catilina,4,52-61,Sallust,Sallust,0.6665,0.6665
+form,2000,200,leave-one-chunk-out,sallust_iugurtha,0,1-13,Sallust,Sallust,0.6293,0.6293
+form,2000,200,leave-one-chunk-out,sallust_iugurtha,1,13-21,Sallust,Sallust,0.56,0.56
+form,2000,200,leave-one-chunk-out,sallust_iugurtha,2,21-31,Sallust,Sallust,0.6227,0.6227
+form,2000,200,leave-one-chunk-out,sallust_iugurtha,3,31-44,Sallust,Sallust,0.561,0.561
+form,2000,200,leave-one-chunk-out,sallust_iugurtha,4,44-56,Sallust,Sallust,0.7368,0.7368
+form,2000,200,leave-one-chunk-out,sallust_iugurtha,5,56-68,Sallust,Sallust,0.6194,0.6194
+form,2000,200,leave-one-chunk-out,sallust_iugurtha,6,68-83,Sallust,Sallust,0.6503,0.6503
+form,2000,200,leave-one-chunk-out,sallust_iugurtha,7,83-90,Sallust,Sallust,0.6389,0.6389
+form,2000,200,leave-one-chunk-out,sallust_iugurtha,8,90-101,Sallust,Sallust,0.6852,0.6852
+form,2000,200,leave-one-chunk-out,sallust_iugurtha,9,101-114,Sallust,Sallust,0.6892,0.6892
+form,2000,200,leave-one-chunk-out,nepos_vitae,0,Miltiades 1-Themistocles 6,Nepos,Nepos,0.6554,0.6554
+form,2000,200,leave-one-chunk-out,nepos_vitae,1,Themistocles 6-Cimon 1,Nepos,Nepos,0.6419,0.6419
+form,2000,200,leave-one-chunk-out,nepos_vitae,2,Cimon 1-Alcibiades 7,Nepos,Nepos,0.5755,0.5755
+form,2000,200,leave-one-chunk-out,nepos_vitae,3,Alcibiades 7-Conon 5,Nepos,Nepos,0.6056,0.6056
+form,2000,200,leave-one-chunk-out,nepos_vitae,4,Conon 5-Chabrias 2,Nepos,Nepos,0.5821,0.5821
+form,2000,200,leave-one-chunk-out,nepos_vitae,5,Chabrias 2-Datames 8,Nepos,Nepos,0.638,0.638
+form,2000,200,leave-one-chunk-out,nepos_vitae,6,Datames 8-Epaminondas 10,Nepos,Nepos,0.5748,0.5748
+form,2000,200,leave-one-chunk-out,nepos_vitae,7,Epaminondas 10-Agesilaus 8,Nepos,Nepos,0.6465,0.6465
+form,2000,200,leave-one-chunk-out,nepos_vitae,8,Agesilaus 8-Eumenes 12,Nepos,Nepos,0.6703,0.6703
+form,2000,200,leave-one-chunk-out,nepos_vitae,9,Eumenes 12-Hamilcar 1,Nepos,Nepos,0.6038,0.6038
+form,2000,200,leave-one-chunk-out,nepos_vitae,10,Hamilcar 1-Hannibal 12,Nepos,Nepos,0.6595,0.6595
+form,2000,200,leave-one-chunk-out,nepos_vitae,11,Hannibal 12-Atticus 10,Nepos,Nepos,0.6449,0.6449
+form,2000,200,leave-one-work-out,caesar_bc,0,1.1-1.18,Caesar,Caesar,0.8156,0.8156
+form,2000,200,leave-one-work-out,caesar_bc,1,1.18-1.34,Caesar,Caesar,0.7403,0.7403
+form,2000,200,leave-one-work-out,caesar_bc,2,1.34-1.52,Caesar,Caesar,0.7289,0.7289
+form,2000,200,leave-one-work-out,caesar_bc,3,1.52-1.72,Caesar,Caesar,0.77,0.77
+form,2000,200,leave-one-work-out,caesar_bc,4,1.72-1.87,Caesar,Caesar,0.7716,0.7716
+form,2000,200,leave-one-work-out,caesar_bc,5,1.87-2.16,Caesar,Caesar,0.7921,0.7921
+form,2000,200,leave-one-work-out,caesar_bc,6,2.16-2.31,Caesar,Caesar,0.7757,0.7757
+form,2000,200,leave-one-work-out,caesar_bc,7,2.31-2.44,Caesar,Caesar,0.7726,0.7726
+form,2000,200,leave-one-work-out,caesar_bc,8,2.44-3.17,Caesar,Caesar,0.744,0.744
+form,2000,200,leave-one-work-out,caesar_bc,9,3.17-3.34,Caesar,Caesar,0.6911,0.6911
+form,2000,200,leave-one-work-out,caesar_bc,10,3.34-3.49,Caesar,Caesar,0.7071,0.7071
+form,2000,200,leave-one-work-out,caesar_bc,11,3.50-3.68,Caesar,Caesar,0.7089,0.7089
+form,2000,200,leave-one-work-out,caesar_bc,12,3.68-3.84,Caesar,Caesar,0.7579,0.7579
+form,2000,200,leave-one-work-out,caesar_bc,13,3.84-3.101,Caesar,Caesar,0.7182,0.7182
+form,2000,200,leave-one-work-out,caesar_bg_1-7,0,1.1-1.16,Caesar,Caesar,0.9016,0.9016
+form,2000,200,leave-one-work-out,caesar_bg_1-7,1,1.16-1.31,Caesar,Caesar,0.8261,0.8261
+form,2000,200,leave-one-work-out,caesar_bg_1-7,2,1.31-1.43,Caesar,Caesar,0.9267,0.9267
+form,2000,200,leave-one-work-out,caesar_bg_1-7,3,1.43-2.5,Caesar,Caesar,0.9669,0.9669
+form,2000,200,leave-one-work-out,caesar_bg_1-7,4,2.5-2.23,Caesar,Caesar,0.7939,0.7939
+form,2000,200,leave-one-work-out,caesar_bg_1-7,5,2.23-3.6,Caesar,Caesar,0.7271,0.7271
+form,2000,200,leave-one-work-out,caesar_bg_1-7,6,3.6-3.22,Caesar,Caesar,0.7545,0.7545
+form,2000,200,leave-one-work-out,caesar_bg_1-7,7,3.22-4.12,Caesar,Caesar,0.7599,0.7599
+form,2000,200,leave-one-work-out,caesar_bg_1-7,8,4.12-4.27,Caesar,Caesar,0.8061,0.8061
+form,2000,200,leave-one-work-out,caesar_bg_1-7,9,4.27-5.8,Caesar,Caesar,0.7152,0.7152
+form,2000,200,leave-one-work-out,caesar_bg_1-7,10,5.8-5.26,Caesar,Caesar,0.7028,0.7028
+form,2000,200,leave-one-work-out,caesar_bg_1-7,11,5.26-5.43,Caesar,Caesar,0.8535,0.8535
+form,2000,200,leave-one-work-out,caesar_bg_1-7,12,5.43-6.1,Caesar,Caesar,0.7374,0.7374
+form,2000,200,leave-one-work-out,caesar_bg_1-7,13,6.1-6.17,Caesar,Caesar,0.7762,0.7762
+form,2000,200,leave-one-work-out,caesar_bg_1-7,14,6.17-6.35,Caesar,Caesar,0.7234,0.7234
+form,2000,200,leave-one-work-out,caesar_bg_1-7,15,6.35-7.9,Caesar,Caesar,0.7133,0.7133
+form,2000,200,leave-one-work-out,caesar_bg_1-7,16,7.9-7.25,Caesar,Caesar,0.6997,0.6997
+form,2000,200,leave-one-work-out,caesar_bg_1-7,17,7.25-7.41,Caesar,Caesar,0.7008,0.7008
+form,2000,200,leave-one-work-out,caesar_bg_1-7,18,7.41-7.59,Caesar,Caesar,0.6784,0.6784
+form,2000,200,leave-one-work-out,caesar_bg_1-7,19,7.59-7.76,Caesar,Caesar,0.8121,0.8121
+form,2000,200,leave-one-work-out,sallust_catilina,0,1-15,Sallust,Sallust,0.7108,0.7108
+form,2000,200,leave-one-work-out,sallust_catilina,1,15-30,Sallust,Sallust,0.6944,0.6944
+form,2000,200,leave-one-work-out,sallust_catilina,2,30-45,Sallust,Sallust,0.7008,0.7008
+form,2000,200,leave-one-work-out,sallust_catilina,3,45-52,Sallust,Sallust,0.705,0.705
+form,2000,200,leave-one-work-out,sallust_catilina,4,52-61,Sallust,Sallust,0.6976,0.6976
+form,2000,200,leave-one-work-out,sallust_iugurtha,0,1-13,Sallust,Sallust,0.6459,0.6459
+form,2000,200,leave-one-work-out,sallust_iugurtha,1,13-21,Sallust,Sallust,0.6043,0.6043
+form,2000,200,leave-one-work-out,sallust_iugurtha,2,21-31,Sallust,Sallust,0.6317,0.6317
+form,2000,200,leave-one-work-out,sallust_iugurtha,3,31-44,Sallust,Sallust,0.6088,0.6088
+form,2000,200,leave-one-work-out,sallust_iugurtha,4,44-56,Sallust,Sallust,0.8257,0.8257
+form,2000,200,leave-one-work-out,sallust_iugurtha,5,56-68,Sallust,Sallust,0.7375,0.7375
+form,2000,200,leave-one-work-out,sallust_iugurtha,6,68-83,Sallust,Sallust,0.7278,0.7278
+form,2000,200,leave-one-work-out,sallust_iugurtha,7,83-90,Sallust,Sallust,0.6931,0.6931
+form,2000,200,leave-one-work-out,sallust_iugurtha,8,90-101,Sallust,Sallust,0.8225,0.8225
+form,2000,200,leave-one-work-out,sallust_iugurtha,9,101-114,Sallust,Sallust,0.7935,0.7935
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,0,1.1-1.16,Caesar,Caesar,0.8364,0.8364
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,1,1.16-1.31,Caesar,Caesar,0.7163,0.7163
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,2,1.31-1.43,Caesar,Caesar,0.819,0.819
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,3,1.43-2.5,Caesar,Caesar,0.8237,0.8237
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,4,2.5-2.23,Caesar,Caesar,0.7589,0.7589
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,5,2.23-3.6,Caesar,Caesar,0.7235,0.7235
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,6,3.6-3.22,Caesar,Caesar,0.6974,0.6974
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,7,3.22-4.12,Caesar,Caesar,0.6943,0.6943
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,8,4.12-4.27,Caesar,Caesar,0.74,0.74
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,9,4.27-5.8,Caesar,Caesar,0.6934,0.6934
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,10,5.8-5.26,Caesar,Caesar,0.7207,0.7207
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,11,5.26-5.43,Caesar,Caesar,0.783,0.783
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,12,5.43-6.1,Caesar,Caesar,0.7453,0.7453
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,13,6.1-6.17,Caesar,Caesar,0.7235,0.7235
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,14,6.17-6.35,Caesar,Caesar,0.705,0.705
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,15,6.35-7.9,Caesar,Caesar,0.7038,0.7038
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,16,7.9-7.25,Caesar,Caesar,0.6775,0.6775
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,17,7.25-7.41,Caesar,Caesar,0.6602,0.6602
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,18,7.41-7.59,Caesar,Caesar,0.6444,0.6444
+form,2000,300,leave-one-chunk-out,caesar_bg_1-7,19,7.59-7.76,Caesar,Caesar,0.7197,0.7197
+form,2000,300,leave-one-chunk-out,caesar_bc,0,1.1-1.18,Caesar,Caesar,0.8067,0.8067
+form,2000,300,leave-one-chunk-out,caesar_bc,1,1.18-1.34,Caesar,Caesar,0.6777,0.6777
+form,2000,300,leave-one-chunk-out,caesar_bc,2,1.34-1.52,Caesar,Caesar,0.7597,0.7597
+form,2000,300,leave-one-chunk-out,caesar_bc,3,1.52-1.72,Caesar,Caesar,0.742,0.742
+form,2000,300,leave-one-chunk-out,caesar_bc,4,1.72-1.87,Caesar,Caesar,0.7222,0.7222
+form,2000,300,leave-one-chunk-out,caesar_bc,5,1.87-2.16,Caesar,Caesar,0.7362,0.7362
+form,2000,300,leave-one-chunk-out,caesar_bc,6,2.16-2.31,Caesar,Caesar,0.7263,0.7263
+form,2000,300,leave-one-chunk-out,caesar_bc,7,2.31-2.44,Caesar,Caesar,0.7485,0.7485
+form,2000,300,leave-one-chunk-out,caesar_bc,8,2.44-3.17,Caesar,Caesar,0.7324,0.7324
+form,2000,300,leave-one-chunk-out,caesar_bc,9,3.17-3.34,Caesar,Caesar,0.6834,0.6834
+form,2000,300,leave-one-chunk-out,caesar_bc,10,3.34-3.49,Caesar,Caesar,0.7017,0.7017
+form,2000,300,leave-one-chunk-out,caesar_bc,11,3.50-3.68,Caesar,Caesar,0.6646,0.6646
+form,2000,300,leave-one-chunk-out,caesar_bc,12,3.68-3.84,Caesar,Caesar,0.6949,0.6949
+form,2000,300,leave-one-chunk-out,caesar_bc,13,3.84-3.101,Caesar,Caesar,0.6875,0.6875
+form,2000,300,leave-one-chunk-out,hirtius_bg_8,0,8.0-8.16,Hirtius,Hirtius,0.751,0.751
+form,2000,300,leave-one-chunk-out,hirtius_bg_8,1,8.16-8.36,Hirtius,Hirtius,0.7538,0.7538
+form,2000,300,leave-one-chunk-out,hirtius_bg_8,2,8.36-8.55,Hirtius,Hirtius,0.8046,0.8046
+form,2000,300,leave-one-chunk-out,sallust_catilina,0,1-15,Sallust,Sallust,0.7482,0.7482
+form,2000,300,leave-one-chunk-out,sallust_catilina,1,15-30,Sallust,Sallust,0.6894,0.6894
+form,2000,300,leave-one-chunk-out,sallust_catilina,2,30-45,Sallust,Sallust,0.6618,0.6618
+form,2000,300,leave-one-chunk-out,sallust_catilina,3,45-52,Sallust,Sallust,0.6665,0.6665
+form,2000,300,leave-one-chunk-out,sallust_catilina,4,52-61,Sallust,Sallust,0.6784,0.6784
+form,2000,300,leave-one-chunk-out,sallust_iugurtha,0,1-13,Sallust,Sallust,0.6336,0.6336
+form,2000,300,leave-one-chunk-out,sallust_iugurtha,1,13-21,Sallust,Sallust,0.642,0.642
+form,2000,300,leave-one-chunk-out,sallust_iugurtha,2,21-31,Sallust,Sallust,0.626,0.626
+form,2000,300,leave-one-chunk-out,sallust_iugurtha,3,31-44,Sallust,Sallust,0.6035,0.6035
+form,2000,300,leave-one-chunk-out,sallust_iugurtha,4,44-56,Sallust,Sallust,0.7435,0.7435
+form,2000,300,leave-one-chunk-out,sallust_iugurtha,5,56-68,Sallust,Sallust,0.6871,0.6871
+form,2000,300,leave-one-chunk-out,sallust_iugurtha,6,68-83,Sallust,Sallust,0.6522,0.6522
+form,2000,300,leave-one-chunk-out,sallust_iugurtha,7,83-90,Sallust,Sallust,0.6661,0.6661
+form,2000,300,leave-one-chunk-out,sallust_iugurtha,8,90-101,Sallust,Sallust,0.6887,0.6887
+form,2000,300,leave-one-chunk-out,sallust_iugurtha,9,101-114,Sallust,Sallust,0.7117,0.7117
+form,2000,300,leave-one-chunk-out,nepos_vitae,0,Miltiades 1-Themistocles 6,Nepos,Nepos,0.6731,0.6731
+form,2000,300,leave-one-chunk-out,nepos_vitae,1,Themistocles 6-Cimon 1,Nepos,Nepos,0.6537,0.6537
+form,2000,300,leave-one-chunk-out,nepos_vitae,2,Cimon 1-Alcibiades 7,Nepos,Nepos,0.5436,0.5436
+form,2000,300,leave-one-chunk-out,nepos_vitae,3,Alcibiades 7-Conon 5,Nepos,Nepos,0.6133,0.6133
+form,2000,300,leave-one-chunk-out,nepos_vitae,4,Conon 5-Chabrias 2,Nepos,Nepos,0.5928,0.5928
+form,2000,300,leave-one-chunk-out,nepos_vitae,5,Chabrias 2-Datames 8,Nepos,Nepos,0.6317,0.6317
+form,2000,300,leave-one-chunk-out,nepos_vitae,6,Datames 8-Epaminondas 10,Nepos,Nepos,0.6167,0.6167
+form,2000,300,leave-one-chunk-out,nepos_vitae,7,Epaminondas 10-Agesilaus 8,Nepos,Nepos,0.6239,0.6239
+form,2000,300,leave-one-chunk-out,nepos_vitae,8,Agesilaus 8-Eumenes 12,Nepos,Nepos,0.6741,0.6741
+form,2000,300,leave-one-chunk-out,nepos_vitae,9,Eumenes 12-Hamilcar 1,Nepos,Nepos,0.5968,0.5968
+form,2000,300,leave-one-chunk-out,nepos_vitae,10,Hamilcar 1-Hannibal 12,Nepos,Nepos,0.6964,0.6964
+form,2000,300,leave-one-chunk-out,nepos_vitae,11,Hannibal 12-Atticus 10,Nepos,Nepos,0.6424,0.6424
+form,2000,300,leave-one-work-out,caesar_bc,0,1.1-1.18,Caesar,Caesar,0.8564,0.8564
+form,2000,300,leave-one-work-out,caesar_bc,1,1.18-1.34,Caesar,Caesar,0.7162,0.7162
+form,2000,300,leave-one-work-out,caesar_bc,2,1.34-1.52,Caesar,Caesar,0.7578,0.7578
+form,2000,300,leave-one-work-out,caesar_bc,3,1.52-1.72,Caesar,Caesar,0.7599,0.7599
+form,2000,300,leave-one-work-out,caesar_bc,4,1.72-1.87,Caesar,Caesar,0.7386,0.7386
+form,2000,300,leave-one-work-out,caesar_bc,5,1.87-2.16,Caesar,Caesar,0.7491,0.7491
+form,2000,300,leave-one-work-out,caesar_bc,6,2.16-2.31,Caesar,Caesar,0.7466,0.7466
+form,2000,300,leave-one-work-out,caesar_bc,7,2.31-2.44,Caesar,Caesar,0.7706,0.7706
+form,2000,300,leave-one-work-out,caesar_bc,8,2.44-3.17,Caesar,Caesar,0.7431,0.7431
+form,2000,300,leave-one-work-out,caesar_bc,9,3.17-3.34,Caesar,Caesar,0.6925,0.6925
+form,2000,300,leave-one-work-out,caesar_bc,10,3.34-3.49,Caesar,Caesar,0.7513,0.7513
+form,2000,300,leave-one-work-out,caesar_bc,11,3.50-3.68,Caesar,Caesar,0.7038,0.7038
+form,2000,300,leave-one-work-out,caesar_bc,12,3.68-3.84,Caesar,Caesar,0.7346,0.7346
+form,2000,300,leave-one-work-out,caesar_bc,13,3.84-3.101,Caesar,Caesar,0.7118,0.7118
+form,2000,300,leave-one-work-out,caesar_bg_1-7,0,1.1-1.16,Caesar,Caesar,0.8479,0.8479
+form,2000,300,leave-one-work-out,caesar_bg_1-7,1,1.16-1.31,Caesar,Caesar,0.7707,0.7707
+form,2000,300,leave-one-work-out,caesar_bg_1-7,2,1.31-1.43,Caesar,Caesar,0.8522,0.8522
+form,2000,300,leave-one-work-out,caesar_bg_1-7,3,1.43-2.5,Caesar,Caesar,0.9007,0.9007
+form,2000,300,leave-one-work-out,caesar_bg_1-7,4,2.5-2.23,Caesar,Caesar,0.784,0.784
+form,2000,300,leave-one-work-out,caesar_bg_1-7,5,2.23-3.6,Caesar,Caesar,0.7596,0.7596
+form,2000,300,leave-one-work-out,caesar_bg_1-7,6,3.6-3.22,Caesar,Caesar,0.7364,0.7364
+form,2000,300,leave-one-work-out,caesar_bg_1-7,7,3.22-4.12,Caesar,Caesar,0.7442,0.7442
+form,2000,300,leave-one-work-out,caesar_bg_1-7,8,4.12-4.27,Caesar,Caesar,0.7852,0.7852
+form,2000,300,leave-one-work-out,caesar_bg_1-7,9,4.27-5.8,Caesar,Caesar,0.72,0.72
+form,2000,300,leave-one-work-out,caesar_bg_1-7,10,5.8-5.26,Caesar,Caesar,0.6943,0.6943
+form,2000,300,leave-one-work-out,caesar_bg_1-7,11,5.26-5.43,Caesar,Caesar,0.7998,0.7998
+form,2000,300,leave-one-work-out,caesar_bg_1-7,12,5.43-6.1,Caesar,Caesar,0.758,0.758
+form,2000,300,leave-one-work-out,caesar_bg_1-7,13,6.1-6.17,Caesar,Caesar,0.7537,0.7537
+form,2000,300,leave-one-work-out,caesar_bg_1-7,14,6.17-6.35,Caesar,Caesar,0.6999,0.6999
+form,2000,300,leave-one-work-out,caesar_bg_1-7,15,6.35-7.9,Caesar,Caesar,0.7192,0.7192
+form,2000,300,leave-one-work-out,caesar_bg_1-7,16,7.9-7.25,Caesar,Caesar,0.6611,0.6611
+form,2000,300,leave-one-work-out,caesar_bg_1-7,17,7.25-7.41,Caesar,Caesar,0.682,0.682
+form,2000,300,leave-one-work-out,caesar_bg_1-7,18,7.41-7.59,Caesar,Caesar,0.6608,0.6608
+form,2000,300,leave-one-work-out,caesar_bg_1-7,19,7.59-7.76,Caesar,Caesar,0.7566,0.7566
+form,2000,300,leave-one-work-out,sallust_catilina,0,1-15,Sallust,Sallust,0.7945,0.7945
+form,2000,300,leave-one-work-out,sallust_catilina,1,15-30,Sallust,Sallust,0.719,0.719
+form,2000,300,leave-one-work-out,sallust_catilina,2,30-45,Sallust,Sallust,0.7276,0.7276
+form,2000,300,leave-one-work-out,sallust_catilina,3,45-52,Sallust,Sallust,0.7294,0.7294
+form,2000,300,leave-one-work-out,sallust_catilina,4,52-61,Sallust,Sallust,0.7155,0.7155
+form,2000,300,leave-one-work-out,sallust_iugurtha,0,1-13,Sallust,Sallust,0.6584,0.6584
+form,2000,300,leave-one-work-out,sallust_iugurtha,1,13-21,Sallust,Sallust,0.6545,0.6545
+form,2000,300,leave-one-work-out,sallust_iugurtha,2,21-31,Sallust,Sallust,0.6407,0.6407
+form,2000,300,leave-one-work-out,sallust_iugurtha,3,31-44,Sallust,Sallust,0.655,0.655
+form,2000,300,leave-one-work-out,sallust_iugurtha,4,44-56,Sallust,Sallust,0.8256,0.8256
+form,2000,300,leave-one-work-out,sallust_iugurtha,5,56-68,Sallust,Sallust,0.7904,0.7904
+form,2000,300,leave-one-work-out,sallust_iugurtha,6,68-83,Sallust,Sallust,0.7237,0.7237
+form,2000,300,leave-one-work-out,sallust_iugurtha,7,83-90,Sallust,Sallust,0.6559,0.6559
+form,2000,300,leave-one-work-out,sallust_iugurtha,8,90-101,Sallust,Sallust,0.8092,0.8092
+form,2000,300,leave-one-work-out,sallust_iugurtha,9,101-114,Sallust,Sallust,0.8027,0.8027
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,0,1.1-1.16,Caesar,Caesar,0.8347,0.8347
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,1,1.16-1.31,Caesar,Caesar,0.7289,0.7289
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,2,1.31-1.43,Caesar,Caesar,0.7995,0.7995
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,3,1.43-2.5,Caesar,Caesar,0.8061,0.8061
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,4,2.5-2.23,Caesar,Caesar,0.747,0.747
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,5,2.23-3.6,Caesar,Caesar,0.7298,0.7298
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,6,3.6-3.22,Caesar,Caesar,0.6899,0.6899
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,7,3.22-4.12,Caesar,Caesar,0.6765,0.6765
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,8,4.12-4.27,Caesar,Caesar,0.7335,0.7335
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,9,4.27-5.8,Caesar,Caesar,0.6802,0.6802
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,10,5.8-5.26,Caesar,Caesar,0.6971,0.6971
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,11,5.26-5.43,Caesar,Caesar,0.7666,0.7666
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,12,5.43-6.1,Caesar,Caesar,0.7414,0.7414
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,13,6.1-6.17,Caesar,Caesar,0.7135,0.7135
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,14,6.17-6.35,Caesar,Caesar,0.7076,0.7076
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,15,6.35-7.9,Caesar,Caesar,0.6895,0.6895
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,16,7.9-7.25,Caesar,Caesar,0.7045,0.7045
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,17,7.25-7.41,Caesar,Caesar,0.6776,0.6776
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,18,7.41-7.59,Caesar,Caesar,0.6723,0.6723
+form,2000,500,leave-one-chunk-out,caesar_bg_1-7,19,7.59-7.76,Caesar,Caesar,0.75,0.75
+form,2000,500,leave-one-chunk-out,caesar_bc,0,1.1-1.18,Caesar,Caesar,0.831,0.831
+form,2000,500,leave-one-chunk-out,caesar_bc,1,1.18-1.34,Caesar,Caesar,0.6919,0.6919
+form,2000,500,leave-one-chunk-out,caesar_bc,2,1.34-1.52,Caesar,Caesar,0.7438,0.7438
+form,2000,500,leave-one-chunk-out,caesar_bc,3,1.52-1.72,Caesar,Caesar,0.7593,0.7593
+form,2000,500,leave-one-chunk-out,caesar_bc,4,1.72-1.87,Caesar,Caesar,0.7446,0.7446
+form,2000,500,leave-one-chunk-out,caesar_bc,5,1.87-2.16,Caesar,Caesar,0.7355,0.7355
+form,2000,500,leave-one-chunk-out,caesar_bc,6,2.16-2.31,Caesar,Caesar,0.7218,0.7218
+form,2000,500,leave-one-chunk-out,caesar_bc,7,2.31-2.44,Caesar,Caesar,0.7489,0.7489
+form,2000,500,leave-one-chunk-out,caesar_bc,8,2.44-3.17,Caesar,Caesar,0.7333,0.7333
+form,2000,500,leave-one-chunk-out,caesar_bc,9,3.17-3.34,Caesar,Caesar,0.6758,0.6758
+form,2000,500,leave-one-chunk-out,caesar_bc,10,3.34-3.49,Caesar,Caesar,0.6917,0.6917
+form,2000,500,leave-one-chunk-out,caesar_bc,11,3.50-3.68,Caesar,Caesar,0.6815,0.6815
+form,2000,500,leave-one-chunk-out,caesar_bc,12,3.68-3.84,Caesar,Caesar,0.7356,0.7356
+form,2000,500,leave-one-chunk-out,caesar_bc,13,3.84-3.101,Caesar,Caesar,0.7531,0.7531
+form,2000,500,leave-one-chunk-out,hirtius_bg_8,0,8.0-8.16,Hirtius,Hirtius,0.7336,0.7336
+form,2000,500,leave-one-chunk-out,hirtius_bg_8,1,8.16-8.36,Hirtius,Hirtius,0.7612,0.7612
+form,2000,500,leave-one-chunk-out,hirtius_bg_8,2,8.36-8.55,Hirtius,Hirtius,0.7769,0.7769
+form,2000,500,leave-one-chunk-out,sallust_catilina,0,1-15,Sallust,Sallust,0.7245,0.7245
+form,2000,500,leave-one-chunk-out,sallust_catilina,1,15-30,Sallust,Sallust,0.7072,0.7072
+form,2000,500,leave-one-chunk-out,sallust_catilina,2,30-45,Sallust,Sallust,0.6631,0.6631
+form,2000,500,leave-one-chunk-out,sallust_catilina,3,45-52,Sallust,Sallust,0.6587,0.6587
+form,2000,500,leave-one-chunk-out,sallust_catilina,4,52-61,Sallust,Sallust,0.6619,0.6619
+form,2000,500,leave-one-chunk-out,sallust_iugurtha,0,1-13,Sallust,Sallust,0.6592,0.6592
+form,2000,500,leave-one-chunk-out,sallust_iugurtha,1,13-21,Sallust,Sallust,0.6603,0.6603
+form,2000,500,leave-one-chunk-out,sallust_iugurtha,2,21-31,Sallust,Sallust,0.6441,0.6441
+form,2000,500,leave-one-chunk-out,sallust_iugurtha,3,31-44,Sallust,Sallust,0.6381,0.6381
+form,2000,500,leave-one-chunk-out,sallust_iugurtha,4,44-56,Sallust,Sallust,0.7027,0.7027
+form,2000,500,leave-one-chunk-out,sallust_iugurtha,5,56-68,Sallust,Sallust,0.6631,0.6631
+form,2000,500,leave-one-chunk-out,sallust_iugurtha,6,68-83,Sallust,Sallust,0.6459,0.6459
+form,2000,500,leave-one-chunk-out,sallust_iugurtha,7,83-90,Sallust,Sallust,0.6444,0.6444
+form,2000,500,leave-one-chunk-out,sallust_iugurtha,8,90-101,Sallust,Sallust,0.6775,0.6775
+form,2000,500,leave-one-chunk-out,sallust_iugurtha,9,101-114,Sallust,Sallust,0.724,0.724
+form,2000,500,leave-one-chunk-out,nepos_vitae,0,Miltiades 1-Themistocles 6,Nepos,Nepos,0.6324,0.6324
+form,2000,500,leave-one-chunk-out,nepos_vitae,1,Themistocles 6-Cimon 1,Nepos,Nepos,0.6096,0.6096
+form,2000,500,leave-one-chunk-out,nepos_vitae,2,Cimon 1-Alcibiades 7,Nepos,Nepos,0.5711,0.5711
+form,2000,500,leave-one-chunk-out,nepos_vitae,3,Alcibiades 7-Conon 5,Nepos,Nepos,0.5939,0.5939
+form,2000,500,leave-one-chunk-out,nepos_vitae,4,Conon 5-Chabrias 2,Nepos,Nepos,0.5954,0.5954
+form,2000,500,leave-one-chunk-out,nepos_vitae,5,Chabrias 2-Datames 8,Nepos,Nepos,0.62,0.62
+form,2000,500,leave-one-chunk-out,nepos_vitae,6,Datames 8-Epaminondas 10,Nepos,Nepos,0.587,0.587
+form,2000,500,leave-one-chunk-out,nepos_vitae,7,Epaminondas 10-Agesilaus 8,Nepos,Nepos,0.6093,0.6093
+form,2000,500,leave-one-chunk-out,nepos_vitae,8,Agesilaus 8-Eumenes 12,Nepos,Nepos,0.6296,0.6296
+form,2000,500,leave-one-chunk-out,nepos_vitae,9,Eumenes 12-Hamilcar 1,Nepos,Nepos,0.5757,0.5757
+form,2000,500,leave-one-chunk-out,nepos_vitae,10,Hamilcar 1-Hannibal 12,Nepos,Nepos,0.6549,0.6549
+form,2000,500,leave-one-chunk-out,nepos_vitae,11,Hannibal 12-Atticus 10,Nepos,Nepos,0.6484,0.6484
+form,2000,500,leave-one-work-out,caesar_bc,0,1.1-1.18,Caesar,Caesar,0.8347,0.8347
+form,2000,500,leave-one-work-out,caesar_bc,1,1.18-1.34,Caesar,Caesar,0.705,0.705
+form,2000,500,leave-one-work-out,caesar_bc,2,1.34-1.52,Caesar,Caesar,0.7361,0.7361
+form,2000,500,leave-one-work-out,caesar_bc,3,1.52-1.72,Caesar,Caesar,0.7508,0.7508
+form,2000,500,leave-one-work-out,caesar_bc,4,1.72-1.87,Caesar,Caesar,0.7475,0.7475
+form,2000,500,leave-one-work-out,caesar_bc,5,1.87-2.16,Caesar,Caesar,0.7182,0.7182
+form,2000,500,leave-one-work-out,caesar_bc,6,2.16-2.31,Caesar,Caesar,0.7278,0.7278
+form,2000,500,leave-one-work-out,caesar_bc,7,2.31-2.44,Caesar,Caesar,0.751,0.751
+form,2000,500,leave-one-work-out,caesar_bc,8,2.44-3.17,Caesar,Caesar,0.759,0.759
+form,2000,500,leave-one-work-out,caesar_bc,9,3.17-3.34,Caesar,Caesar,0.6924,0.6924
+form,2000,500,leave-one-work-out,caesar_bc,10,3.34-3.49,Caesar,Caesar,0.7359,0.7359
+form,2000,500,leave-one-work-out,caesar_bc,11,3.50-3.68,Caesar,Caesar,0.6902,0.6902
+form,2000,500,leave-one-work-out,caesar_bc,12,3.68-3.84,Caesar,Caesar,0.7323,0.7323
+form,2000,500,leave-one-work-out,caesar_bc,13,3.84-3.101,Caesar,Caesar,0.7332,0.7332
+form,2000,500,leave-one-work-out,caesar_bg_1-7,0,1.1-1.16,Caesar,Caesar,0.8098,0.8098
+form,2000,500,leave-one-work-out,caesar_bg_1-7,1,1.16-1.31,Caesar,Caesar,0.7395,0.7395
+form,2000,500,leave-one-work-out,caesar_bg_1-7,2,1.31-1.43,Caesar,Caesar,0.7941,0.7941
+form,2000,500,leave-one-work-out,caesar_bg_1-7,3,1.43-2.5,Caesar,Caesar,0.8406,0.8406
+form,2000,500,leave-one-work-out,caesar_bg_1-7,4,2.5-2.23,Caesar,Caesar,0.7506,0.7506
+form,2000,500,leave-one-work-out,caesar_bg_1-7,5,2.23-3.6,Caesar,Caesar,0.7321,0.7321
+form,2000,500,leave-one-work-out,caesar_bg_1-7,6,3.6-3.22,Caesar,Caesar,0.719,0.719
+form,2000,500,leave-one-work-out,caesar_bg_1-7,7,3.22-4.12,Caesar,Caesar,0.7174,0.7174
+form,2000,500,leave-one-work-out,caesar_bg_1-7,8,4.12-4.27,Caesar,Caesar,0.7218,0.7218
+form,2000,500,leave-one-work-out,caesar_bg_1-7,9,4.27-5.8,Caesar,Caesar,0.6896,0.6896
+form,2000,500,leave-one-work-out,caesar_bg_1-7,10,5.8-5.26,Caesar,Caesar,0.7045,0.7045
+form,2000,500,leave-one-work-out,caesar_bg_1-7,11,5.26-5.43,Caesar,Caesar,0.785,0.785
+form,2000,500,leave-one-work-out,caesar_bg_1-7,12,5.43-6.1,Caesar,Caesar,0.7489,0.7489
+form,2000,500,leave-one-work-out,caesar_bg_1-7,13,6.1-6.17,Caesar,Caesar,0.7122,0.7122
+form,2000,500,leave-one-work-out,caesar_bg_1-7,14,6.17-6.35,Caesar,Caesar,0.7118,0.7118
+form,2000,500,leave-one-work-out,caesar_bg_1-7,15,6.35-7.9,Caesar,Caesar,0.6858,0.6858
+form,2000,500,leave-one-work-out,caesar_bg_1-7,16,7.9-7.25,Caesar,Caesar,0.6802,0.6802
+form,2000,500,leave-one-work-out,caesar_bg_1-7,17,7.25-7.41,Caesar,Caesar,0.6928,0.6928
+form,2000,500,leave-one-work-out,caesar_bg_1-7,18,7.41-7.59,Caesar,Caesar,0.6826,0.6826
+form,2000,500,leave-one-work-out,caesar_bg_1-7,19,7.59-7.76,Caesar,Caesar,0.7261,0.7261
+form,2000,500,leave-one-work-out,sallust_catilina,0,1-15,Sallust,Sallust,0.7614,0.7614
+form,2000,500,leave-one-work-out,sallust_catilina,1,15-30,Sallust,Sallust,0.7248,0.7248
+form,2000,500,leave-one-work-out,sallust_catilina,2,30-45,Sallust,Sallust,0.7145,0.7145
+form,2000,500,leave-one-work-out,sallust_catilina,3,45-52,Sallust,Sallust,0.6965,0.6965
+form,2000,500,leave-one-work-out,sallust_catilina,4,52-61,Sallust,Sallust,0.692,0.692
+form,2000,500,leave-one-work-out,sallust_iugurtha,0,1-13,Sallust,Sallust,0.6573,0.6573
+form,2000,500,leave-one-work-out,sallust_iugurtha,1,13-21,Sallust,Sallust,0.6966,0.6966
+form,2000,500,leave-one-work-out,sallust_iugurtha,2,21-31,Sallust,Sallust,0.6575,0.6575
+form,2000,500,leave-one-work-out,sallust_iugurtha,3,31-44,Sallust,Sallust,0.6788,0.6788
+form,2000,500,leave-one-work-out,sallust_iugurtha,4,44-56,Sallust,Sallust,0.786,0.786
+form,2000,500,leave-one-work-out,sallust_iugurtha,5,56-68,Sallust,Sallust,0.7726,0.7726
+form,2000,500,leave-one-work-out,sallust_iugurtha,6,68-83,Sallust,Sallust,0.7193,0.7193
+form,2000,500,leave-one-work-out,sallust_iugurtha,7,83-90,Sallust,Sallust,0.6764,0.6764
+form,2000,500,leave-one-work-out,sallust_iugurtha,8,90-101,Sallust,Sallust,0.7666,0.7666
+form,2000,500,leave-one-work-out,sallust_iugurtha,9,101-114,Sallust,Sallust,0.831,0.831

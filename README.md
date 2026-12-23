@@ -54,3 +54,15 @@ Then lemmatize and tag every word with the trained model (about a minute on a la
 ```bash
 python -m stylometry.tag_corpus --model-dir outputs/latin-bert-multitask
 ```
+
+Finally, run the Burrows' Delta analysis. It validates on texts of known authorship, attributes the disputed
+texts, and repeats both across chunk sizes and word-list sizes (set in the `[analysis]` section of
+`stylometry/corpus.toml`). Lemma features are included when `corpus/tagged/` exists.
+
+```bash
+python -m stylometry.delta
+```
+
+Findings so far (see [`results/README.md`](results/README.md)): the *Bellum Alexandrinum* is closest in style to
+Hirtius, as tradition holds, while the *Bellum Africum* and *Bellum Hispaniense* match none of the candidate
+authors.

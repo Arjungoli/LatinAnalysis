@@ -11,6 +11,15 @@ repository = "https://github.com/PerseusDL/canonical-latinLit"
 commit = "64c1f4f9bd0e152c178c4bb5903b9f7a2beae3c9"  # pinned 2026-12-23 so the corpus can be rebuilt exactly
 license = "CC BY-SA 4.0"
 
+[analysis]
+# Burrows' Delta settings (python -m stylometry.delta). Every combination is run; the defaults are the
+# headline result, chosen before looking at the disputed texts.
+features = ["form", "lemma"]  # "lemma" needs corpus/tagged/ from stylometry.tag_corpus
+chunk_words = [1000, 1500, 2000]
+mfw = [100, 200, 300, 500]  # number of most frequent words used as features
+default_chunk_words = 1500
+default_mfw = 200
+
 [[text]]
 id = "caesar_bg_1-7"
 author = "Caesar"
