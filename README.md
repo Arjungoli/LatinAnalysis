@@ -26,3 +26,25 @@ To use a model stored elsewhere, set `MODEL_DIR=/path/to/latin-bert-multitask` b
 
 The frontend in `web/` is static HTML, CSS, and JavaScript. To host it separately (for example on GitHub Pages),
 set `window.LATIN_API` in `web/index.html` to the address of the running API.
+
+## Authorship study: the Caesarian corpus
+
+Who wrote the continuations of Caesar's war commentaries? Book 8 of the *Gallic War* is by Caesar's officer
+Aulus Hirtius, but the authors of the *Bellum Alexandrinum*, *Bellum Africum*, and *Bellum Hispaniense* are
+unknown; Hirtius is the traditional candidate for the *Alexandrinum*. This study compares their style with
+texts of known authorship.
+
+| Role | Texts |
+|---|---|
+| Known | Caesar, *Gallic War* 1–7 and *Civil War*; Hirtius, *Gallic War* 8 |
+| Disputed | *Bellum Alexandrinum*, *Bellum Africum*, *Bellum Hispaniense* |
+| Control | Sallust, *Catilina* and *Iugurtha*; Nepos, *Vitae* |
+
+Build the corpus (about 173,000 words) from the Perseus Digital Library:
+
+```bash
+python -m stylometry.build_corpus
+```
+
+The texts are listed in `stylometry/corpus.toml`; to study another author, edit that file. See
+[`corpus/README.md`](corpus/README.md) for sources, licence (CC BY-SA 4.0), and limitations.

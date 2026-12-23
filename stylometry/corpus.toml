@@ -1,0 +1,91 @@
+# Corpus for the Caesarian authorship study.
+# To study a different author, edit the [[text]] entries; paths are relative to `data/` in the Perseus repo.
+# Each text is one author's work (or part of it), with a role:
+#   known    - authorship accepted; used to build author profiles
+#   disputed - authorship debated; the texts the study tries to attribute
+#   control  - other authors of the same genre and period, so the method has more than two styles to separate
+
+[source]
+name = "Perseus Digital Library, canonical-latinLit"
+repository = "https://github.com/PerseusDL/canonical-latinLit"
+commit = "64c1f4f9bd0e152c178c4bb5903b9f7a2beae3c9"  # pinned 2026-12-23 so the corpus can be rebuilt exactly
+license = "CC BY-SA 4.0"
+
+[[text]]
+id = "caesar_bg_1-7"
+author = "Caesar"
+role = "known"
+title = "De Bello Gallico, books 1-7"
+files = ["phi0448/phi001/phi0448.phi001.perseus-lat2.xml"]
+books = ["1", "2", "3", "4", "5", "6", "7"]
+
+[[text]]
+id = "caesar_bc"
+author = "Caesar"
+role = "known"
+title = "De Bello Civili"
+files = ["phi0448/phi002/phi0448.phi002.perseus-lat2.xml"]
+
+[[text]]
+id = "hirtius_bg_8"
+author = "Hirtius"
+role = "known"
+title = "De Bello Gallico, book 8"
+files = ["phi0448/phi001/phi0448.phi001.perseus-lat2.xml"]
+books = ["8"]
+
+[[text]]
+id = "bellum_alexandrinum"
+author = "Unknown (traditionally Hirtius)"
+role = "disputed"
+title = "De Bello Alexandrino"
+files = ["phi0428/phi001/phi0428.phi001.perseus-lat1.xml"]
+
+[[text]]
+id = "bellum_africum"
+author = "Unknown"
+role = "disputed"
+title = "De Bello Africo"
+files = ["phi0426/phi001/phi0426.phi001.perseus-lat1.xml"]
+
+[[text]]
+id = "bellum_hispaniense"
+author = "Unknown"
+role = "disputed"
+title = "De Bello Hispaniensi"
+files = ["phi0430/phi001/phi0430.phi001.perseus-lat1.xml"]
+
+[[text]]
+id = "sallust_catilina"
+author = "Sallust"
+role = "control"
+title = "Bellum Catilinae"
+files = ["phi0631/phi001/phi0631.phi001.perseus-lat3.xml"]
+
+[[text]]
+id = "sallust_iugurtha"
+author = "Sallust"
+role = "control"
+title = "Bellum Iugurthinum"
+files = ["phi0631/phi002/phi0631.phi002.perseus-lat3.xml"]
+
+[[text]]
+id = "nepos_vitae"
+author = "Nepos"
+role = "control"
+title = "Vitae (De Viris Illustribus)"
+files = [
+  "phi0588/abo001/phi0588.abo001.perseus-lat2.xml", "phi0588/abo002/phi0588.abo002.perseus-lat2.xml",
+  "phi0588/abo003/phi0588.abo003.perseus-lat2.xml", "phi0588/abo004/phi0588.abo004.perseus-lat2.xml",
+  "phi0588/abo005/phi0588.abo005.perseus-lat2.xml", "phi0588/abo006/phi0588.abo006.perseus-lat2.xml",
+  "phi0588/abo007/phi0588.abo007.perseus-lat2.xml", "phi0588/abo008/phi0588.abo008.perseus-lat2.xml",
+  "phi0588/abo009/phi0588.abo009.perseus-lat2.xml", "phi0588/abo010/phi0588.abo010.perseus-lat2.xml",
+  "phi0588/abo011/phi0588.abo011.perseus-lat2.xml", "phi0588/abo012/phi0588.abo012.perseus-lat2.xml",
+  "phi0588/abo013/phi0588.abo013.perseus-lat2.xml", "phi0588/abo014/phi0588.abo014.perseus-lat2.xml",
+  "phi0588/abo015/phi0588.abo015.perseus-lat2.xml", "phi0588/abo016/phi0588.abo016.perseus-lat2.xml",
+  "phi0588/abo017/phi0588.abo017.perseus-lat2.xml", "phi0588/abo018/phi0588.abo018.perseus-lat2.xml",
+  "phi0588/abo019/phi0588.abo019.perseus-lat2.xml", "phi0588/abo020/phi0588.abo020.perseus-lat2.xml",
+  "phi0588/abo021/phi0588.abo021.perseus-lat2.xml", "phi0588/abo022/phi0588.abo022.perseus-lat2.xml",
+  "phi0588/abo023/phi0588.abo023.perseus-lat2.xml", "phi0588/abo024/phi0588.abo024.perseus-lat2.xml",
+  "phi0588/abo025/phi0588.abo025.perseus-lat2.xml",
+]

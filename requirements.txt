@@ -6,3 +6,4 @@ numpy
 requests
 fastapi
 uvicorn
+tomli; python_version < "3.11"
