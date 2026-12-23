@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below, and cite the data sources listed in DATA_SOURCES.md."
+title: "LatinAnalysis: Latin lemmatization and an authorship study of the Caesarian corpus"
+authors:
+  - family-names: Goli
+    given-names: Arjun
+repository-code: "https://github.com/Arjungoli/LatinAnalysis"
+license: MIT
+date-released: 2026-12-23
+keywords:
+  - Latin
+  - stylometry
+  - authorship attribution
+  - Burrows' Delta
+  - lemmatization
+  - digital humanities

@@ -5,6 +5,19 @@ Context-aware lemmatization and parsing is the process of teaching a computer to
 Lemmatization: Finding the dictionary headword (the lemma) of an inflected word. For example, mapping fecerant back to faciō.
 Morphological & Syntactic Parsing: Identifying the exact grammatical role of that word (tense, mood, voice, case, number, gender) and how it connects to the rest of the sentence.
 
+## Training the tagger
+
+`train.py` fine-tunes [Latin BERT](https://huggingface.co/latincy/latin-bert) to predict each word's lemma,
+part of speech, and morphology in context, and to match it to a dictionary definition. It trains on the
+Wiktionary word lists in this repository and three Universal Dependencies treebanks (downloaded automatically),
+and reports accuracy on held-out data. A GPU is strongly recommended (for example, a free Kaggle GPU notebook).
+
+```bash
+pip install -r requirements.txt
+python train.py   # writes outputs/latin-bert-multitask/
+python predict.py "Gallia est omnis divisa in partes tres"
+```
+
 ## Latin Reader (web app)
 
 Paste a Latin passage, then hover over or select any word to see its headword, grammar, definition, and the
@@ -68,4 +81,12 @@ python -m stylometry.delta
 
 Findings so far (see [`results/README.md`](results/README.md)): the *Bellum Alexandrinum* is closest in style to
 Hirtius, as tradition holds, while the *Bellum Africum* and *Bellum Hispaniense* match none of the candidate
-authors.
+authors. [`LIMITATIONS.md`](LIMITATIONS.md) describes what the study cannot show and the next steps.
+
+## Licence, data, and citation
+
+The code is released under the [MIT License](LICENSE). The Latin texts in `corpus/` come from the Perseus
+Digital Library (CC BY-SA 4.0) and the word lists from Wiktionary (CC BY-SA 3.0); the treebanks used to train
+the tagger allow non-commercial use only. [`DATA_SOURCES.md`](DATA_SOURCES.md) lists every source with its
+licence and citation. To cite this project, use [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository"
+button).

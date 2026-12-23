@@ -36,6 +36,8 @@ unidentified officers; Delta names the nearest candidate even when the true auth
 
 ## Limitations
 
+The main ones are below; [`LIMITATIONS.md`](../LIMITATIONS.md) has the full list and next steps.
+
 - Hirtius's profile rests on one book of about 6,500 words (3–6 chunks), so his results carry the most
   uncertainty, and the balanced test limits every profile to that size.
 - The balanced-profile test was added after the first run showed all texts nearest to Caesar; it is a correction
