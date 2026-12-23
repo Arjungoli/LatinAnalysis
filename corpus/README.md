@@ -7,6 +7,11 @@ editor, word count, source files, and file checksums.
 
 Rebuild it with `python -m stylometry.build_corpus`; the texts and their roles are set in `stylometry/corpus.toml`.
 
+`tagged/` holds the same texts lemmatized and tagged by the Latin BERT tagger in this repo
+(`python -m stylometry.tag_corpus`): one row per token with its lemma, part of speech, morphology, and the
+model's confidence in the lemma and part of speech. `tagged/summary.csv` gives per-text word, lemma, and
+confidence totals. These are model predictions, not hand-checked annotations.
+
 ## Licence and attribution
 
 Source texts: Perseus Digital Library, Tufts University, licensed under
@@ -29,3 +34,8 @@ back to the project.
 - *Gallic War* book 8 (Hirtius) is short, about 6,500 words, and includes his prefatory letter to Balbus
   (ref `8.0`).
 - The *Bellum Hispaniense* is about 6,000 words and its transmitted text is notoriously corrupt.
+- The tagger's training data includes *Gallic War* books 1–6 (PROIEL treebank) and part of Sallust's
+  *Catilina* (Perseus treebank), but none of the disputed texts. It may tag those two texts more accurately,
+  which could look like a difference in style. Compare tagging confidence on the *Gallic War* with the
+  *Civil War* (Caesar, not in the training data), and check results against features that need no tagger,
+  such as raw word forms.

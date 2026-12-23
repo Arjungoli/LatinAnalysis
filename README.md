@@ -48,3 +48,9 @@ python -m stylometry.build_corpus
 
 The texts are listed in `stylometry/corpus.toml`; to study another author, edit that file. See
 [`corpus/README.md`](corpus/README.md) for sources, licence (CC BY-SA 4.0), and limitations.
+
+Then lemmatize and tag every word with the trained model (about a minute on a laptop GPU):
+
+```bash
+python -m stylometry.tag_corpus --model-dir outputs/latin-bert-multitask
+```
