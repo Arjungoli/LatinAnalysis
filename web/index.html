@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Latin Reader</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Address of the analysis API. Leave empty when the API serves this page;
+    // set it (e.g. "https://your-space.hf.space") when hosting the page separately.
+    window.LATIN_API = "";
+  </script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="wordmark" href="./">LatinAnalysis</a>
+      <a class="header-link" href="#about">About</a>
+    </div>
+  </header>
+
+  <div class="title-band">
+    <div class="container">
+      <h1>Latin Reader</h1>
+      <p class="title-note">Lemmata, grammar, and glosses for any Latin passage, read in context.</p>
+    </div>
+  </div>
+
+  <main class="container">
+    <form id="analyze-form" class="passage-form">
+      <label for="passage">Latin passage</label>
+      <textarea id="passage" name="text" rows="6" maxlength="5000" spellcheck="false"
+        placeholder="Gallia est omnis divisa in partes tres, quarum unam incolunt Belgae, aliam Aquitani, tertiam qui ipsorum lingua Celtae, nostra Galli appellantur."></textarea>
+      <div class="form-row">
+        <div class="field">
+          <label for="era">Spelling</label>
+          <select id="era" name="era">
+            <option value="classical">Classical</option>
+            <option value="late">Late / Vulgate</option>
+            <option value="medieval">Medieval</option>
+          </select>
+        </div>
+        <button type="submit" id="analyze-button">Analyze</button>
+        <span id="status" class="status" role="status"></span>
+      </div>
+    </form>
+
+    <section id="results" hidden>
+      <nav class="tool-strip" aria-label="Export and share">
+        <span class="strip-label">Download</span>
+        <a href="#" data-export="csv">CSV</a>
+        <a href="#" data-export="conllu">CoNLL-U</a>
+        <a href="#" data-export="tei">TEI-XML</a>
+        <span class="strip-divider"></span>
+        <a href="#" id="share-link">Copy link to this passage</a>
+        <span id="share-status" class="strip-note"></span>
+      </nav>
+
+      <h2>Text</h2>
+      <p class="hint">Hover over or select a word to see its analysis. A dotted underline marks a word whose reading is uncertain.</p>
+      <div id="reading" class="reading" lang="la"></div>
+
+      <h2>Vocabulary</h2>
+      <div class="table-wrap">
+        <table class="vocab">
+          <thead>
+            <tr><th>Word</th><th>Headword</th><th>Part of Speech</th><th>Analysis</th><th>Definition</th></tr>
+          </thead>
+          <tbody id="vocab-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About</h2>
+      <p>Latin Reader looks at each word inside its full sentence, rather than in isolation, to find its
+        dictionary headword (lemma) and its grammatical form: part of speech, case, number, gender, person,
+        tense, mood, and voice. Where the form is ambiguous, the analysis shows the most likely readings with
+        their probabilities instead of a single guess.</p>
+      <p>The model is <a href="https://huggingface.co/latincy/latin-bert">Latin BERT</a> (Bamman and Burns, 2020),
+        fine-tuned on Wiktionary entries and the Perseus, PROIEL, and ITTB treebanks of the
+        <a href="https://universaldependencies.org/">Universal Dependencies</a> project. Definitions come from
+        Wiktionary; when a headword is not in the dictionary, the model suggests the nearest definition and the
+        card says so.</p>
+      <p>The <em>Spelling</em> setting reads Late and Medieval spellings (for example <em>celum</em>,
+        <em>michi</em>, <em>gracia</em>) as their Classical forms, but only when the Classical form is a known
+        Latin word.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Latin Reader &middot; LatinAnalysis project</p>
+    </div>
+  </footer>
+
+  <div id="word-card" class="word-card" role="dialog" aria-live="polite" hidden></div>
+</body>
+</html>

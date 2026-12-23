@@ -3,3 +3,6 @@ transformers
 sentence-transformers
 tqdm
 numpy
+requests
+fastapi
+uvicorn
