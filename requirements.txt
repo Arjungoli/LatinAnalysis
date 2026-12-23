@@ -3,6 +3,7 @@ transformers
 sentence-transformers
 tqdm
 numpy
+pandas
 matplotlib
 requests
 fastapi

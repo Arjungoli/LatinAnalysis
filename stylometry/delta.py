@@ -149,7 +149,7 @@ def works_with_siblings(reference):
     return sorted({c["text"] for c in reference if len(works[c["author"]]) > 1})
 
 
-def run(config_path, corpus, out):
+def run(config_path, corpus, out, echo=True):
     config = tomllib.loads(Path(config_path).read_text(encoding="utf-8"))
     settings = config["analysis"]
     with open(corpus / "manifest.csv", encoding="utf-8") as f:
@@ -198,7 +198,8 @@ def run(config_path, corpus, out):
     (out / "summary.md").write_text(report, encoding="utf-8")
     for setting, model, chunks, _ in summary:
         plot(model, chunks, setting, out / f"delta_{setting['feature']}.png")
-    print(report)
+    if echo:
+        print(report)
 
 
 def write_csv(path, rows):
@@ -296,14 +297,13 @@ def make_report(settings, validation_rows, attribution_rows, balanced_rows, summ
 
 
 def plot(model, chunks, setting, path):
-    import matplotlib
-    matplotlib.use("Agg")
-    import matplotlib.pyplot as plt
+    from matplotlib.figure import Figure
 
     texts = list(dict.fromkeys(c["text"] for c in chunks))
     d = model.distances(chunks)
     grid = np.array([d[[c["text"] == t for c in chunks]].mean(0) for t in texts])
-    fig, ax = plt.subplots(figsize=(6.5, 0.45 * len(texts) + 1.5))
+    fig = Figure(figsize=(6.5, 0.45 * len(texts) + 1.5))
+    ax = fig.subplots()
     image = ax.imshow(grid, cmap="Greys_r", aspect="auto")
     ax.set_xticks(range(len(model.authors)), model.authors)
     ax.set_yticks(range(len(texts)), texts)
@@ -317,7 +317,6 @@ def plot(model, chunks, setting, path):
     fig.colorbar(image, ax=ax, shrink=0.8)
     fig.tight_layout()
     fig.savefig(path, dpi=150)
-    plt.close(fig)
 
 
 if __name__ == "__main__":

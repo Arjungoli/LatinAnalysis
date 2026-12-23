@@ -40,6 +40,9 @@ texts of known authorship.
 | Disputed | *Bellum Alexandrinum*, *Bellum Africum*, *Bellum Hispaniense* |
 | Control | Sallust, *Catilina* and *Iugurtha*; Nepos, *Vitae* |
 
+The notebook [`authorship_study.ipynb`](authorship_study.ipynb) runs the whole study from the Perseus texts to
+the results, with an explanation at each step (about 5 minutes on a laptop). The same steps from the command line:
+
 Build the corpus (about 173,000 words) from the Perseus Digital Library:
 
 ```bash

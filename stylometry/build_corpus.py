@@ -135,7 +135,7 @@ def build(config_path, out_dir):
         writer = csv.DictWriter(f, fieldnames=list(manifest[0]))
         writer.writeheader()
         writer.writerows(manifest)
-    print(f"wrote {len(manifest)} texts to {out_dir}/")
+    print(f"wrote {len(manifest)} texts to {out_dir.name}/")
     return manifest
 
 
